@@ -283,7 +283,8 @@
           "records": 3,
           "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-us-national-biofuel-capacity-2026/tree/d710a6aea63ba4ed5110399291df48943707eb64"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-us-national-biofuel-capacity-2026/tree/d710a6aea63ba4ed5110399291df48943707eb64",
+            "zenodo": "https://doi.org/10.5281/zenodo.25745158"
           }
         }
       ],
