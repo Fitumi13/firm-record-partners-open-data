@@ -559,7 +559,9 @@
           "sha256": "ae0f628301a70c69183af2d4a4a8eae572c3fd93def2db807dc8d6c9be21d178",
           "records": 2,
           "canonical": "https://firmrecordpartners.com/intelligence/factory-expansion/mine-labor-hours-purchasing-signals/",
-          "mirrors": {}
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-msha-national-labor-hours-sensitivity-2024-2025/tree/611c0c83841dff53aaf40a1231e61460a7a13fd6"
+          }
         }
       ],
       "lifecycle": "static_historical"
