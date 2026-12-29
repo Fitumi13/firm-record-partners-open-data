@@ -1,0 +1,117 @@
+{
+  "dataset_id": "frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026",
+  "version": "1.0.0",
+  "title": "CMS iQIES ASC certification archive aggregate counts, Q4 2025 and Q3 2026",
+  "canonical": "https://firmrecordpartners.com/intelligence/healthcare/medicare-ambulatory-surgery-center-certification-records/",
+  "distribution": {
+    "file": "cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/1.0.0/cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 1716,
+    "sha256": "b4a4104da1c6fcf8d4d067f44c2d070a5d7c9910d633bacbe8a04a50b71c658a",
+    "records": 6,
+    "fields": [
+      "archive_vintage",
+      "measure",
+      "reported_or_derived_count",
+      "measure_type",
+      "primary_stats_url",
+      "secondary_stats_url_if_derived",
+      "catalog_modified_date",
+      "independent_verification_date"
+    ],
+    "record_key": [
+      "archive_vintage",
+      "measure"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "Centers for Medicare & Medicaid Services (CMS)",
+    "report": "iQIES Provider of Services file fixed archive Q4 2025 and Q3 2026, aggregate API statistics",
+    "url": "https://data.cms.gov/data-api/v1/dataset/b3f5bd56-a1a7-4e23-a3ae-214873a3fb1b/data/stats?filter%5Bprvdr_type_id%5D=11",
+    "rights_url": "https://www.usa.gov/government-works",
+    "rights": "The official CMS machine-readable data catalog explicitly licenses the exact Q4 2025 and Q3 2026 fixed dataset API and CSV distributions as U.S. government works. This package uses only five aggregate API statistics and one arithmetic residual, not source row files, names, personal/provider IDs, facility locations, clinical information, specialty counts, proprietary FRP enrichment or restricted data. FRP-authored schema, documentation and synthesis licensed CC BY 4.0 only to extent FRP holds rights; government facts remain public domain. No CMS endorsement.",
+    "official_catalog": {
+      "url": "https://data.cms.gov/data.json",
+      "bytes": 18499416,
+      "sha256": "a33ef98512c1f4678ecc3ffb98541d1c55f019a2790c8b733b6f7054d631ea89",
+      "q4_fixed_api": "https://data.cms.gov/data-api/v1/dataset/b3f5bd56-a1a7-4e23-a3ae-214873a3fb1b/data",
+      "q3_fixed_api": "https://data.cms.gov/data-api/v1/dataset/8b2c0a70-7e47-4b0f-a592-e51eb315cead/data",
+      "exact_distribution_license": "https://www.usa.gov/government-works",
+      "q4_modified_date": "2026-08-14",
+      "q3_modified_date": "2026-10-16"
+    },
+    "methodology_url": "https://data.cms.gov/sites/default/files/2026-01/iQIES%20POS%20methodology.pdf",
+    "source_vintages": [
+      {
+        "url": "https://data.cms.gov/data-api/v1/dataset/b3f5bd56-a1a7-4e23-a3ae-214873a3fb1b/data/stats",
+        "bytes": 39,
+        "sha256": "f4479e58933f2095da75b2b6ab420d1f1155e961836d76cffb1246f292f4e747",
+        "role": "q4-all official aggregate stats"
+      },
+      {
+        "url": "https://data.cms.gov/data-api/v1/dataset/b3f5bd56-a1a7-4e23-a3ae-214873a3fb1b/data/stats?filter%5Bprvdr_type_id%5D=11",
+        "bytes": 38,
+        "sha256": "4cb158b70bad5b2d2d2ee1d3f98a2fd106479ba681578f2154db8bfdf46176db",
+        "role": "q4-asc official aggregate stats"
+      },
+      {
+        "url": "https://data.cms.gov/data-api/v1/dataset/8b2c0a70-7e47-4b0f-a592-e51eb315cead/data/stats",
+        "bytes": 41,
+        "sha256": "0b651b3c8b42b3130a4b89dfc49fb12f8af73905cedba0121c499c521a629524",
+        "role": "q3-all official aggregate stats"
+      },
+      {
+        "url": "https://data.cms.gov/data-api/v1/dataset/8b2c0a70-7e47-4b0f-a592-e51eb315cead/data/stats?filter%5Bprvdr_type_id%5D=11",
+        "bytes": 39,
+        "sha256": "59cc89beb42c4693acd1246663658f9c3c82073fb8cda5006951cb3134500f0a",
+        "role": "q3-asc official aggregate stats"
+      },
+      {
+        "url": "https://data.cms.gov/data-api/v1/dataset/8b2c0a70-7e47-4b0f-a592-e51eb315cead/data/stats?filter%5Bprvdr_type_id%5D=11&filter%5Btrmntn_exprtn_dt%5D=Not%20Available",
+        "bytes": 39,
+        "sha256": "28237823a236d05efc25d5c4eba9caf191be7f251130be4b15f15b422cef8d30",
+        "role": "q3-missing official aggregate stats"
+      }
+    ],
+    "original_article_verification_date": "2026-12-26",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Frozen exact archive comparison; no future refresh promised."
+  },
+  "methodology": {
+    "population": "Reported national iQIES POS archive records, fixed vintages Oct–Dec 2025 and July–Sept 2026. No individual provider data.",
+    "aggregation": "Five exact official aggregate stats calls, provider type fixed11 and literal Not Available filter; one arithmetic remainder with both sources.",
+    "limitations": "Six national aggregate metric records, not a provider-directory release. Exact fixed archive Q4 2025 October–December and Q3 2026 July–September. Provider type 11 = ASC, and Q3 filter uses literal termination value Not Available. CMS methodology includes active and certain previously terminated providers, including termination after January 1, 2000; a missing termination value does not establish active operation, nor does the arithmetic residual establish termination. The four additional provider types in Q3 alter the all-provider denominator, so the 203 additional ASC rows do not measure net facility openings. Archive rows are not necessarily unique facilities or current operating establishments; no row-level dedup or ownership/capacity/procurement inference. Separate calendar-year 2024 CMS Fast Facts 6,410 and MedPAC 6,436 are not included in this archive comparison or interchangeable. The first five counts are official API found_rows; the final 1,827 is derived by subtracting 6,665 from 8,492 and has both input URLs. Secondary source field Not applicable for direct API measures is an explicit structural missingness marker, not an agency value or zero. Dates are official catalog modified dates, not observation dates or actual changes. Fixed historical snapshot, no future refresh promised. No row-level files acquired."
+  },
+  "field_dictionary": {
+    "archive_vintage": "Source archive quarter (not live observation)",
+    "measure": "Normalized measure label; all provider/ASC type11/literal missing or unadjudicated remainder",
+    "reported_or_derived_count": "Exact official found_rows or explicitly derived remainder",
+    "measure_type": "Official direct or FRP arithmetic derivation",
+    "primary_stats_url": "Exact primary API stats URL",
+    "secondary_stats_url_if_derived": "Exact subtracting input API URL when derived; Not applicable for direct counts",
+    "catalog_modified_date": "Source catalog modified date, not event date",
+    "independent_verification_date": "Independent verification observation date (ISO)"
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts; no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). CMS iQIES ASC certification archive aggregate counts, Q4 2025 and Q3 2026 (v1.0.0). Source: CMS official fixed iQIES POS aggregate APIs and catalog metadata, rechecked December 29, 2026.",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "temporal_coverage": "Q4 2025 and Q3 2026 as reported",
+    "update_frequency": "frozen historical archive comparison"
+  }
+}

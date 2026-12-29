@@ -413,6 +413,24 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026",
+      "title": "CMS iQIES ASC certification archive aggregate counts, Q4 2025 and Q3 2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/1.0.0/README.md",
+          "data": "datasets/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/1.0.0/cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026.csv",
+          "representations": "representations/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/1.0.0/manifest.json",
+          "sha256": "b4a4104da1c6fcf8d4d067f44c2d070a5d7c9910d633bacbe8a04a50b71c658a",
+          "records": 6,
+          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/medicare-ambulatory-surgery-center-certification-records/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }
