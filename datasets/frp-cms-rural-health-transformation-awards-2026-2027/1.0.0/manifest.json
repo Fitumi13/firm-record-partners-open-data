@@ -1,0 +1,91 @@
+{
+  "dataset_id": "frp-cms-rural-health-transformation-awards-2026-2027",
+  "version": "1.0.0",
+  "title": "CMS Rural Health Transformation Program state awards, fiscal years 2026 and 2027",
+  "canonical": "https://firmrecordpartners.com/intelligence/healthcare/rural-health-transformation-state-awards-2026-2027/",
+  "distribution": {
+    "file": "cms-rural-health-transformation-state-awards-2026-2027.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/cms-rural-health-transformation-state-awards-2026-2027.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 15954,
+    "sha256": "2f61f421bf73b727ad5ae541d4ffd2830fa23af46207257f3f7d6a726f0f423a",
+    "records": 50,
+    "fields": [
+      "state",
+      "fy2026_award_usd",
+      "fy2027_award_usd",
+      "fy2026_announcement_date",
+      "fy2027_announcement_date",
+      "fy2026_source",
+      "fy2027_source",
+      "verified_date"
+    ],
+    "record_key": [
+      "state"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "Centers for Medicare & Medicaid Services (CMS)",
+    "report": "Rural Health Transformation Program: fiscal-year state award announcements",
+    "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-50-billion-awards-strengthen-rural-health-all-50-states",
+    "rights_url": "https://www.cms.gov/about-cms/web-policies-important-links/about-website/link-to-us",
+    "rights": "CMS government public-domain factual award amounts and official announcement dates only; no third-party material, logos, individual identities, facility-level records, recipient-level budgets, contact information or proprietary commercial enrichment. FRP-authored structure, metadata, documentation and original analysis licensed CC BY 4.0 only to extent FRP holds rights; underlying government facts remain public domain. No CMS endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-50-billion-awards-strengthen-rural-health-all-50-states",
+        "bytes": 66348,
+        "sha256": "3f1392360fbe25357012a7d278a65908c2737474400f8b615890fe2dec36b9a7",
+        "role": "FY2026 award table, December 29, 2025"
+      },
+      {
+        "url": "https://www.cms.gov/newsroom/press-releases/trump-administration-announces-10-billion-second-year-rural-health-transformation-awards-all-50",
+        "bytes": 65259,
+        "sha256": "4f947737bf5e0baf4ded706ee725d1f8a72f2c1d1cb3073a4c01f4da5087d0a2",
+        "role": "FY2027 award table, November 9, 2026"
+      }
+    ],
+    "additional_context": [
+      "https://www.cms.gov/newsroom/fact-sheets/rural-health-transformation-program-year-2-awards",
+      "https://data.cms.gov/about"
+    ],
+    "original_verification_date": "2026-12-27",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Static historical comparison; future years require a separate verified release."
+  },
+  "methodology": {
+    "population": "All 50 states in both official CMS statewide award tables, FY2026 and FY2027. No individual records.",
+    "aggregation": "Extract the reported award amount in whole dollars, match exact state display names and sort alphabetically. Reconcile both original source table populations and source dates; preserve exact reported figures.",
+    "limitations": "All 50 states, one record per state, from two official CMS public award announcements. FY2026 and FY2027 values are exactly the reported whole-dollar cooperative-agreement award amounts, not annual obligations, payments, expenditures, equipment funding, recipient-level budgets, procurement, supplier revenue, or open purchasing. CMS announces $10 billion annually; summing the published state figures produces $10,000,000,003 and $10,000,000,001 respectively, retained without adjustment or causal inference. Half of annual funds is equally distributed, with the remainder based on specified factors; FY2027 includes progress and other factors, not a standalone performance score. This is the newly normalized full state-pair table derived from the sources linked by the original FRP article (which displayed 10 selected states); no claim of a preexisting website CSV. Historical release only; future years are not promised."
+  },
+  "field_dictionary": {
+    "state": "Exact jurisdiction name as reported by CMS; unique state key",
+    "fy2026_award_usd": "FY2026 official reported whole-dollar cooperative-agreement award",
+    "fy2027_award_usd": "FY2027 official reported whole-dollar cooperative-agreement award",
+    "fy2026_announcement_date": "FY2026 announcement date (ISO)",
+    "fy2027_announcement_date": "FY2027 announcement date (ISO)",
+    "fy2026_source": "Official FY2026 table URL",
+    "fy2027_source": "Official FY2027 table URL",
+    "verified_date": "Original FRP research verification date (ISO); complete full-table reconciliation independently repeated December 29"
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts, no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). CMS Rural Health Transformation Program state awards, fiscal years 2026 and 2027 (v1.0.0). Source: CMS official award announcements dated December 29, 2025 and November 9, 2026; independently reconciled December 29, 2026.",
+  "discovery": {
+    "lifecycle": "static_historical_benchmark",
+    "temporal_coverage": "FY2026 to FY2027 state award announcements",
+    "update_frequency": "frozen historical comparison"
+  }
+}

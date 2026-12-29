@@ -17,6 +17,7 @@
 | [Generator count outcomes, 2023–2025](datasets/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/README.md) | 1.0.0 | 191 rows; January Planned generator keys matched to December base inventory, not completed projects |
 | [January nameplate MW by December outcome, 2023–2025](datasets/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/README.md) | 1.0.0 | 191 rows; January-weighted capacity for December status groups, not delivered or installed MW |
 | [U.S. reported refrigerant reclamation and received mass, 2024–2025](datasets/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/README.md) | 1.0.0 | 8 selected calendar-year national report measures; distinct received and reclaimed flows; not capacity or yield |
+| [CMS Rural Health Transformation Program state awards, fiscal years 2026 and 2027](datasets/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/README.md) | 1.0.0 | 50 state pairs; reported cooperative-agreement awards, not obligations, expenditures or purchases |
 
 [Machine-readable catalog](catalog.json) · [Data use and licensing](DATA-USE.md)
 
@@ -40,10 +41,11 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 - [Generator count outcomes, 2023–2025 JSON/JSONL/Markdown metadata](representations/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/manifest.json)
 - [January nameplate MW by December outcome, 2023–2025 JSON/JSONL/Markdown metadata](representations/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/manifest.json)
 - [EPA refrigerant reclamation mass JSON/JSONL/Markdown metadata](representations/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/manifest.json)
+- [CMS rural health state awards JSON/JSONL/Markdown metadata](representations/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/manifest.json)
 
 ## Verified mirrors
 
-All eleven datasets are immutable v1.0.0 editions. Ten have verified mirrors listed below; the EPA reclamation mass table is a static historical benchmark with mirror verification pending. EIA refrigeration energy, federal recompete retention and the two generator-year-end tables are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
+All twelve datasets are immutable v1.0.0 editions. Ten have fully verified mirrors listed below; the EPA reclamation mass table has a verified Hugging Face mirror, with Zenodo verification pending. The CMS rural health state awards table is a static historical benchmark with mirror verification pending. EIA refrigeration energy, federal recompete retention and the two generator-year-end tables are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
 
 - [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)
@@ -67,6 +69,7 @@ All eleven datasets are immutable v1.0.0 editions. Ten have verified mirrors lis
 - [Generator count outcomes, 2023–2025 Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/eia-generator-year-end-cohort-units-2023-2025/tree/40143fcd9656181b9cd2a5d7b226a54fe2b978ad)
 - [January nameplate MW by December outcome, 2023–2025 Zenodo version DOI](https://doi.org/10.5281/zenodo.25743265)
 - [January nameplate MW by December outcome, 2023–2025 Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/eia-generator-year-end-cohort-nameplate-mw-2023-2025/tree/5331d4785cda9a697fff409b5472194cfedfbca0)
+- [EPA refrigerant reclamation mass Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/epa-refrigerant-reclamation-national-2024-2025/tree/502b5d8f56d0c8dd1b96414c4d624d71dbc31aea)
 
 [FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research) · [FRP healthcare and medical device research collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-healthcare-and-medical-device-research)
 

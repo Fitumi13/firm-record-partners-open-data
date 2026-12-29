@@ -237,7 +237,28 @@
           "representations": "representations/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/manifest.json",
           "sha256": "1f72b48fdfcf8c4c0666590d9055b85436fb61eea1e9a10bb11df3a3848466b5",
           "records": 8,
-          "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/"
+          "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/epa-refrigerant-reclamation-national-2024-2025/tree/502b5d8f56d0c8dd1b96414c4d624d71dbc31aea"
+          }
+        }
+      ],
+      "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-cms-rural-health-transformation-awards-2026-2027",
+      "title": "CMS Rural Health Transformation Program state awards, fiscal years 2026 and 2027",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/manifest.json",
+          "documentation": "datasets/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/README.md",
+          "data": "datasets/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/cms-rural-health-transformation-state-awards-2026-2027.csv",
+          "representations": "representations/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/manifest.json",
+          "sha256": "2f61f421bf73b727ad5ae541d4ffd2830fa23af46207257f3f7d6a726f0f423a",
+          "records": 50,
+          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/rural-health-transformation-state-awards-2026-2027/"
         }
       ],
       "lifecycle": "static_historical"

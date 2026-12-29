@@ -1,0 +1,7 @@
+# Data use and licensing
+
+CMS government public-domain factual award amounts and official announcement dates only; no third-party material, logos, individual identities, facility-level records, recipient-level budgets, contact information or proprietary commercial enrichment. FRP-authored structure, metadata, documentation and original analysis licensed CC BY 4.0 only to extent FRP holds rights; underlying government facts remain public domain. No CMS endorsement.
+
+All 50 states, one record per state, from two official CMS public award announcements. FY2026 and FY2027 values are exactly the reported whole-dollar cooperative-agreement award amounts, not annual obligations, payments, expenditures, equipment funding, recipient-level budgets, procurement, supplier revenue, or open purchasing. CMS announces $10 billion annually; summing the published state figures produces $10,000,000,003 and $10,000,000,001 respectively, retained without adjustment or causal inference. Half of annual funds is equally distributed, with the remainder based on specified factors; FY2027 includes progress and other factors, not a standalone performance score. This is the newly normalized full state-pair table derived from the sources linked by the original FRP article (which displayed 10 selected states); no claim of a preexisting website CSV. Historical release only; future years are not promised.
+
+Rights: https://www.cms.gov/about-cms/web-policies-important-links/about-website/link-to-us; FRP materials: https://creativecommons.org/licenses/by/4.0/.
