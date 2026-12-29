@@ -16,7 +16,46 @@
           "sha256": "f789fc9c7e9e5bb8eb112ff564439c2a6ab2b7462f11ac0c05f03a3f662ed717",
           "coverage_year": 2018,
           "records": 7,
-          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/building-energy-benchmarks/"
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/building-energy-benchmarks/",
+          "representations": "representations/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/manifest.json",
+          "mirrors": {
+            "zenodo": "https://doi.org/10.5281/zenodo.25738415",
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/d8a6e4b32b99915fafe2e569096e7476c285b8b5"
+          }
+        }
+      ]
+    },
+    {
+      "dataset_id": "frp-usda-rfsi-refrigeration-screen-2026-12-22",
+      "title": "USDA RFSI refrigeration-scope candidates by jurisdiction",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/manifest.json",
+          "documentation": "datasets/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/README.md",
+          "data": "datasets/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22.csv",
+          "representations": "representations/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/representations-manifest.json",
+          "sha256": "f3e0d7bc7ccd69e153608da1bf3cd8f6b8e44ffd870e47a6dda4165b10180b39",
+          "records": 57,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-rfsi-refrigeration-investments/"
+        }
+      ]
+    },
+    {
+      "dataset_id": "frp-nass-refrigerated-warehouse-state-benchmark-2025",
+      "title": "Refrigerated warehouse counts by state: USDA 2025 survey and FRP December 24, 2026 directory snapshot",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/README.md",
+          "data": "datasets/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/refrigerated-warehouse-state-benchmark-2026-12-24.csv",
+          "representations": "representations/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/manifest.json",
+          "sha256": "2bb95e4fd3296ccfcf0d347c4311a3f395769d74316b3fff9b5a37abaf99176e",
+          "records": 50,
+          "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/refrigerated-warehouse-counts-by-state/"
         }
       ]
     }

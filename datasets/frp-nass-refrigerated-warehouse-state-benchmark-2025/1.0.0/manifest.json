@@ -1,0 +1,81 @@
+{
+  "dataset_id": "frp-nass-refrigerated-warehouse-state-benchmark-2025",
+  "version": "1.0.0",
+  "title": "Refrigerated warehouse counts by state: USDA 2025 survey and FRP December 24, 2026 directory snapshot",
+  "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/refrigerated-warehouse-counts-by-state/",
+  "distribution": {
+    "file": "refrigerated-warehouse-state-benchmark-2026-12-24.csv",
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/refrigerated-warehouse-state-benchmark-2026-12-24.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 8115,
+    "sha256": "2bb95e4fd3296ccfcf0d347c4311a3f395769d74316b3fff9b5a37abaf99176e",
+    "records": 50,
+    "fields": [
+      "state",
+      "nass_public_2025_10_01",
+      "nass_private_semiprivate_2025_10_01",
+      "nass_total_2025_10_01",
+      "frp_selected_location_building_records_2026_12_24",
+      "comparison_limit",
+      "source_url"
+    ],
+    "record_key": [
+      "state"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "all fields",
+      "doublequote": true,
+      "line_terminator": "CRLF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "USDA National Agricultural Statistics Service",
+    "report": "Refrigerated Warehouses, February 2026 summary",
+    "report_release_date": "2026-02-09",
+    "observation_date": "2025-10-01",
+    "url": "https://esmis.nal.usda.gov/sites/default/release-files/795764/rfwh0126.pdf",
+    "source_pages": [
+      5,
+      12
+    ],
+    "rights_url": "https://www.nass.usda.gov/Data_and_Statistics/Citation_Request/",
+    "policy_url": "https://www.usda.gov/about-usda/policies-and-links",
+    "rights": "Underlying federal factual aggregates retain applicable public-domain status, with USDA policy exceptions and exclusion of third-party protected materials. External file is the exact already-published FRP aggregate comparison, not the agency report."
+  },
+  "methodology": {
+    "usda_coverage": "Qualifying refrigerated warehouse locations storing food products 30 days or more at 50°F or lower, including at least one of 110 commodities tracked by USDA. Public means for hire; private and semiprivate are separate from public. Semiprivate may serve outside customers. Minimum survey figures, not a complete census. 374 firms provided usable reports, representing about 38% of tabulated capacity; other values estimated using prior reports and administrative data.",
+    "state_counts": {
+      "public": 476,
+      "private_semiprivate": 455,
+      "total": 931
+    },
+    "frp_snapshot_date": "2026-12-24",
+    "frp_selected_location_building_records": 127,
+    "frp_states_with_records": 41,
+    "limitations": "USDA and FRP populations, units and dates differ. No entity match, completeness ratio, missing-site subtraction, current availability/capacity or purchase inference. FRP includes selected location and building records; some historical. USDA zero is source-specific, not proof no facility exists. No suppressed value reconstruction. No raw report or third-party materials redistributed."
+  },
+  "field_dictionary": {
+    "state": "State label (50 U.S. states; no national row).",
+    "nass_public_2025_10_01": "USDA source-reported qualifying public-for-hire location count.",
+    "nass_private_semiprivate_2025_10_01": "USDA source-reported qualifying private/semiprivate location count.",
+    "nass_total_2025_10_01": "USDA source-reported qualifying total.",
+    "frp_selected_location_building_records_2026_12_24": "Frozen FRP selected location/building record count by listed state, not USDA population.",
+    "comparison_limit": "Fixed evidence boundary.",
+    "source_url": "Exact USDA NAL report URL."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International, to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_usda_facts": "Underlying USDA federal factual aggregates retain their applicable public-domain status. Agency policy exceptions and third-party material excluded.",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners, Refrigerated warehouse counts by state, v1.0.0, derived from USDA NASS Refrigerated Warehouses, February 9, 2026 (October 1, 2025 observation), with separate FRP December 24, 2026 selected-record snapshot.",
+  "discovery": {
+    "instructions": "Read methodology; keep populations and dates separate. Use state counts to prioritize further research; report source, vintage and limits. Do not calculate a market coverage fraction or treat funding or a facility count as purchasing activity. Preserve quote-all CRLF CSV dialect in round-trip adapters."
+  },
+  "original_frp_publication_date": "2026-12-24"
+}

@@ -1,0 +1,29 @@
+{
+  "dataset_id": "frp-nass-refrigerated-warehouse-state-benchmark-2025",
+  "version": "1.0.0",
+  "canonical_csv": "../../../datasets/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/refrigerated-warehouse-state-benchmark-2026-12-24.csv",
+  "canonical_csv_sha256": "2bb95e4fd3296ccfcf0d347c4311a3f395769d74316b3fff9b5a37abaf99176e",
+  "records": 50,
+  "fields": 7,
+  "representations": [
+    {
+      "file": "refrigerated-warehouse-state-benchmark-2026-12-24.json",
+      "bytes": 20667,
+      "sha256": "3b45d7843349f41c72ce962fbf991270793964a3750e3a4fafd4711b3e622a59",
+      "roundtrip_csv_sha256": "2bb95e4fd3296ccfcf0d347c4311a3f395769d74316b3fff9b5a37abaf99176e"
+    },
+    {
+      "file": "refrigerated-warehouse-state-benchmark-2026-12-24.jsonl",
+      "bytes": 16935,
+      "sha256": "1c4dbe51ecc2422e6536066f3f1e76dcdc3c4b96bb5a8835817b475260f72109",
+      "roundtrip_csv_sha256": "2bb95e4fd3296ccfcf0d347c4311a3f395769d74316b3fff9b5a37abaf99176e"
+    },
+    {
+      "file": "refrigerated-warehouse-state-benchmark-2026-12-24.md",
+      "bytes": 9317,
+      "sha256": "928595240fbda23ed2db2a803e5a1274c653ff828a334f013603316f2a57956e",
+      "roundtrip_csv_sha256": "2bb95e4fd3296ccfcf0d347c4311a3f395769d74316b3fff9b5a37abaf99176e"
+    }
+  ],
+  "notes": "Equivalent accessible representations only. Preserve field and row order, exact strings, CSV quote-all, comma delimiter, doublequote escapes, CRLF and terminal CRLF. No new observations. FRP-authored compilation and documentation CC BY 4.0 to the extent rights exist; underlying USDA federal factual aggregates retain applicable public-domain status."
+}

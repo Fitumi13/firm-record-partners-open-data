@@ -1,0 +1,93 @@
+{
+  "dataset_id": "frp-usda-rfsi-refrigeration-screen-2026-12-22",
+  "version": "1.0.0",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-rfsi-refrigeration-investments/",
+  "canonical_csv": {
+    "file": "rfsi-refrigeration-screen-by-jurisdiction-2026-12-22.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 12710,
+    "sha256": "f3e0d7bc7ccd69e153608da1bf3cd8f6b8e44ffd870e47a6dda4165b10180b39",
+    "records": 57,
+    "fields": [
+      "jurisdiction_code",
+      "all_projects",
+      "strict_text_candidates",
+      "strict_candidate_share_pct",
+      "listed_all_project_grant_usd",
+      "listed_candidate_project_grant_usd",
+      "candidate_equipment_only_count",
+      "candidate_infrastructure_count",
+      "candidate_procurement_status",
+      "source_workbook_modified_date",
+      "source_acquired_date",
+      "source_url",
+      "source_sha256"
+    ],
+    "record_key": [
+      "jurisdiction_code",
+      "source_sha256"
+    ],
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22.csv",
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Department of Agriculture, Agricultural Marketing Service",
+    "url": "https://www.ams.usda.gov/sites/default/files/media/RFSISubAwardPublicDataset.xlsx",
+    "workbook_modified_date": "2026-11-02",
+    "acquired_date": "2026-12-22",
+    "sha256": "22f69eea45a658528af199b4f429b4dff1a3fd07c918ab2b08ecdf8991086673",
+    "rights_url": "https://www.ams.usda.gov/about-ams/privacy",
+    "rights": "AMS permits copying or distribution of public information with appropriate attribution. This file only includes factual aggregates independently calculated by FRP; no state or recipient-authored narrative, raw source rows, names, addresses, or contact data are reproduced."
+  },
+  "methodology": {
+    "jurisdictions": 56,
+    "national_row": "NATIONAL_TOTAL",
+    "all_projects": 1463,
+    "strict_text_candidates": 485,
+    "candidate_equipment_only_count": 337,
+    "candidate_infrastructure_count": 148,
+    "strict_candidate_share_pct": 33.15,
+    "listed_all_project_grant_usd": 308339391.08,
+    "listed_candidate_project_grant_usd": 98364688.08,
+    "definition": "FRP strict text screen of listed descriptions of fixed refrigeration-related intended scope; a candidate is not independently confirmed equipment need. Nonmatches are not proven non-refrigeration projects. Program categories are not actual purchases.",
+    "limitations": "Whole-project grant amounts, not payments, finalized equipment orders or refrigeration spending. Actual purchasing and supplier status are unknown. Aggregate counts refer only to this frozen source workbook. Do not add NATIONAL_TOTAL twice."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_facts": "Public factual information; no new exclusive rights created by FRP. Protected third-party text/source materials not included.",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners, USDA RFSI refrigeration-scope candidates by jurisdiction, v1.0.0; derived from USDA AMS RFSI public project workbook modified 2026-11-02, acquired 2026-12-22.",
+  "representations": [
+    {
+      "file": "rfsi-refrigeration-screen-by-jurisdiction-2026-12-22.json",
+      "bytes": 40372,
+      "sha256": "27a011ba871120cea418d899560b78ba8e79c17279bfc3901da0f025786ead9a",
+      "roundtrip_csv_sha256": "f3e0d7bc7ccd69e153608da1bf3cd8f6b8e44ffd870e47a6dda4165b10180b39",
+      "media_type": "application/json"
+    },
+    {
+      "file": "rfsi-refrigeration-screen-by-jurisdiction-2026-12-22.jsonl",
+      "bytes": 33260,
+      "sha256": "0d74b2bada9d7120857e58e97b8663dadc6c3344d84b5428f7dc71ffa8a6e4d9",
+      "roundtrip_csv_sha256": "f3e0d7bc7ccd69e153608da1bf3cd8f6b8e44ffd870e47a6dda4165b10180b39",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "rfsi-refrigeration-screen-by-jurisdiction-2026-12-22.md",
+      "bytes": 15552,
+      "sha256": "977062843aba9d13dd91a1e6edcf90e4aadc7b77addc876134861359d7aa9cee",
+      "roundtrip_csv_sha256": "f3e0d7bc7ccd69e153608da1bf3cd8f6b8e44ffd870e47a6dda4165b10180b39",
+      "media_type": "text/markdown"
+    }
+  ]
+}
