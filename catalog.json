@@ -327,7 +327,8 @@
           "records": 6,
           "canonical": "https://firmrecordpartners.com/intelligence/funded-water/iija-drinking-water-funding-by-purpose/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/tree/71396b233c6aaa881ad6a206588287bee8b5840f"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/tree/71396b233c6aaa881ad6a206588287bee8b5840f",
+            "zenodo": "https://doi.org/10.5281/zenodo.25747110"
           }
         }
       ],
@@ -409,7 +410,10 @@
           "representations": "representations/frp-medpac-medicare-certified-asc-counts-2019-2024/1.0.0/manifest.json",
           "sha256": "9ffe3fd646dfc314e010b7067abddc506a6a73d7bd722837da90a7292a642634",
           "records": 6,
-          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/medicare-ambulatory-surgery-center-certification-records/"
+          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/medicare-ambulatory-surgery-center-certification-records/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-medpac-medicare-certified-asc-counts-2019-2024/tree/b6484f214da8a973af1fd3422375dfd400e1b458"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
@@ -427,7 +431,10 @@
           "representations": "representations/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/1.0.0/manifest.json",
           "sha256": "b4a4104da1c6fcf8d4d067f44c2d070a5d7c9910d633bacbe8a04a50b71c658a",
           "records": 6,
-          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/medicare-ambulatory-surgery-center-certification-records/"
+          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/medicare-ambulatory-surgery-center-certification-records/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/tree/e691b0cb9f264877929d41baf54fd1f338d2fb99"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
