@@ -261,7 +261,8 @@
           "records": 50,
           "canonical": "https://firmrecordpartners.com/intelligence/healthcare/rural-health-transformation-state-awards-2026-2027/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-rural-health-transformation-state-awards-2026-2027/tree/a072fb824314d72cd5aff90fd01f6e8bc38abd99"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-rural-health-transformation-state-awards-2026-2027/tree/a072fb824314d72cd5aff90fd01f6e8bc38abd99",
+            "zenodo": "https://doi.org/10.5281/zenodo.25744736"
           }
         }
       ],
@@ -301,7 +302,10 @@
           "representations": "representations/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/manifest.json",
           "sha256": "b5adbd77b13e80f59bf88b4fa56cbd26c3f21a49312b198b7518b6680738dd48",
           "records": 15,
-          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/"
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-national-biofuel-capacity-history-2022-2026/tree/e242ce009842c9a31bb6bb64912ebadd86cd18e8"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"

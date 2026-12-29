@@ -49,7 +49,7 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 
 ## Verified mirrors
 
-All fourteen datasets are immutable v1.0.0 editions. Eleven have fully verified mirrors listed below; the CMS rural health state awards and EIA 2026 annual national biofuel capacity tables have verified Hugging Face mirrors, with Zenodo verification pending. The 2022–2026 national biofuel daily capacity and plant counts are a distinct historical longitudinal compilation with mirror verification pending. EIA refrigeration energy, federal recompete retention and the two generator-year-end tables are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
+All fourteen datasets are immutable v1.0.0 editions. Twelve have fully verified mirrors listed below; the EIA 2026 annual national biofuel capacity and separate 2022–2026 daily capacity and plant-count history have verified Hugging Face mirrors, with Zenodo verification pending. EIA refrigeration energy, federal recompete retention and the two generator-year-end tables are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
 
 - [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)
@@ -77,6 +77,8 @@ All fourteen datasets are immutable v1.0.0 editions. Eleven have fully verified 
 - [CMS rural health state awards Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/cms-rural-health-transformation-state-awards-2026-2027/tree/a072fb824314d72cd5aff90fd01f6e8bc38abd99)
 - [EPA refrigerant reclamation mass Zenodo version DOI](https://doi.org/10.5281/zenodo.25743996)
 - [EIA 2026 national biofuel annual capacity Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/eia-us-national-biofuel-capacity-2026/tree/d710a6aea63ba4ed5110399291df48943707eb64)
+- [CMS rural health state awards Zenodo version DOI](https://doi.org/10.5281/zenodo.25744736)
+- [EIA national biofuel daily history Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/eia-national-biofuel-capacity-history-2022-2026/tree/e242ce009842c9a31bb6bb64912ebadd86cd18e8)
 
 [FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research) · [FRP healthcare and medical device research collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-healthcare-and-medical-device-research)
 
