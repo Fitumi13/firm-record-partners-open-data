@@ -25,9 +25,12 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 - [RFSI JSON/JSONL/Markdown metadata](representations/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/representations-manifest.json)
 - [Warehouse counts JSON/JSONL/Markdown metadata](representations/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/manifest.json)
 
-## Verified EIA mirrors
+## Verified mirrors
 
 - [Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
-- [Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/d8a6e4b32b99915fafe2e569096e7476c285b8b5)
+- [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)
+
+- [RFSI Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22/tree/4c6a8b3450c29e7c0a5ba5bd413bd05fe54469c1)
+- [Warehouse-counts Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/refrigerated-warehouse-state-benchmark-2026-12-24/tree/657b8c9dac9620d53d709b1d549628813a6b9902)
 
 All mirror versions identify the same authoritative dataset and checksum. New mirror links are added only after independent publication verification.

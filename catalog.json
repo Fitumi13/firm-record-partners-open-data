@@ -20,7 +20,7 @@
           "representations": "representations/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/manifest.json",
           "mirrors": {
             "zenodo": "https://doi.org/10.5281/zenodo.25738415",
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/d8a6e4b32b99915fafe2e569096e7476c285b8b5"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149"
           }
         }
       ]
@@ -38,7 +38,10 @@
           "representations": "representations/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/representations-manifest.json",
           "sha256": "f3e0d7bc7ccd69e153608da1bf3cd8f6b8e44ffd870e47a6dda4165b10180b39",
           "records": 57,
-          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-rfsi-refrigeration-investments/"
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-rfsi-refrigeration-investments/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22/tree/4c6a8b3450c29e7c0a5ba5bd413bd05fe54469c1"
+          }
         }
       ]
     },
@@ -55,7 +58,10 @@
           "representations": "representations/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/manifest.json",
           "sha256": "2bb95e4fd3296ccfcf0d347c4311a3f395769d74316b3fff9b5a37abaf99176e",
           "records": 50,
-          "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/refrigerated-warehouse-counts-by-state/"
+          "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/refrigerated-warehouse-counts-by-state/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/refrigerated-warehouse-state-benchmark-2026-12-24/tree/657b8c9dac9620d53d709b1d549628813a6b9902"
+          }
         }
       ]
     }
