@@ -602,7 +602,9 @@
           "sha256": "8ac9e1323779f10d1abd060e39e879c8c5f5eea70ab56eb799993a7caf46f30b",
           "records": 3,
           "canonical": "https://firmrecordpartners.com/intelligence/power-projects/arizona-battery-startup-benchmark/",
-          "mirrors": {}
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-eia-arizona-battery-2025-schedule-benchmark/tree/09c367a7e90cb99775316f4ffa01e226f94195a5"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
