@@ -646,6 +646,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-epa-certified-reclaimer-listing-snapshots-2017-2026",
+      "title": "EPA-certified refrigerant reclaimer listings: three historical snapshots, 2017–2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-certified-reclaimer-listing-snapshots-2017-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-certified-reclaimer-listing-snapshots-2017-2026/1.0.0/README.md",
+          "data": "datasets/frp-epa-certified-reclaimer-listing-snapshots-2017-2026/1.0.0/epa-certified-reclaimer-listing-snapshots-2017-2026.csv",
+          "representations": "representations/frp-epa-certified-reclaimer-listing-snapshots-2017-2026/1.0.0/manifest.json",
+          "sha256": "c313123f31a1619813211a6609fc4d2772b2a9651ed04fdee67c4d21c53b4960",
+          "records": 3,
+          "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/epa-certified-refrigerant-reclaimer-directory/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

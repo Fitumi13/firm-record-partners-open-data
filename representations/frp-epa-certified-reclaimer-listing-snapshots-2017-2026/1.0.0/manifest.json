@@ -1,0 +1,124 @@
+{
+  "dataset_id": "frp-epa-certified-reclaimer-listing-snapshots-2017-2026",
+  "version": "1.0.0",
+  "title": "EPA-certified refrigerant reclaimer listings: three historical snapshots, 2017–2026",
+  "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/epa-certified-refrigerant-reclaimer-directory/",
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency",
+    "url": "https://www.epa.gov/section608/epa-certified-refrigerant-reclaimers",
+    "rights_url": "https://edg.epa.gov/epa_data_license.html",
+    "rights": "Underlying federal factual aggregates remain in the public domain; EPA data produced by EPA defaults to public-domain status unless otherwise specified. No raw submitted business details or third-party graphics are reproduced. Only FRP-authored compilation, schema and documentation licensed under CC BY 4.0 International to the extent FRP holds rights. No EPA endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://19january2017snapshot.epa.gov/section608/epa-certified-refrigerant-reclaimers_.html",
+        "bytes": 35268,
+        "sha256": "f1946f08ed1f4269e3e7fd3e6365390368eb3683fe151354b44ec202b90ab683",
+        "page_last_updated": "2017-01-17",
+        "date_basis": "archived EPA site snapshot"
+      },
+      {
+        "url": "https://19january2021snapshot.epa.gov/section608/epa-certified-refrigerant-reclaimers_.html",
+        "bytes": 40883,
+        "sha256": "b967a2595bd026ddc6cbde7bfdbe9c80edb79e5c1bc292ff512d7c325c26dc0d",
+        "page_last_updated": "2020-11-23",
+        "date_basis": "archived EPA site snapshot"
+      },
+      {
+        "url": "https://www.epa.gov/section608/epa-certified-refrigerant-reclaimers",
+        "bytes": 69820,
+        "sha256": "cb2a3b46c07cde069183136248578967b92908412a781bac1b2b21a97f8be315",
+        "page_last_updated": "2026-12-09",
+        "date_basis": "live list retrieved"
+      }
+    ],
+    "original_aggregate_verification_date": "2026-12-29",
+    "cadence": "Frozen selected point-in-time listing snapshots; no automatic refresh promise"
+  },
+  "methodology": {
+    "population": "Three EPA published reclaimer-list table snapshots; rows not deduplicated entities.",
+    "aggregation": "Count one non-header listing row in the EPA reclaimer table, retain the published Yes/No/blank acceptance label, and separately count exact text U.S. in the territory column (does not include U.S. and Puerto Rico or other listed territories). The historical snapshot URL date is not the page last-updated date; the live page retrieval date is not the page last-updated date. Three point observations only; no entity matching, imputation, facility deduplication or causal inference. Historical table has a separate Contact column, current table folds contact/address into the listing; only shared acceptance and territory columns are used.",
+    "limitations": "Listing rows are not necessarily distinct legal companies, facilities, physical operating locations or current certified operations. Territory labels are reported coverage descriptions, not independently verified service footprints. Literal U.S. territory count is not a count of all companies serving the United States. No capacity, volume, ownership, concentration, entry/exit, closure, acquisition, certification transition, supplier relationship, commercial lead, order or purchase inferred. Blank outside-company response remains unknown rather than No. Raw names, contact details, addresses and source HTML are not redistributed. The snapshots are not a complete annual series.",
+    "related_dataset_ids": [
+      "frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025",
+      "frp-epa-national-refrigerant-received-mass-2010-2025"
+    ],
+    "related_dataset_relationship": "Separate listing records from national reported mass flows; do not combine as capacity or market shares."
+  },
+  "field_dictionary": {
+    "snapshot_or_retrieval_date": "Archive snapshot date for historical pages; observation date for live page.",
+    "date_basis": "Whether the first date is archived EPA site snapshot or retrieval of current page.",
+    "source_page_last_updated": "Displayed source page last updated date, not certification or change date.",
+    "listing_rows": "Non-header tabular listing rows, not distinct facilities/companies.",
+    "outside_company_yes": "Rows with explicit Yes in acceptance field.",
+    "outside_company_no": "Rows with explicit No in acceptance field.",
+    "outside_company_blank": "Blank acceptance response count (unknown).",
+    "literal_us_territory_rows": "Exact literal U.S. in territory cell; not all U.S.-service listings.",
+    "source_url": "Original official EPA list snapshot URL."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public domain; EPA attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). EPA-certified refrigerant reclaimer listings: three historical snapshots, 2017–2026 (v1.0.0). Derived from official EPA reclaimer list snapshots, verified December 29, 2026.",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "temporal_coverage": "EPA archived January 2017 and January 2021, live check December 29, 2026",
+    "update_frequency": "Frozen historical compilation"
+  },
+  "canonical_csv": {
+    "file": "epa-certified-reclaimer-listing-snapshots-2017-2026.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-certified-reclaimer-listing-snapshots-2017-2026/1.0.0/epa-certified-reclaimer-listing-snapshots-2017-2026.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 605,
+    "sha256": "c313123f31a1619813211a6609fc4d2772b2a9651ed04fdee67c4d21c53b4960",
+    "records": 3,
+    "fields": [
+      "snapshot_or_retrieval_date",
+      "date_basis",
+      "source_page_last_updated",
+      "listing_rows",
+      "outside_company_yes",
+      "outside_company_no",
+      "outside_company_blank",
+      "literal_us_territory_rows",
+      "source_url"
+    ],
+    "record_key": [
+      "snapshot_or_retrieval_date"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "representations": [
+    {
+      "file": "epa-certified-reclaimer-listing-snapshots-2017-2026.json",
+      "bytes": 1771,
+      "sha256": "4b07ff05b0bd8595e3ff63648966b0b52fc8aaf7dd1cf02d0432a35509a09cf2",
+      "roundtrip_csv_sha256": "c313123f31a1619813211a6609fc4d2772b2a9651ed04fdee67c4d21c53b4960",
+      "media_type": "application/json"
+    },
+    {
+      "file": "epa-certified-reclaimer-listing-snapshots-2017-2026.jsonl",
+      "bytes": 1067,
+      "sha256": "23147db0681bfaa12bfb960a62efb4749860b88796104106ff933896be41c261",
+      "roundtrip_csv_sha256": "c313123f31a1619813211a6609fc4d2772b2a9651ed04fdee67c4d21c53b4960",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "epa-certified-reclaimer-listing-snapshots-2017-2026.md",
+      "bytes": 2705,
+      "sha256": "6eb3cebf747deb149e6c68c57d8b841d8cf3a12152fb66b759d51296089a2e2d",
+      "roundtrip_csv_sha256": "c313123f31a1619813211a6609fc4d2772b2a9651ed04fdee67c4d21c53b4960",
+      "media_type": "text/markdown"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "dataset_id": "frp-epa-certified-reclaimer-listing-snapshots-2017-2026",
+  "version": "1.0.0",
+  "csv_sha256": "c313123f31a1619813211a6609fc4d2772b2a9651ed04fdee67c4d21c53b4960",
+  "fields": [
+    "snapshot_or_retrieval_date",
+    "date_basis",
+    "source_page_last_updated",
+    "listing_rows",
+    "outside_company_yes",
+    "outside_company_no",
+    "outside_company_blank",
+    "literal_us_territory_rows",
+    "source_url"
+  ],
+  "records": [
+    {
+      "snapshot_or_retrieval_date": "2017-01-19",
+      "date_basis": "archived EPA site snapshot",
+      "source_page_last_updated": "2017-01-17",
+      "listing_rows": "60",
+      "outside_company_yes": "58",
+      "outside_company_no": "2",
+      "outside_company_blank": "0",
+      "literal_us_territory_rows": "46",
+      "source_url": "https://19january2017snapshot.epa.gov/section608/epa-certified-refrigerant-reclaimers_.html"
+    },
+    {
+      "snapshot_or_retrieval_date": "2021-01-19",
+      "date_basis": "archived EPA site snapshot",
+      "source_page_last_updated": "2020-11-23",
+      "listing_rows": "65",
+      "outside_company_yes": "62",
+      "outside_company_no": "3",
+      "outside_company_blank": "0",
+      "literal_us_territory_rows": "50",
+      "source_url": "https://19january2021snapshot.epa.gov/section608/epa-certified-refrigerant-reclaimers_.html"
+    },
+    {
+      "snapshot_or_retrieval_date": "2026-12-29",
+      "date_basis": "live list retrieved",
+      "source_page_last_updated": "2026-12-09",
+      "listing_rows": "53",
+      "outside_company_yes": "50",
+      "outside_company_no": "2",
+      "outside_company_blank": "1",
+      "literal_us_territory_rows": "44",
+      "source_url": "https://www.epa.gov/section608/epa-certified-refrigerant-reclaimers"
+    }
+  ]
+}

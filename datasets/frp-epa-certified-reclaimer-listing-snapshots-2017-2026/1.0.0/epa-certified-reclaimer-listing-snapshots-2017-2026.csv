@@ -1,0 +1,4 @@
+snapshot_or_retrieval_date,date_basis,source_page_last_updated,listing_rows,outside_company_yes,outside_company_no,outside_company_blank,literal_us_territory_rows,source_url
+2017-01-19,archived EPA site snapshot,2017-01-17,60,58,2,0,46,https://19january2017snapshot.epa.gov/section608/epa-certified-refrigerant-reclaimers_.html
+2021-01-19,archived EPA site snapshot,2020-11-23,65,62,3,0,50,https://19january2021snapshot.epa.gov/section608/epa-certified-refrigerant-reclaimers_.html
+2026-12-29,live list retrieved,2026-12-09,53,50,2,1,44,https://www.epa.gov/section608/epa-certified-refrigerant-reclaimers
