@@ -587,6 +587,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-eia-arizona-battery-2025-schedule-benchmark",
+      "title": "Arizona battery generators: 2025 reported operating schedule benchmark",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-eia-arizona-battery-2025-schedule-benchmark/1.0.0/manifest.json",
+          "documentation": "datasets/frp-eia-arizona-battery-2025-schedule-benchmark/1.0.0/README.md",
+          "data": "datasets/frp-eia-arizona-battery-2025-schedule-benchmark/1.0.0/eia-arizona-battery-2025-schedule-benchmark.csv",
+          "representations": "representations/frp-eia-arizona-battery-2025-schedule-benchmark/1.0.0/manifest.json",
+          "sha256": "8ac9e1323779f10d1abd060e39e879c8c5f5eea70ab56eb799993a7caf46f30b",
+          "records": 3,
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/arizona-battery-startup-benchmark/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }
