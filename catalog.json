@@ -193,7 +193,11 @@
           "representations": "representations/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/manifest.json",
           "sha256": "de640d2e704c2a7ad97c133c48916ee8164974028220936d194d866466a9f7ba",
           "records": 191,
-          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/"
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-generator-year-end-cohort-units-2023-2025/tree/40143fcd9656181b9cd2a5d7b226a54fe2b978ad",
+            "zenodo": "https://doi.org/10.5281/zenodo.25743190"
+          }
         }
       ],
       "lifecycle": "static_historical"
@@ -211,7 +215,29 @@
           "representations": "representations/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/manifest.json",
           "sha256": "75ae4056be7cf04667891ecf248d7b2ec8042c3c52f4c9b62d507094acc945c4",
           "records": 191,
-          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/"
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-generator-year-end-cohort-nameplate-mw-2023-2025/tree/5331d4785cda9a697fff409b5472194cfedfbca0",
+            "zenodo": "https://doi.org/10.5281/zenodo.25743265"
+          }
+        }
+      ],
+      "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-epa-refrigerant-reclamation-trends-national-2024-2025",
+      "title": "U.S. reported refrigerant reclamation and received mass, 2024–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/README.md",
+          "data": "datasets/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/epa-national-refrigerant-reclamation-2024-2025.csv",
+          "representations": "representations/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/manifest.json",
+          "sha256": "1f72b48fdfcf8c4c0666590d9055b85436fb61eea1e9a10bb11df3a3848466b5",
+          "records": 8,
+          "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/"
         }
       ],
       "lifecycle": "static_historical"

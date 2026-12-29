@@ -1,0 +1,9 @@
+metric_id,reported_category_or_flow,reported_flow,aggregation_level,geographic_scope,comparison_year,latest_reporting_year,unit,reported_2024_pounds,reported_2025_pounds,primary_source,verified_date
+reclaim-hfc,HFC category,reclaimed,broad_category,United States,2024,2025,pounds,11823824,12891292,https://www.epa.gov/system/files/documents/2026-08/section-608-total-material-reclaimed-2017-2025.xlsx,2026-12-27
+reclaim-ods,ODS category,reclaimed,broad_category,United States,2024,2025,pounds,6193506,5521251,https://www.epa.gov/system/files/documents/2026-08/section-608-total-material-reclaimed-2017-2025.xlsx,2026-12-27
+reclaim-combined,Combined reclaimed mass,reclaimed,broad_category_total,United States,2024,2025,pounds,18017330,18412543,https://www.epa.gov/system/files/documents/2026-08/section-608-total-material-reclaimed-2017-2025.xlsx,2026-12-27
+reclaim-r404a,R-404A,reclaimed,detailed_category,United States,2024,2025,pounds,1152761,1348794,https://www.epa.gov/system/files/documents/2026-08/section-608-quantity-reclaimed-2000-2025_0.xlsx,2026-12-27
+reclaim-hfc134a,HFC-134a,reclaimed,detailed_category,United States,2024,2025,pounds,2590170,2955088,https://www.epa.gov/system/files/documents/2026-08/section-608-quantity-reclaimed-2000-2025_0.xlsx,2026-12-27
+reclaim-r410a,R-410A,reclaimed,detailed_category,United States,2024,2025,pounds,6573726,6495147,https://www.epa.gov/system/files/documents/2026-08/section-608-quantity-reclaimed-2000-2025_0.xlsx,2026-12-27
+reclaim-otherhfc,Other HFCs (grouped),reclaimed,detailed_category,United States,2024,2025,pounds,953057,1563970,https://www.epa.gov/system/files/documents/2026-08/section-608-quantity-reclaimed-2000-2025_0.xlsx,2026-12-27
+reclaim-received,Total refrigerant received,received,separate_total,United States,2024,2025,pounds,17716607,17797475,https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf,2026-12-27

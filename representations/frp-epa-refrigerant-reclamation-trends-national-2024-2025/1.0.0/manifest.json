@@ -1,0 +1,104 @@
+{
+  "dataset_id": "frp-epa-refrigerant-reclamation-trends-national-2024-2025",
+  "version": "1.0.0",
+  "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
+  "canonical_csv": {
+    "file": "epa-national-refrigerant-reclamation-2024-2025.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-refrigerant-reclamation-trends-national-2024-2025/1.0.0/epa-national-refrigerant-reclamation-2024-2025.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 1937,
+    "sha256": "1f72b48fdfcf8c4c0666590d9055b85436fb61eea1e9a10bb11df3a3848466b5",
+    "records": 8,
+    "fields": [
+      "metric_id",
+      "reported_category_or_flow",
+      "reported_flow",
+      "aggregation_level",
+      "geographic_scope",
+      "comparison_year",
+      "latest_reporting_year",
+      "unit",
+      "reported_2024_pounds",
+      "reported_2025_pounds",
+      "primary_source",
+      "verified_date"
+    ],
+    "record_key": [
+      "metric_id"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency (EPA)",
+    "report": "Section 608 Summary of Refrigerant Reclamation Trends",
+    "url": "https://www.epa.gov/section608/summary-refrigerant-reclamation-trends",
+    "rights_url": "https://edg.epa.gov/epa_data_license.html",
+    "rights": "Government data and published aggregate facts only. EPA default data license states data are public domain except where otherwise noted; the exact three official files contain national aggregate masses, not company-level, transaction-level or protected third-party content. FRP-authored structure, compilation, metadata and documentation licensed CC BY 4.0 only to extent FRP holds rights. Underlying government facts stay public domain/nonexclusive. No EPA endorsement. No individual reclaimer identity, volume, location, contact or transactions, privately enriched purchasing records, or proprietary customer information.",
+    "source_vintages": [
+      {
+        "url": "https://www.epa.gov/system/files/documents/2026-08/section-608-total-material-reclaimed-2017-2025.xlsx",
+        "bytes": 9967,
+        "sha256": "ba96097972f065826f910a918100629260c81b9e6541e384dba03a695632c317",
+        "role": "Broad reclaimed material by year, original 2017–2025 workbook"
+      },
+      {
+        "url": "https://www.epa.gov/system/files/documents/2026-08/section-608-quantity-reclaimed-2000-2025_0.xlsx",
+        "bytes": 18128,
+        "sha256": "365deb83f0a569fe15c83c00709e0280170899b539baf1975269986068a60442",
+        "role": "Detailed quantity reclaimed workbook 2000–2025, selected national categories"
+      },
+      {
+        "url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf",
+        "bytes": 137930,
+        "sha256": "a89c6b0d522964c0258df4678c66c8ca8c30507c235588d32cd1c0fccc669d2d",
+        "role": "Total received calendar-year report 2010–2025"
+      }
+    ],
+    "original_verification_date": "2026-12-27",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Static FRP historical benchmark; underlying official reported series periodically updated."
+  },
+  "methodology": {
+    "population": "Eight selected national aggregate measures from the published FRP comparative table, calendar years 2024 and 2025; no respondent-level data.",
+    "aggregation": "Independent reconciliation December 29 of both source-year values against three official files; two pound 2024 denominator difference preserved, not imputed. Computed combined mass only from broad categories.",
+    "limitations": "Eight selected quantitative national calendar-year records normalized from publicly published FRP research already verified December 27, 2026. This is a new numerical representation, not a preexisting website CSV or the full EPA reporting series. Clean Air Act Section 608 reclaimer reporting underlies the figures; HFC received reporting began in 2017. Broad HFC and ODS categories overlap the detailed HFC rows; do not sum those levels. Combined reclaimed mass is calculated from the two broad workbook category rows, not a separate source row. Received and reclaimed are different national total reporting flows, not matched batches, inventories, yields or rates. ODS blends may contain mixtures; Other HFCs is grouped material rather than one species. Detailed workbook 2024 HFC 11,823,825 and ODS 6,193,507 sum 18,017,332 pounds (two above 18,017,330 in broad workbook; one pound per category). Preserve broad values as reported, no correction/imputation. Broad and detailed 2025 both sum 18,412,543 pounds. Neither reported mass nor change establishes current capacity, purchase requirements, supplier share, compliance, or a supply forecast. The ninth, qualitative methodology row in original research is not a quantitative record and is documented here instead."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts; no endorsement, personal data or restricted third-party data",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). U.S. reported refrigerant reclamation and received mass, 2024–2025 (v1.0.0). Source: U.S. Environmental Protection Agency, Section 608 national reclaimed and received reporting 2024–2025; original check December 27 and independent reconciliation December 29, 2026.",
+  "representations": [
+    {
+      "file": "epa-national-refrigerant-reclamation-2024-2025.json",
+      "bytes": 5084,
+      "sha256": "63f3c4259e09305104e0f61af5e133280496372215fe5924063e0305db96ef47",
+      "roundtrip_csv_sha256": "1f72b48fdfcf8c4c0666590d9055b85436fb61eea1e9a10bb11df3a3848466b5",
+      "media_type": "application/json"
+    },
+    {
+      "file": "epa-national-refrigerant-reclamation-2024-2025.jsonl",
+      "bytes": 3730,
+      "sha256": "f658c0bb167e88e4842b7513f6b76d03b6337d992c4b25fd249f16834f4c6d6b",
+      "roundtrip_csv_sha256": "1f72b48fdfcf8c4c0666590d9055b85436fb61eea1e9a10bb11df3a3848466b5",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "epa-national-refrigerant-reclamation-2024-2025.md",
+      "bytes": 4913,
+      "sha256": "9a139e78428f7efba13aa1bb5d08036732bbeda885ae51c143e927db97a4e561",
+      "roundtrip_csv_sha256": "1f72b48fdfcf8c4c0666590d9055b85436fb61eea1e9a10bb11df3a3848466b5",
+      "media_type": "text/markdown"
+    }
+  ]
+}
