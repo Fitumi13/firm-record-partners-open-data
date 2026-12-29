@@ -239,7 +239,8 @@
           "records": 8,
           "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/epa-refrigerant-reclamation-national-2024-2025/tree/502b5d8f56d0c8dd1b96414c4d624d71dbc31aea"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/epa-refrigerant-reclamation-national-2024-2025/tree/502b5d8f56d0c8dd1b96414c4d624d71dbc31aea",
+            "zenodo": "https://doi.org/10.5281/zenodo.25743996"
           }
         }
       ],
@@ -279,10 +280,31 @@
           "representations": "representations/frp-eia-us-national-biofuel-capacity-2026/1.0.0/manifest.json",
           "sha256": "d67a266e363400d0560a9411fde2a77a7243883d0c8c2fdd7e401f72e796bd2b",
           "records": 3,
-          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/"
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-us-national-biofuel-capacity-2026/tree/d710a6aea63ba4ed5110399291df48943707eb64"
+          }
         }
       ],
       "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-eia-national-biofuel-capacity-history-2022-2026",
+      "title": "U.S. biofuel production capacity and reported plant counts by national fuel category, 2022–2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/README.md",
+          "data": "datasets/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/eia-national-biofuel-capacity-history-2022-2026.csv",
+          "representations": "representations/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/manifest.json",
+          "sha256": "b5adbd77b13e80f59bf88b4fa56cbd26c3f21a49312b198b7518b6680738dd48",
+          "records": 15,
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

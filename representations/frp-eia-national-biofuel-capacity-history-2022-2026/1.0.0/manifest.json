@@ -1,0 +1,240 @@
+{
+  "dataset_id": "frp-eia-national-biofuel-capacity-history-2022-2026",
+  "version": "1.0.0",
+  "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/",
+  "canonical_csv": {
+    "file": "eia-national-biofuel-capacity-history-2022-2026.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/eia-national-biofuel-capacity-history-2022-2026.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 3693,
+    "sha256": "b5adbd77b13e80f59bf88b4fa56cbd26c3f21a49312b198b7518b6680738dd48",
+    "records": 15,
+    "fields": [
+      "fuel_category",
+      "measurement_date",
+      "release_date",
+      "geographic_scope",
+      "reported_plant_count",
+      "reported_production_capacity_thousand_barrels_per_day",
+      "source_report",
+      "source_workbook",
+      "source_report_format",
+      "verified_date"
+    ],
+    "record_key": [
+      "fuel_category",
+      "measurement_date"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Energy Information Administration (EIA)",
+    "report": "Annual archived U.S. biofuel plant production capacity reports, 2022–2026",
+    "url": "https://www.eia.gov/biofuels/capacity/archive/",
+    "rights_url": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rights": "EIA government factual national aggregate amounts and reported plant counts only; official copyright/reuse policy permits use with attribution unless otherwise noted. No third-party content, facility names, locations, state-level capacity, asset-level schedules or private commercial data. FRP-authored structure, documentation and original synthesis licensed CC BY 4.0 only to extent FRP holds rights. Underlying federal facts remain public domain; no government endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2022/index.php",
+        "bytes": 62953,
+        "sha256": "a0060c013774608aeda7aedbf1a94129ce24e7f317fb3db6e79a8f17215cc5a8",
+        "role": "National report summary, 2022"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2022/biodieselcapacity.xlsx",
+        "bytes": 17246,
+        "sha256": "ba268e2cfdb7bd96a798c9bf065434c42488c91df6248e45ad7d526daa2a48e3",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2022/index.php",
+        "bytes": 63069,
+        "sha256": "09c9f97b270b809f776824796b5d8caade1d336add35343d4a3baca82012a203",
+        "role": "National report summary, 2022"
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2022/ethanolcapacity.xlsx",
+        "bytes": 24940,
+        "sha256": "0ce72326cf086461a045cd735d7e46b588ebe5c63538afe4b482fc877bf153d8",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2022/index.php",
+        "bytes": 63616,
+        "sha256": "2a590bc42434f75983e57706cb0b3214c5ac949dd5f15078655a78a1618f01b7",
+        "role": "National report summary, 2022"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2022/renewablescapacity.xlsx",
+        "bytes": 12735,
+        "sha256": "61f2bc41e47b12157c465a9ac134ec44a0e03160530b54f23fdebf343d0ac8da",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2023/index.php",
+        "bytes": 62976,
+        "sha256": "c3a1e4d51cf28829aae4bed5a4ab9fa22b81b826b2c821b3939443a44aa7a27d",
+        "role": "National report summary, 2023"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2023/biodieselcapacity.xlsx",
+        "bytes": 16594,
+        "sha256": "18fe740030a094b4cb0741334110150bef1a4433a3a577af5ac1eabbd18cd787",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2023/index.php",
+        "bytes": 63043,
+        "sha256": "ae0e8b8068fde2ccb221d459d188cf295a6445e929721ff3ff896af0f00135e3",
+        "role": "National report summary, 2023"
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2023/ethanolcapacity.xlsx",
+        "bytes": 23221,
+        "sha256": "aca44f88bea139426f0222adfe8afa30b583943209d485b0f11734a568ebdb94",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2023/index.php",
+        "bytes": 63664,
+        "sha256": "abd07f99008964b44b71850dbadcfdf0e9450ad386a40eb01f53346050e472ab",
+        "role": "National report summary, 2023"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2023/renewablescapacity.xlsx",
+        "bytes": 14193,
+        "sha256": "082aaa2c92f7be4cf14c0d57a474db714dcab796c97483de82f52820cf973a43",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2024/index.php",
+        "bytes": 62969,
+        "sha256": "9a892511ab331cf8578a3054b539ee8f2dddd8caaf8dff4a3049baeb70c542fe",
+        "role": "National report summary, 2024"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2024/biodieselcapacity.xlsx",
+        "bytes": 16282,
+        "sha256": "b5cce715638394fdf84ff5a04dff50d072bf7bfb64b4161b9dea25f0893b7031",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2024/index.php",
+        "bytes": 63037,
+        "sha256": "8c0b2a11623c9c8a250b78e180dcb2d56790b1819478db9f50bb7d79b8aee70e",
+        "role": "National report summary, 2024"
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2024/ethanolcapacity.xlsx",
+        "bytes": 23335,
+        "sha256": "637d35aabefb5e5a7f093941b745ac476a832515e7e91c7f7d84d5629cc2f875",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2024/index.php",
+        "bytes": 63660,
+        "sha256": "356cf91cb53212cdea2b425387e45b77267b1f942a37429bcac0c25bdf7de7d0",
+        "role": "National report summary, 2024"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2024/renewablescapacity.xlsx",
+        "bytes": 14368,
+        "sha256": "3404b86652c35c383ae6131e09593fe322d3495f150f9be8db139b1a81647d2a",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2025/index.php",
+        "bytes": 62959,
+        "sha256": "81d141fa649a9158c2446979dd85a677b3be24dcd3fe234c4d85b26385e05942",
+        "role": "National report summary, 2025"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biodiesel/capacity/archive/2025/biodieselcapacity.xlsx",
+        "bytes": 16009,
+        "sha256": "0e1eff40141c4ba44bfcc086a912bc6817eb115794f40805ebd4a8808667162b",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2025/index.php",
+        "bytes": 63025,
+        "sha256": "b03c01b78cea62d6622bac6053a67b3bc4eba448cd6e22770131d698b4287808",
+        "role": "National report summary, 2025"
+      },
+      {
+        "url": "https://www.eia.gov/petroleum/ethanolcapacity/archive/2025/ethanolcapacity.xlsx",
+        "bytes": 23446,
+        "sha256": "813643d1a0a013934369524ed6f24b16d0f31bbbcc643bd711edaef634b26f7a",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2025/index.php",
+        "bytes": 63678,
+        "sha256": "ff1507cdca771cd195d1253d6fab3bca03603fbd3ff38bd223b7713615babe1f",
+        "role": "National report summary, 2025"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/renewable/capacity/archive/2025/renewablescapacity.xlsx",
+        "bytes": 14162,
+        "sha256": "dd3831aa91adc7c4bcdf75a6e1701979641a0891f4d0909d7a61c5d73b4050bb",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/capacity/archive/2026/index.php",
+        "bytes": 53579,
+        "sha256": "222206c3a0bb90a58b08c53d51f64c27fe307a4ce28c3171de21f3be12cd19b3",
+        "role": "National report summary, 2026"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/capacity/archive/2026/biofuelscapacity.xlsx",
+        "bytes": 22297,
+        "sha256": "827bbc14c36ff90efc2b43d445ec33263ed4ceae09f78d8a551e09aee7a7b560",
+        "role": "Independent edition plant-count corroboration only; source workbook records not redistributable within this release scope."
+      }
+    ],
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Static historical edition covering annual reporting vintages; no future update commitment."
+  },
+  "methodology": {
+    "population": "Three national category aggregate rows per annual January 1 measurement, 2022–2026; 15 rows. Official report national summary totals only.",
+    "aggregation": "Extract reported plant count and reported production capacity in Mb/d from each official report national total row; match category/year and corroborate counts against edition workbook. No cross-edition individual identity matching, state level or source suppressed cell reconstruction.",
+    "limitations": "Fifteen national fuel-category/year rows, three categories per January 1 annual measurement, 2022–2026. The daily capacity values are the official national report totals in thousand barrels per day (Mb/d), not plant sums of rounded millions of gallons per year or converted quantities. Separate EIA national reports in 2022–2025 present daily plus annual values; the 2026 combined national report presents daily values. The 2026 plant workbook changes City to Facility and reporting notes about co-processing evolve; compare reported category totals, not individual sites or operational transitions. Some plant file cells are suppressed and individual rounded annual rows do not fully reconcile to source headline amounts; no suppressed values reconstructed or imputed. All 13 public reports verified; plant counts corroborated within each edition against corresponding workbooks, not cross-edition identity matching. Reported production capacity is not measured output, utilization, forecast, availability, procurement, purchases or equipment requirements. Counts are reported plants, not unique legal companies or independently verified current operations. No individual or state-specific data included. This newly normalized historical comparison is distinct from FRP’s 2026 national sum of displayed rounded annual capacity fields; do not treat those measures as interchangeable. Existing FRP 2026 research provides context, not a preexisting 2022–2026 website CSV. Frozen historical release."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts; no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). U.S. biofuel production capacity and reported plant counts by national fuel category, 2022–2026 (v1.0.0). Source: EIA official archived U.S. biofuel production capacity reports 2022–2026; independently verified December 29, 2026.",
+  "representations": [
+    {
+      "file": "eia-national-biofuel-capacity-history-2022-2026.json",
+      "bytes": 8975,
+      "sha256": "a86d5e658fa4ad667fc09224647592e2941c09239a91c57bd60d568d6caffb59",
+      "roundtrip_csv_sha256": "b5adbd77b13e80f59bf88b4fa56cbd26c3f21a49312b198b7518b6680738dd48",
+      "media_type": "application/json"
+    },
+    {
+      "file": "eia-national-biofuel-capacity-history-2022-2026.jsonl",
+      "bytes": 7137,
+      "sha256": "b262f223a237ea567c97cf89dd8377c2970591688849058a2a45815e5606659d",
+      "roundtrip_csv_sha256": "b5adbd77b13e80f59bf88b4fa56cbd26c3f21a49312b198b7518b6680738dd48",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "eia-national-biofuel-capacity-history-2022-2026.md",
+      "bytes": 6817,
+      "sha256": "0809894c5aa0688f79321fe512572a6c35f552ed59bbc477c14104e61498ce00",
+      "roundtrip_csv_sha256": "b5adbd77b13e80f59bf88b4fa56cbd26c3f21a49312b198b7518b6680738dd48",
+      "media_type": "text/markdown"
+    }
+  ]
+}
