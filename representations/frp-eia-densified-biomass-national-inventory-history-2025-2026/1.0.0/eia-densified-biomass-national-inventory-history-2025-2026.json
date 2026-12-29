@@ -1,0 +1,57 @@
+{
+  "dataset_id": "frp-eia-densified-biomass-national-inventory-history-2025-2026",
+  "version": "1.0.0",
+  "csv_sha256": "42f16eaf620d8a7a3ed9deb8501827be6fb511dc8ada4c865e46bf2106fe051d",
+  "fields": [
+    "reporting_month",
+    "report_release_date",
+    "geographic_scope",
+    "table_1_inventory_records",
+    "table_1_total_reported_annual_capacity_tons",
+    "source_table",
+    "source_report",
+    "verified_date"
+  ],
+  "records": [
+    {
+      "reporting_month": "2025-09",
+      "report_release_date": "2026-01-30",
+      "geographic_scope": "United States",
+      "table_1_inventory_records": "92",
+      "table_1_total_reported_annual_capacity_tons": "13277015",
+      "source_table": "https://www.eia.gov/biofuels/biomass/archive/2025/09/csv/EIA_63C_Table_1.csv",
+      "source_report": "https://www.eia.gov/biofuels/biomass/?month=09&year=2025",
+      "verified_date": "2026-12-29"
+    },
+    {
+      "reporting_month": "2026-01",
+      "report_release_date": "2026-05-07",
+      "geographic_scope": "United States",
+      "table_1_inventory_records": "87",
+      "table_1_total_reported_annual_capacity_tons": "13394872",
+      "source_table": "https://www.eia.gov/biofuels/biomass/archive/2026/01/csv/EIA_63C_Table_1.csv",
+      "source_report": "https://www.eia.gov/biofuels/biomass/?month=01&year=2026",
+      "verified_date": "2026-12-29"
+    },
+    {
+      "reporting_month": "2026-08",
+      "report_release_date": "2026-11-12",
+      "geographic_scope": "United States",
+      "table_1_inventory_records": "87",
+      "table_1_total_reported_annual_capacity_tons": "13098872",
+      "source_table": "https://www.eia.gov/biofuels/biomass/archive/2026/08/csv/EIA_63C_Table_1.csv",
+      "source_report": "https://www.eia.gov/biofuels/biomass/?month=08&year=2026",
+      "verified_date": "2026-12-29"
+    },
+    {
+      "reporting_month": "2026-09",
+      "report_release_date": "2026-12-14",
+      "geographic_scope": "United States",
+      "table_1_inventory_records": "87",
+      "table_1_total_reported_annual_capacity_tons": "13098872",
+      "source_table": "https://www.eia.gov/biofuels/biomass/archive/2026/09/csv/EIA_63C_Table_1.csv",
+      "source_report": "https://www.eia.gov/biofuels/biomass/?month=09&year=2026",
+      "verified_date": "2026-12-29"
+    }
+  ]
+}

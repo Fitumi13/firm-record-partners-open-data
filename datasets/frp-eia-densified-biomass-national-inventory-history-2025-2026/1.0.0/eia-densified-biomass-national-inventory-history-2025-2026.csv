@@ -1,0 +1,5 @@
+reporting_month,report_release_date,geographic_scope,table_1_inventory_records,table_1_total_reported_annual_capacity_tons,source_table,source_report,verified_date
+2025-09,2026-01-30,United States,92,13277015,https://www.eia.gov/biofuels/biomass/archive/2025/09/csv/EIA_63C_Table_1.csv,https://www.eia.gov/biofuels/biomass/?month=09&year=2025,2026-12-29
+2026-01,2026-05-07,United States,87,13394872,https://www.eia.gov/biofuels/biomass/archive/2026/01/csv/EIA_63C_Table_1.csv,https://www.eia.gov/biofuels/biomass/?month=01&year=2026,2026-12-29
+2026-08,2026-11-12,United States,87,13098872,https://www.eia.gov/biofuels/biomass/archive/2026/08/csv/EIA_63C_Table_1.csv,https://www.eia.gov/biofuels/biomass/?month=08&year=2026,2026-12-29
+2026-09,2026-12-14,United States,87,13098872,https://www.eia.gov/biofuels/biomass/archive/2026/09/csv/EIA_63C_Table_1.csv,https://www.eia.gov/biofuels/biomass/?month=09&year=2026,2026-12-29

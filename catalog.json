@@ -331,6 +331,24 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-eia-densified-biomass-national-inventory-history-2025-2026",
+      "title": "U.S. densified biomass fuel national inventory and reported annual capacity, selected 2025–2026 reporting vintages",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-eia-densified-biomass-national-inventory-history-2025-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-eia-densified-biomass-national-inventory-history-2025-2026/1.0.0/README.md",
+          "data": "datasets/frp-eia-densified-biomass-national-inventory-history-2025-2026/1.0.0/eia-densified-biomass-national-inventory-history-2025-2026.csv",
+          "representations": "representations/frp-eia-densified-biomass-national-inventory-history-2025-2026/1.0.0/manifest.json",
+          "sha256": "42f16eaf620d8a7a3ed9deb8501827be6fb511dc8ada4c865e46bf2106fe051d",
+          "records": 4,
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-densified-biomass-capacity-history/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

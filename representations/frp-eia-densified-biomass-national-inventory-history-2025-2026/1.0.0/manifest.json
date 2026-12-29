@@ -1,0 +1,113 @@
+{
+  "dataset_id": "frp-eia-densified-biomass-national-inventory-history-2025-2026",
+  "version": "1.0.0",
+  "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-densified-biomass-capacity-history/",
+  "canonical_csv": {
+    "file": "eia-densified-biomass-national-inventory-history-2025-2026.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-eia-densified-biomass-national-inventory-history-2025-2026/1.0.0/eia-densified-biomass-national-inventory-history-2025-2026.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 924,
+    "sha256": "42f16eaf620d8a7a3ed9deb8501827be6fb511dc8ada4c865e46bf2106fe051d",
+    "records": 4,
+    "fields": [
+      "reporting_month",
+      "report_release_date",
+      "geographic_scope",
+      "table_1_inventory_records",
+      "table_1_total_reported_annual_capacity_tons",
+      "source_table",
+      "source_report",
+      "verified_date"
+    ],
+    "record_key": [
+      "reporting_month"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Energy Information Administration (EIA)",
+    "report": "Form EIA-63C Table 1, Monthly Densified Biomass Fuel Report (selected archived reporting vintages)",
+    "url": "https://www.eia.gov/biofuels/biomass/",
+    "rights_url": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rights": "Original federal EIA national aggregate facts only. Official EIA reuse policy allows use with attribution unless otherwise noted. No facility names, precise or state locations, small status or change subgroups, worker details, source artwork, private or commercial data. FRP-authored schema, documentation and original synthesis licensed CC BY 4.0 only to extent FRP holds rights; underlying federal facts remain public domain. No agency endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://www.eia.gov/biofuels/biomass/archive/2025/09/csv/EIA_63C_Table_1.csv",
+        "report_url": "https://www.eia.gov/biofuels/biomass/?month=09&year=2025",
+        "release_date": "2026-01-30",
+        "bytes": 5727,
+        "sha256": "1baf1b0cc6bbf5c4324f46141084efe39fdd80b10a17afdafdb74f5208cacd0c",
+        "role": "2025-09 Table 1 inventory"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biomass/archive/2026/01/csv/EIA_63C_Table_1.csv",
+        "report_url": "https://www.eia.gov/biofuels/biomass/?month=01&year=2026",
+        "release_date": "2026-05-07",
+        "bytes": 5926,
+        "sha256": "49a07d21f62c678856161f0c350f17c082bf1399191a303412d20bccbaa953f3",
+        "role": "2026-01 Table 1 inventory"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biomass/archive/2026/08/csv/EIA_63C_Table_1.csv",
+        "report_url": "https://www.eia.gov/biofuels/biomass/?month=08&year=2026",
+        "release_date": "2026-11-12",
+        "bytes": 5845,
+        "sha256": "b46fc9a17e165c75119579475be763d46e981353422ec04f7cd72042b4e22b1b",
+        "role": "2026-08 Table 1 inventory"
+      },
+      {
+        "url": "https://www.eia.gov/biofuels/biomass/archive/2026/09/csv/EIA_63C_Table_1.csv",
+        "report_url": "https://www.eia.gov/biofuels/biomass/?month=09&year=2026",
+        "release_date": "2026-12-14",
+        "bytes": 5845,
+        "sha256": "b46fc9a17e165c75119579475be763d46e981353422ec04f7cd72042b4e22b1b",
+        "role": "2026-09 Table 1 inventory"
+      }
+    ],
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Frozen selected report-vintage comparison; no future refresh promised."
+  },
+  "methodology": {
+    "population": "Four selected national Table 1 source inventory vintages; no facility-level records published.",
+    "aggregation": "Reconcile unique state/name source labels privately, exclude footer and blank lines, sum only numeric reported annual capacity, retain independent reporting and publication dates. No interpolation or imputation.",
+    "limitations": "Four independently verified selected Form EIA-63C Table 1 national inventory snapshots (September 2025, January 2026, August 2026, September 2026). Record counts are distinct source-reported inventory labels, not independently verified unique organizations or operating facilities. Rated annual capacity is the sum of reported numeric annual capacity in tons for all listed records across reported statuses, not production, available capacity, or evidence of equipment orders. No missing values or suppression were imputed. The August and September table files are byte-identical; this does not establish unchanged actual operations. This is a selected comparison, not a continuous or exhaustive monthly series. Do not mix these Table 1 inventory counts with monthly respondent counts (a different reporting grain). No changes in operating status, new openings, closures, individual identities, state or low-count subgroup data are disclosed in this package. No automatic update promise; original archived report vintage is retained."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts; no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). U.S. densified biomass fuel national inventory and reported annual capacity, selected 2025–2026 reporting vintages (v1.0.0). Source: EIA Form EIA-63C Table 1, independently reconciled December 29, 2026.",
+  "representations": [
+    {
+      "file": "eia-densified-biomass-national-inventory-history-2025-2026.json",
+      "bytes": 2296,
+      "sha256": "480ec95c3ddaaab1ab3fc907e94a01d71704585c6c6acdf5d1ed5e991669045a",
+      "roundtrip_csv_sha256": "42f16eaf620d8a7a3ed9deb8501827be6fb511dc8ada4c865e46bf2106fe051d",
+      "media_type": "application/json"
+    },
+    {
+      "file": "eia-densified-biomass-national-inventory-history-2025-2026.jsonl",
+      "bytes": 1552,
+      "sha256": "5db1d4f2bf9618c8be6a1d2412d44c3460742b68c08ae004dfc6b012a9846c36",
+      "roundtrip_csv_sha256": "42f16eaf620d8a7a3ed9deb8501827be6fb511dc8ada4c865e46bf2106fe051d",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "eia-densified-biomass-national-inventory-history-2025-2026.md",
+      "bytes": 3318,
+      "sha256": "3fcf7e00d92d58b463a6a232e3b709b2c5c145064e7987e66e6f3d97f4bef980",
+      "roundtrip_csv_sha256": "42f16eaf620d8a7a3ed9deb8501827be6fb511dc8ada4c865e46bf2106fe051d",
+      "media_type": "text/markdown"
+    }
+  ]
+}
