@@ -703,6 +703,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-usda-school-equipment-funding-concentration-by-round-2009-2026",
+      "title": "Where USDA school equipment funding was concentrated across 14 complete historical rounds",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-usda-school-equipment-funding-concentration-by-round-2009-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-usda-school-equipment-funding-concentration-by-round-2009-2026/1.0.0/README.md",
+          "data": "datasets/frp-usda-school-equipment-funding-concentration-by-round-2009-2026/1.0.0/usda-school-equipment-funding-concentration-by-round-2009-2026.csv",
+          "representations": "representations/frp-usda-school-equipment-funding-concentration-by-round-2009-2026/1.0.0/manifest.json",
+          "sha256": "7dc8d9a41bd3fc13290e6ab30d2f60d56cb50f0b68974284dc5fbbb0cea0c21f",
+          "records": 16,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-school-equipment-funding-history/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

@@ -1,0 +1,228 @@
+{
+  "dataset_id": "frp-usda-school-equipment-funding-concentration-by-round-2009-2026",
+  "version": "1.0.0",
+  "title": "Where USDA school equipment funding was concentrated across 14 complete historical rounds",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-school-equipment-funding-history/",
+  "distribution": {
+    "file": "usda-school-equipment-funding-concentration-by-round-2009-2026.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-usda-school-equipment-funding-concentration-by-round-2009-2026/1.0.0/usda-school-equipment-funding-concentration-by-round-2009-2026.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 3613,
+    "sha256": "7dc8d9a41bd3fc13290e6ab30d2f60d56cb50f0b68974284dc5fbbb0cea0c21f",
+    "records": 16,
+    "fields": [
+      "funding_round_id",
+      "fiscal_year",
+      "jurisdictions_expected",
+      "jurisdictions_reported",
+      "jurisdictions_blank",
+      "coverage_status",
+      "recalculated_listed_funding_usd",
+      "top_five_jurisdictions_rank_order",
+      "top_five_funding_usd",
+      "top_five_share_pct",
+      "verified_date",
+      "source_url"
+    ],
+    "record_key": [
+      "funding_round_id"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Department of Agriculture, Food and Nutrition Service/Food and Nutrition Administration (USDA)",
+    "report": "National School Lunch Program Equipment Assistance Grants, State Awards FY 2009–2026",
+    "url": "https://www.fna.usda.gov/nslp/equipment-assistance-grants",
+    "rights_url": "https://www.usda.gov/about-usda/policies-and-links",
+    "rights": "Underlying U.S. federal government funding-allocation facts are public domain. USDA official digital rights policy permits reuse of public-domain information with attribution and identifies exceptions; the relevant state-awards table is agency fiscal data and has no third-party restriction identified. FRP-authored analysis, documentation and schema are licensed CC BY 4.0 International only to the extent FRP holds rights. No raw workbook, source branding, individual school, recipient, dealer, personal record, restricted content, customer-specific or proprietary purchasing enrichment is distributed. No USDA endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://www.fna.usda.gov/sites/default/files/resource-files/nslp-equipmentAssistanceGrants2026.xlsx",
+        "bytes": 31043,
+        "sha256": "43b68d844661552f4452e6999c41a77dab50aae8124acd02765b1554208e73c7",
+        "role": "Original public agency workbook linked on source page updated August 24, 2026. Not redistributed."
+      }
+    ],
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Static historical source workbook edition; no future refresh automatically promised."
+  },
+  "methodology": {
+    "population": "54 jurisdiction labels,16 historical funding columns across15 fiscal-year labels. 864 potential source cells,822 positive,42 blank,0 explicit zero/negative. Blank cells excluded from sums; not imputed.",
+    "aggregation": "One row for each of the 16 official workbook funding columns. Compute amount ranking and top-five share only when all 54 listed jurisdiction amounts are numeric. The five jurisdiction names are ranked in descending amount. Preserve FY2013 and FY2026 rows and the exact 38 and four blanks, and use NOT_COMPARABLE in top-five fields instead of imputing missing amounts. Compare shares on the recalculated nonblank totals (all 54 in complete columns), not source-reported totals. No top-five cutoff ties or exact ties among the five in complete rounds. Median over 14 unrounded shares. The source population is identical to the national round history and cumulative jurisdiction totals; the additional statistic is the within-round concentration and rank order, not a duplicate national total.",
+    "calculation": "Read exact numeric OOXML cell values as Decimal; sum before rounding to cents, ROUND_HALF_UP; source minus calculated sign. Compute percentages and median using unrounded exact Decimal values and round once to two decimal places. Rank jurisdictions by numeric amount, with alphabetical label only as deterministic tie-breaker (no top-five ties in complete rounds). The denominator is the recalculated sum of 54 numeric cells, not source-reported rounded total. The same underlying funding population appears in the companion datasets; do not add them.",
+    "limitations": "Concentration is calculated only for the 14 funding columns with all 54 jurisdiction amounts reported. FY2013 and FY2026 contain 38 and four blanks, respectively; all concentration fields are explicitly NOT_COMPARABLE for these two rounds, not zero. The full population is the workbook’s 54 listed jurisdictions, not every school, district or possible jurisdiction. Historical funding amounts listed by USDA, not expenditures, school-level awards, refrigeration-only spending, payments, individual purchases, supplier revenue or current procurement opportunities. The 54 workbook jurisdictions include states and other listed jurisdictions; no unlisted fiscal year is inferred or filled. FY2009 ARRA and FY2022 two distinct columns are preserved. The page was updated August 24, 2026; this is the source-page date, not a grant-award date. No automatic update commitment.",
+    "reconciliation": {
+      "jurisdictions": 54,
+      "funding_rounds": 16,
+      "fiscal_year_labels": 15,
+      "possible_jurisdiction_round_cells": 864,
+      "positive_cells": 822,
+      "blank_cells": 42,
+      "literal_zero_cells": 0,
+      "source_reported_grand_total_unrounded_usd": "500433798.64724028",
+      "recalculated_all_nonblank_cells_unrounded_usd": "500433797.678848815445",
+      "source_minus_recalculated_unrounded_usd": "0.968391464555",
+      "reported_grand_total_usd": "500433798.65",
+      "recalculated_grand_total_usd": "500433797.68",
+      "source_minus_recalculated_usd": "0.97",
+      "sum_source_reported_round_totals_unrounded_usd": "500433798.6472402494",
+      "sum_source_reported_jurisdiction_totals_unrounded_usd": "500433797.67884883459",
+      "sum_of_display_rounded_round_recalculated_usd": "500433797.68",
+      "sum_of_display_rounded_jurisdiction_recalculated_usd": "500433797.63",
+      "max_abs_source_vs_calculated_jurisdiction_total_subcent_usd": "0.0000000065",
+      "concentration_complete_rounds": 14,
+      "concentration_incomplete_rounds": 2,
+      "complete_round_top_five_share_pct_min": "34.46",
+      "complete_round_top_five_share_pct_max": "43.63",
+      "complete_round_top_five_share_pct_median": "40.78"
+    },
+    "round_reconciliation_unrounded": [
+      {
+        "round_id": "FY2009",
+        "source_reported_total_unrounded_usd": "100000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "100000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "B"
+      },
+      {
+        "round_id": "FY2010",
+        "source_reported_total_unrounded_usd": "25000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "25000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "C"
+      },
+      {
+        "round_id": "FY2013",
+        "source_reported_total_unrounded_usd": "11000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "11000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "D"
+      },
+      {
+        "round_id": "FY2014",
+        "source_reported_total_unrounded_usd": "25000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "25000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "E"
+      },
+      {
+        "round_id": "FY2015",
+        "source_reported_total_unrounded_usd": "25000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "25000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "F"
+      },
+      {
+        "round_id": "FY2016",
+        "source_reported_total_unrounded_usd": "30000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "30000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "G"
+      },
+      {
+        "round_id": "FY2017",
+        "source_reported_total_unrounded_usd": "25000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "25000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "H"
+      },
+      {
+        "round_id": "FY2018",
+        "source_reported_total_unrounded_usd": "29999999.999999993",
+        "recalculated_jurisdiction_sum_unrounded_usd": "29999999.999999999190",
+        "source_minus_sum_unrounded_usd": "-0.000000006190",
+        "source_column": "I"
+      },
+      {
+        "round_id": "FY2019",
+        "source_reported_total_unrounded_usd": "30000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "30000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "J"
+      },
+      {
+        "round_id": "FY2020",
+        "source_reported_total_unrounded_usd": "30000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "30000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "K"
+      },
+      {
+        "round_id": "FY2021",
+        "source_reported_total_unrounded_usd": "30000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "30000000.031608562220",
+        "source_minus_sum_unrounded_usd": "-0.031608562220",
+        "source_column": "L"
+      },
+      {
+        "round_id": "FY2022-R1",
+        "source_reported_total_unrounded_usd": "30000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "30000000",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "M"
+      },
+      {
+        "round_id": "FY2022-R2",
+        "source_reported_total_unrounded_usd": "50000000",
+        "recalculated_jurisdiction_sum_unrounded_usd": "49999999",
+        "source_minus_sum_unrounded_usd": "1",
+        "source_column": "N"
+      },
+      {
+        "round_id": "FY2023",
+        "source_reported_total_unrounded_usd": "30000000.100000001",
+        "recalculated_jurisdiction_sum_unrounded_usd": "30000000.100000001725",
+        "source_minus_sum_unrounded_usd": "-0.000000000725",
+        "source_column": "O"
+      },
+      {
+        "round_id": "FY2024",
+        "source_reported_total_unrounded_usd": "9999999.5472402554",
+        "recalculated_jurisdiction_sum_unrounded_usd": "9999999.547240252310",
+        "source_minus_sum_unrounded_usd": "0.000000003090",
+        "source_column": "P"
+      },
+      {
+        "round_id": "FY2026",
+        "source_reported_total_unrounded_usd": "19433799",
+        "recalculated_jurisdiction_sum_unrounded_usd": "19433799",
+        "source_minus_sum_unrounded_usd": "0",
+        "source_column": "Q"
+      }
+    ]
+  },
+  "field_dictionary": {
+    "funding_round_id": "Distinct original historical funding column ID. FY2022-R1 and R2 are separate columns.",
+    "fiscal_year": "Fiscal-year label from source.",
+    "jurisdictions_expected": "54 source jurisdiction labels, not all potential recipients.",
+    "jurisdictions_reported": "Positive numeric jurisdiction cells; no explicit zero cells occur.",
+    "jurisdictions_blank": "Missing source cells, not zero.",
+    "coverage_status": "COMPLETE means all 54 cells reported; INCOMPLETE means one or more blanks.",
+    "recalculated_listed_funding_usd": "Sum of exact nonblank source amounts, rounded once to cents; in incomplete rounds this is only the listed sum.",
+    "top_five_jurisdictions_rank_order": "Five jurisdiction labels ranked by amount (semicolon-separated) only for COMPLETE rows; NOT_COMPARABLE otherwise.",
+    "top_five_funding_usd": "Sum of top five exact amounts, rounded to cents; NOT_COMPARABLE for incomplete rows.",
+    "top_five_share_pct": "Top five exact sum divided by all 54 exact amounts times 100, rounded once to two decimals; NOT_COMPARABLE for incomplete rows.",
+    "verified_date": "FRP aggregate recalculation date, not award or transaction date.",
+    "source_url": "Exact official USDA original workbook URL."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts, attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). Where USDA school equipment funding was concentrated across 14 complete historical rounds (v1.0.0). Derived from USDA historical school equipment state awards workbook, page updated August 24, 2026.",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "temporal_coverage": "FY2009–FY2026 selected 16 funding columns, source page updated 2026-08-24",
+    "update_frequency": "Frozen historical dataset"
+  }
+}
