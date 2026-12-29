@@ -14,6 +14,8 @@
 | [EPA GreenChill certification records by state and tier, 2022–2024](datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/README.md) | 1.0.0 | 136 aggregate rows; voluntary certification snapshots, not current inventory or same-store continuity |
 | [Medicare equipment supplier directory changes](datasets/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/README.md) | 1.0.0 | Four overlapping national historical comparisons ending Dec. 13, 2026; directory-record changes, not confirmed openings or closures |
 | [Incumbent retention in a defined FY2024 federal standalone-contract cohort](datasets/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/README.md) | 1.0.0 | 19 aggregate and historical reference rows; [USAspending.gov](https://www.usaspending.gov/) study of seven civilian agencies, not a national or per-bid estimate |
+| [Generator count outcomes, 2023–2025](datasets/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/README.md) | 1.0.0 | 191 rows; January Planned generator keys matched to December base inventory, not completed projects |
+| [January nameplate MW by December outcome, 2023–2025](datasets/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/README.md) | 1.0.0 | 191 rows; January-weighted capacity for December status groups, not delivered or installed MW |
 
 [Machine-readable catalog](catalog.json) · [Data use and licensing](DATA-USE.md)
 
@@ -34,10 +36,12 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 - [EPA GreenChill certification records by state and tier, 2022–2024 JSON/JSONL/Markdown metadata](representations/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/manifest.json)
 - [Medicare supplier directory changes JSON/JSONL/Markdown metadata](representations/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/manifest.json)
 - [Federal recompete retention JSON/JSONL/Markdown metadata](representations/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/manifest.json)
+- [Generator count outcomes, 2023–2025 JSON/JSONL/Markdown metadata](representations/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/manifest.json)
+- [January nameplate MW by December outcome, 2023–2025 JSON/JSONL/Markdown metadata](representations/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/manifest.json)
 
 ## Verified mirrors
 
-All eight datasets are immutable v1.0.0 editions. EIA and federal recompete retention are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
+All ten datasets are immutable v1.0.0 editions. Eight have verified mirrors listed below; the two generator-year-end tables are static historical benchmarks whose mirror verification is pending. EIA refrigeration energy and federal recompete retention are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
 
 - [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)
@@ -58,6 +62,6 @@ All eight datasets are immutable v1.0.0 editions. EIA and federal recompete rete
 - [Federal recompete retention Zenodo version DOI](https://doi.org/10.5281/zenodo.25742079)
 - [Federal recompete retention Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/federal-recompete-retention-fy2024-2026-12-24/tree/8349a71c711c6d205fdae0581ae912e245489f64)
 
-[FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research)
+[FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research) · [FRP healthcare and medical device research collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-healthcare-and-medical-device-research)
 
 Where listed, mirror versions identify the same authoritative dataset and checksum. New mirror links are added only after independent publication verification.

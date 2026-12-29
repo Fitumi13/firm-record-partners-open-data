@@ -1,0 +1,130 @@
+{
+  "dataset_id": "frp-eia-generator-year-end-cohort-units-2023-2025",
+  "version": "1.0.0",
+  "title": "How often generators planned in January appeared in December’s Operating inventory, 2023–2025",
+  "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/",
+  "distribution": {
+    "file": "frp-eia-january-to-december-generator-cohorts-2023-2025.csv",
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/frp-eia-january-to-december-generator-cohorts-2023-2025.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 40246,
+    "sha256": "de640d2e704c2a7ad97c133c48916ee8164974028220936d194d866466a9f7ba",
+    "records": 191,
+    "fields": [
+      "cohort_year",
+      "group_type",
+      "group",
+      "january_cohort_units",
+      "december_operating",
+      "december_planned",
+      "december_canceled_or_postponed",
+      "december_retired",
+      "december_ambiguous",
+      "december_absent",
+      "december_operating_share_pct",
+      "eia_january_file",
+      "eia_december_file"
+    ],
+    "record_key": [
+      "cohort_year",
+      "group_type",
+      "group"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Energy Information Administration (EIA)",
+    "report": "Preliminary Monthly Electric Generator Inventory (Form EIA-860M)",
+    "url": "https://www.eia.gov/electricity/data/eia860m/",
+    "rights_url": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rights": "Government factual aggregate only. EIA permits use and distribution of its government data with acknowledgment; third-party protected content and logos excluded. FRP-authored compilation and documentation licensed CC BY 4.0 only to the extent FRP holds rights. Underlying governmental facts remain nonexclusive/public domain. No EIA endorsement. No original plant or generator rows, IDs, names, coordinates, site configurations, private enrichments, or purchasing records are included.",
+    "source_vintages": [
+      {
+        "year": "2023",
+        "month": "january",
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2023.xlsx",
+        "bytes": 9417676,
+        "sha256": "52c173bfbef46d4850355e89a3f786cc4f749f9d2c9c01a73f74c31795ec5ec1"
+      },
+      {
+        "year": "2023",
+        "month": "december",
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2023.xlsx",
+        "bytes": 10097123,
+        "sha256": "cb23a95036f99ad6f43c756c5c7d050953337149a452291760240abf881ebf00"
+      },
+      {
+        "year": "2024",
+        "month": "january",
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2024.xlsx",
+        "bytes": 9808201,
+        "sha256": "d8fd6cd287dde8f0cafa4f511d4e2f92583a88ff912b5e03a569b5653958c6a7"
+      },
+      {
+        "year": "2024",
+        "month": "december",
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2024.xlsx",
+        "bytes": 12520937,
+        "sha256": "22c742b72fd7709d4632a92074fa968cc5a728b9c8f0cbc82959b327e0eba8e7"
+      },
+      {
+        "year": "2025",
+        "month": "january",
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/january_generator2025.xlsx",
+        "bytes": 12570814,
+        "sha256": "a4648d046ef136582a4aaa957086795329f62c38db7c8e55a548374eb4dcdf0f"
+      },
+      {
+        "year": "2025",
+        "month": "december",
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2025.xlsx",
+        "bytes": 13463993,
+        "sha256": "1264f1c37cf51ef41319067c4c0915f951535851df93c97d02e2e823e337ea2b"
+      }
+    ],
+    "original_verification_date": "2026-12-14",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Static historical FRP benchmark; EIA underlying data monthly and revisable."
+  },
+  "methodology": {
+    "population": "Three fixed January Planned cohorts for 2023, 2024 and 2025; 191 year/group rows per table (64, 63 and 64 by year).",
+    "aggregation": "142 state, 46 technology and 3 national rows. Independently reconstructed both tables from all six official archived workbooks Dec29; 382 rows, 3,247 numeric cells, zero mismatches.",
+    "limitations": "Each annual cohort freezes distinct (EIA plant ID, generator ID) keys on the January Planned base worksheet with reported planned operation year equal to that calendar year. Dedicated Puerto Rico tabs are excluded. Use January geography and reported technology. Match exact keys against the four December base tabs (Operating, Planned, Canceled or Postponed, Retired). Multiple distinct qualifying statuses are Ambiguous; no match is Absent, not canceled. Canceled or Postponed is a combined source category; no separation inferred. Aggregate separately at year-wide, state and technology levels; these breakdowns overlap and must not be added together. Annual cohorts may overlap in identity; rows count generators, not plants, projects, total annual additions or calendar-month on-time rates. The preliminary and revisable form covers plants at least 1 MW combined nameplate. An inventory label is not independent verification of commissioning, availability, delivered power, procurement, equipment purchases or project success. Preserve missing technology as blank or technology:; never impute. A missing group is not numeric zero."
+  },
+  "field_dictionary": {
+    "cohort_year": "January calendar-year cohort.",
+    "group_type": "Grouping type: all, state or technology.",
+    "group": "Non-Puerto Rico national total, January state postal code, or January reported technology; one blank technology in 2024 is unknown, not zero.",
+    "january_cohort_units": "Distinct eligible January generator keys.",
+    "december_operating": "Count of cohort generator keys classified Operating in December.",
+    "december_planned": "Count of cohort generator keys classified Planned in December.",
+    "december_canceled_or_postponed": "Count of cohort generator keys classified Canceled or Postponed in December.",
+    "december_retired": "Count of cohort generator keys classified Retired in December.",
+    "december_ambiguous": "Count of cohort generator keys classified Ambiguous (multiple distinct qualifying statuses) in December.",
+    "december_absent": "Count of cohort generator keys classified Absent (no exact December match) in December.",
+    "december_operating_share_pct": "Percent of January generator count in December Operating (rounded to 2 decimals, original formatting retained).",
+    "eia_january_file": "Original EIA January archived workbook URL.",
+    "eia_december_file": "Original EIA December archived workbook URL."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Applicable public government facts, nonexclusive and public domain; third-party protected materials excluded; no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). How often generators planned in January appeared in December’s Operating inventory, 2023–2025 (v1.0.0). Source: U.S. Energy Information Administration, Form EIA-860M January and December archives, 2023–2025; independently reconciled December 29, 2026.",
+  "discovery": {
+    "lifecycle": "static_historical_benchmark",
+    "temporal_coverage": "2023-01 to 2025-12 (three paired reporting vintages)",
+    "update_frequency": "frozen historical study",
+    "companion_dataset_id": "frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025"
+  }
+}

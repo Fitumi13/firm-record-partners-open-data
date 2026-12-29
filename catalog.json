@@ -179,6 +179,42 @@
         }
       ],
       "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-eia-generator-year-end-cohort-units-2023-2025",
+      "title": "How often generators planned in January appeared in December’s Operating inventory, 2023–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/README.md",
+          "data": "datasets/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/frp-eia-january-to-december-generator-cohorts-2023-2025.csv",
+          "representations": "representations/frp-eia-generator-year-end-cohort-units-2023-2025/1.0.0/manifest.json",
+          "sha256": "de640d2e704c2a7ad97c133c48916ee8164974028220936d194d866466a9f7ba",
+          "records": 191,
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/"
+        }
+      ],
+      "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025",
+      "title": "January nameplate capacity represented in December’s Operating inventory, 2023–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/README.md",
+          "data": "datasets/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/frp-eia-january-nameplate-cohorts-2023-2025.csv",
+          "representations": "representations/frp-eia-generator-year-end-cohort-nameplate-mw-2023-2025/1.0.0/manifest.json",
+          "sha256": "75ae4056be7cf04667891ecf248d7b2ec8042c3c52f4c9b62d507094acc945c4",
+          "records": 191,
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/"
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }
