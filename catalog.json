@@ -23,7 +23,8 @@
             "huggingface": "https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149"
           }
         }
-      ]
+      ],
+      "lifecycle": "static_historical"
     },
     {
       "dataset_id": "frp-usda-rfsi-refrigeration-screen-2026-12-22",
@@ -40,10 +41,12 @@
           "records": 57,
           "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-rfsi-refrigeration-investments/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22/tree/4c6a8b3450c29e7c0a5ba5bd413bd05fe54469c1"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22/tree/4c6a8b3450c29e7c0a5ba5bd413bd05fe54469c1",
+            "zenodo": "https://doi.org/10.5281/zenodo.25739012"
           }
         }
-      ]
+      ],
+      "lifecycle": "periodic_source_snapshot"
     },
     {
       "dataset_id": "frp-nass-refrigerated-warehouse-state-benchmark-2025",
@@ -60,10 +63,12 @@
           "records": 50,
           "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/refrigerated-warehouse-counts-by-state/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/refrigerated-warehouse-state-benchmark-2026-12-24/tree/657b8c9dac9620d53d709b1d549628813a6b9902"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/refrigerated-warehouse-state-benchmark-2026-12-24/tree/657b8c9dac9620d53d709b1d549628813a6b9902",
+            "zenodo": "https://doi.org/10.5281/zenodo.25739036"
           }
         }
-      ]
+      ],
+      "lifecycle": "periodic_source_snapshot"
     }
   ]
 }

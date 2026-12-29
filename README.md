@@ -27,10 +27,16 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 
 ## Verified mirrors
 
-- [Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
+All three datasets are immutable v1.0.0 editions. EIA is a static historical benchmark; the two USDA datasets are single frozen snapshots of periodically reported sources, not longitudinal histories. See individual documentation for observation and reporting dates.
+
+- [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)
 
+- [RFSI Zenodo version DOI](https://doi.org/10.5281/zenodo.25739012)
 - [RFSI Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22/tree/4c6a8b3450c29e7c0a5ba5bd413bd05fe54469c1)
+- [Warehouse-counts Zenodo version DOI](https://doi.org/10.5281/zenodo.25739036)
 - [Warehouse-counts Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/refrigerated-warehouse-state-benchmark-2026-12-24/tree/657b8c9dac9620d53d709b1d549628813a6b9902)
+
+[FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research)
 
 All mirror versions identify the same authoritative dataset and checksum. New mirror links are added only after independent publication verification.
