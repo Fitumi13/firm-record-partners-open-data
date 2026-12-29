@@ -1,0 +1,77 @@
+{
+  "dataset_id": "frp-medpac-medicare-certified-asc-counts-2019-2024",
+  "version": "1.0.0",
+  "csv_sha256": "9ffe3fd646dfc314e010b7067abddc506a6a73d7bd722837da90a7292a642634",
+  "fields": [
+    "calendar_year",
+    "total_medicare_certified_ascs",
+    "new_asc_locations_reported",
+    "closed_or_merged_ascs_reported",
+    "geographic_scope",
+    "source_report_publication_date",
+    "source_table",
+    "primary_source_url"
+  ],
+  "records": [
+    {
+      "calendar_year": "2019",
+      "total_medicare_certified_ascs": "5760",
+      "new_asc_locations_reported": "243",
+      "closed_or_merged_ascs_reported": "128",
+      "geographic_scope": "50 U.S. states, District of Columbia, and Puerto Rico",
+      "source_report_publication_date": "2026-03-12",
+      "source_table": "MedPAC Table 11-1 (printed page 328)",
+      "primary_source_url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf#page=6"
+    },
+    {
+      "calendar_year": "2020",
+      "total_medicare_certified_ascs": "5857",
+      "new_asc_locations_reported": "189",
+      "closed_or_merged_ascs_reported": "92",
+      "geographic_scope": "50 U.S. states, District of Columbia, and Puerto Rico",
+      "source_report_publication_date": "2026-03-12",
+      "source_table": "MedPAC Table 11-1 (printed page 328)",
+      "primary_source_url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf#page=6"
+    },
+    {
+      "calendar_year": "2021",
+      "total_medicare_certified_ascs": "6015",
+      "new_asc_locations_reported": "266",
+      "closed_or_merged_ascs_reported": "108",
+      "geographic_scope": "50 U.S. states, District of Columbia, and Puerto Rico",
+      "source_report_publication_date": "2026-03-12",
+      "source_table": "MedPAC Table 11-1 (printed page 328)",
+      "primary_source_url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf#page=6"
+    },
+    {
+      "calendar_year": "2022",
+      "total_medicare_certified_ascs": "6145",
+      "new_asc_locations_reported": "225",
+      "closed_or_merged_ascs_reported": "95",
+      "geographic_scope": "50 U.S. states, District of Columbia, and Puerto Rico",
+      "source_report_publication_date": "2026-03-12",
+      "source_table": "MedPAC Table 11-1 (printed page 328)",
+      "primary_source_url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf#page=6"
+    },
+    {
+      "calendar_year": "2023",
+      "total_medicare_certified_ascs": "6296",
+      "new_asc_locations_reported": "256",
+      "closed_or_merged_ascs_reported": "105",
+      "geographic_scope": "50 U.S. states, District of Columbia, and Puerto Rico",
+      "source_report_publication_date": "2026-03-12",
+      "source_table": "MedPAC Table 11-1 (printed page 328)",
+      "primary_source_url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf#page=6"
+    },
+    {
+      "calendar_year": "2024",
+      "total_medicare_certified_ascs": "6436",
+      "new_asc_locations_reported": "248",
+      "closed_or_merged_ascs_reported": "108",
+      "geographic_scope": "50 U.S. states, District of Columbia, and Puerto Rico",
+      "source_report_publication_date": "2026-03-12",
+      "source_table": "MedPAC Table 11-1 (printed page 328)",
+      "primary_source_url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch11_MedPAC_Report_To_Congress_SEC.pdf#page=6"
+    }
+  ]
+}

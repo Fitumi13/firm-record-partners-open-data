@@ -395,6 +395,24 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-medpac-medicare-certified-asc-counts-2019-2024",
+      "title": "MedPAC reported Medicare-certified ambulatory surgical center counts and changes, 2019–2024",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-medpac-medicare-certified-asc-counts-2019-2024/1.0.0/manifest.json",
+          "documentation": "datasets/frp-medpac-medicare-certified-asc-counts-2019-2024/1.0.0/README.md",
+          "data": "datasets/frp-medpac-medicare-certified-asc-counts-2019-2024/1.0.0/medpac-medicare-certified-asc-counts-2019-2024.csv",
+          "representations": "representations/frp-medpac-medicare-certified-asc-counts-2019-2024/1.0.0/manifest.json",
+          "sha256": "9ffe3fd646dfc314e010b7067abddc506a6a73d7bd722837da90a7292a642634",
+          "records": 6,
+          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/medicare-ambulatory-surgery-center-certification-records/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }
