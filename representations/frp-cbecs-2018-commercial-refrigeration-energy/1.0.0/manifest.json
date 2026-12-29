@@ -1,0 +1,29 @@
+{
+  "dataset_id": "frp-cbecs-2018-commercial-refrigeration-energy",
+  "version": "1.0.0",
+  "canonical_csv": "../../../datasets/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/commercial-refrigeration-energy-cbecs-2018.csv",
+  "canonical_csv_sha256": "f789fc9c7e9e5bb8eb112ff564439c2a6ab2b7462f11ac0c05f03a3f662ed717",
+  "records": 7,
+  "fields": 17,
+  "representations": [
+    {
+      "file": "commercial-refrigeration-energy-cbecs-2018.json",
+      "bytes": 7674,
+      "sha256": "a3d63a89cd3fe84a306761160ff6ed4a212c1cef817609f31b157dda78cad1b7",
+      "roundtrip_csv_sha256": "f789fc9c7e9e5bb8eb112ff564439c2a6ab2b7462f11ac0c05f03a3f662ed717"
+    },
+    {
+      "file": "commercial-refrigeration-energy-cbecs-2018.jsonl",
+      "bytes": 5774,
+      "sha256": "c97d168f3d1d50ad29c24e8f4211d30b3e89f7e8dbb64dfec5b7ed14080655d3",
+      "roundtrip_csv_sha256": "f789fc9c7e9e5bb8eb112ff564439c2a6ab2b7462f11ac0c05f03a3f662ed717"
+    },
+    {
+      "file": "commercial-refrigeration-energy-cbecs-2018.md",
+      "bytes": 3128,
+      "sha256": "1e5232ccc490f8db3c96bcc46439dcb1e8fb9accb8b5b45d5120b5d434660656",
+      "roundtrip_csv_sha256": "f789fc9c7e9e5bb8eb112ff564439c2a6ab2b7462f11ac0c05f03a3f662ed717"
+    }
+  ],
+  "notes": "Equivalent accessible representations only. Preserve original field and row order, exact strings and empty suppressed values; write UTF-8 CSV with LF, comma delimiter, minimal CSV quoting and terminal newline. No new observations. CC BY 4.0 for FRP-authored compilation and documentation to extent rights exist; EIA public-domain facts remain public domain."
+}
