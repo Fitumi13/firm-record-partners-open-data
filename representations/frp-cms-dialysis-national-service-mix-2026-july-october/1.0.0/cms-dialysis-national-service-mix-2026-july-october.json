@@ -1,0 +1,77 @@
+{
+  "dataset_id": "frp-cms-dialysis-national-service-mix-2026-july-october",
+  "version": "1.0.0",
+  "csv_sha256": "292b55e9f358d8b65d65dc477e13f3c33a2e01755fb089882035cfe6039e7c9d",
+  "fields": [
+    "dataset_modified_date",
+    "archive_or_release_date",
+    "source_vintage_type",
+    "geographic_scope",
+    "offers_in_center_hemodialysis",
+    "certification_records",
+    "reported_dialysis_stations",
+    "offers_peritoneal_dialysis_records",
+    "offers_home_hemodialysis_training_records",
+    "offers_both_pd_and_home_hd_training_records",
+    "primary_source",
+    "verified_date"
+  ],
+  "records": [
+    {
+      "dataset_modified_date": "2026-06-16",
+      "archive_or_release_date": "2026-07-15",
+      "source_vintage_type": "historical_archive",
+      "geographic_scope": "United States and listed jurisdictions",
+      "offers_in_center_hemodialysis": "Yes",
+      "certification_records": "6977",
+      "reported_dialysis_stations": "131275",
+      "offers_peritoneal_dialysis_records": "3567",
+      "offers_home_hemodialysis_training_records": "2072",
+      "offers_both_pd_and_home_hd_training_records": "1935",
+      "primary_source": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/dialysis-facilities/dialysis-facilities_2026-07-15.zip",
+      "verified_date": "2026-12-29"
+    },
+    {
+      "dataset_modified_date": "2026-06-16",
+      "archive_or_release_date": "2026-07-15",
+      "source_vintage_type": "historical_archive",
+      "geographic_scope": "United States and listed jurisdictions",
+      "offers_in_center_hemodialysis": "No",
+      "certification_records": "513",
+      "reported_dialysis_stations": "1460",
+      "offers_peritoneal_dialysis_records": "489",
+      "offers_home_hemodialysis_training_records": "325",
+      "offers_both_pd_and_home_hd_training_records": "301",
+      "primary_source": "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/dialysis-facilities/dialysis-facilities_2026-07-15.zip",
+      "verified_date": "2026-12-29"
+    },
+    {
+      "dataset_modified_date": "2026-10-22",
+      "archive_or_release_date": "2026-10-28",
+      "source_vintage_type": "current_dataset_release",
+      "geographic_scope": "United States and listed jurisdictions",
+      "offers_in_center_hemodialysis": "Yes",
+      "certification_records": "6959",
+      "reported_dialysis_stations": "131019",
+      "offers_peritoneal_dialysis_records": "3578",
+      "offers_home_hemodialysis_training_records": "2082",
+      "offers_both_pd_and_home_hd_training_records": "1947",
+      "primary_source": "https://data.cms.gov/provider-data/sites/default/files/resources/610e4ab03db86f9cfac93530c3ba5a7c_1792706819/DFC_FACILITY_2.csv",
+      "verified_date": "2026-12-29"
+    },
+    {
+      "dataset_modified_date": "2026-10-22",
+      "archive_or_release_date": "2026-10-28",
+      "source_vintage_type": "current_dataset_release",
+      "geographic_scope": "United States and listed jurisdictions",
+      "offers_in_center_hemodialysis": "No",
+      "certification_records": "512",
+      "reported_dialysis_stations": "1460",
+      "offers_peritoneal_dialysis_records": "489",
+      "offers_home_hemodialysis_training_records": "329",
+      "offers_both_pd_and_home_hd_training_records": "306",
+      "primary_source": "https://data.cms.gov/provider-data/sites/default/files/resources/610e4ab03db86f9cfac93530c3ba5a7c_1792706819/DFC_FACILITY_2.csv",
+      "verified_date": "2026-12-29"
+    }
+  ]
+}
