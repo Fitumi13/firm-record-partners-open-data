@@ -1,0 +1,4 @@
+fuel_category,measurement_date,release_date,geographic_scope,reported_capacity_mmgal_per_year,inventory_records,represented_states,primary_source,verified_date
+Biodiesel,2026-01-01,2026-09-24,United States,1970,45,24,https://www.eia.gov/biofuels/capacity/biofuelscapacity.xlsx,2026-12-26
+Ethanol,2026-01-01,2026-09-24,United States,18439,189,21,https://www.eia.gov/biofuels/capacity/biofuelscapacity.xlsx,2026-12-26
+Renewable Diesel Fuel and Other Biofuels,2026-01-01,2026-09-24,United States,4970,19,11,https://www.eia.gov/biofuels/capacity/biofuelscapacity.xlsx,2026-12-26

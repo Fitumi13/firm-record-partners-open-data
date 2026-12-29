@@ -258,7 +258,28 @@
           "representations": "representations/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/manifest.json",
           "sha256": "2f61f421bf73b727ad5ae541d4ffd2830fa23af46207257f3f7d6a726f0f423a",
           "records": 50,
-          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/rural-health-transformation-state-awards-2026-2027/"
+          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/rural-health-transformation-state-awards-2026-2027/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-rural-health-transformation-state-awards-2026-2027/tree/a072fb824314d72cd5aff90fd01f6e8bc38abd99"
+          }
+        }
+      ],
+      "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-eia-us-national-biofuel-capacity-2026",
+      "title": "U.S. biofuel production capacity by nationally reported fuel category, January 1, 2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-eia-us-national-biofuel-capacity-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-eia-us-national-biofuel-capacity-2026/1.0.0/README.md",
+          "data": "datasets/frp-eia-us-national-biofuel-capacity-2026/1.0.0/eia-us-national-biofuel-capacity-2026-01-01.csv",
+          "representations": "representations/frp-eia-us-national-biofuel-capacity-2026/1.0.0/manifest.json",
+          "sha256": "d67a266e363400d0560a9411fde2a77a7243883d0c8c2fdd7e401f72e796bd2b",
+          "records": 3,
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/"
         }
       ],
       "lifecycle": "static_historical"

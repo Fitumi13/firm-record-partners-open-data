@@ -1,0 +1,83 @@
+{
+  "dataset_id": "frp-eia-us-national-biofuel-capacity-2026",
+  "version": "1.0.0",
+  "title": "U.S. biofuel production capacity by nationally reported fuel category, January 1, 2026",
+  "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/",
+  "distribution": {
+    "file": "eia-us-national-biofuel-capacity-2026-01-01.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-eia-us-national-biofuel-capacity-2026/1.0.0/eia-us-national-biofuel-capacity-2026-01-01.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 575,
+    "sha256": "d67a266e363400d0560a9411fde2a77a7243883d0c8c2fdd7e401f72e796bd2b",
+    "records": 3,
+    "fields": [
+      "fuel_category",
+      "measurement_date",
+      "release_date",
+      "geographic_scope",
+      "reported_capacity_mmgal_per_year",
+      "inventory_records",
+      "represented_states",
+      "primary_source",
+      "verified_date"
+    ],
+    "record_key": [
+      "fuel_category"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Energy Information Administration (EIA)",
+    "report": "U.S. biofuels production capacity, Form EIA-819, as of January 1, 2026",
+    "url": "https://www.eia.gov/biofuels/capacity/",
+    "rights_url": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rights": "EIA government factual national aggregates only; EIA official copyright/reuse policy permits use and distribution of its data with source attribution unless otherwise noted. No copied source narrative, third-party licensed content, individual facility or legal entity names, location rows, state-level capacity, asset schedules, personal or customer-specific data. FRP-authored structure, documentation and original synthesis licensed CC BY 4.0 only to extent FRP holds rights. Underlying government facts remain public domain. No government endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://www.eia.gov/biofuels/capacity/biofuelscapacity.xlsx",
+        "bytes": 22297,
+        "sha256": "827bbc14c36ff90efc2b43d445ec33263ed4ceae09f78d8a551e09aee7a7b560",
+        "role": "Official plant-level workbook privately aggregated by national fuel category; published September 24, 2026"
+      }
+    ],
+    "original_verification_date": "2026-12-26",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Static historical benchmark; official source is annual."
+  },
+  "methodology": {
+    "population": "Three national fuel categories from 253 distinct official inventory rows. No individual facility information, state-level records or exact infrastructure identities released.",
+    "aggregation": "Group by reported fuel type, sum Capacity (MMgal/yr), count distinct literal inventory records and reported states within each category; preserve rounded source units.",
+    "limitations": "Three national category aggregates from the Form EIA-819 publicly reported production capacity inventory, as of January 1, 2026, released September 24, 2026. Sum the displayed rounded Capacity (MMgal/yr) field within each reported facility type. These sum the rounded plant-file values and are not a substitute for more precise EIA aggregate values. Nameplate or reported production capacity is not measured output, utilization, actual operating status, sales, purchasing requirements or procurement. Inventory records count distinct literal source records within each fuel category, not unique legal businesses or independently verified operating facilities. Represented state counts overlap across categories and are not additive. The underlying official workbook includes source rows; FRP release includes solely three national aggregate categories; no facility or state-level records are distributed. This is a newly normalized national-only representation of the research, not an existing website CSV. Annual source reporting exists; this is a fixed historical benchmark, no future update promise."
+  },
+  "field_dictionary": {
+    "fuel_category": "Exact reported source facility-type label, unique national category key",
+    "measurement_date": "Inventory measurement date (ISO)",
+    "release_date": "Official report release date (ISO)",
+    "geographic_scope": "United States national aggregate only",
+    "reported_capacity_mmgal_per_year": "Sum of displayed rounded capacity in million gallons per year, integer",
+    "inventory_records": "Literal distinct source facility records in category, not legal entities",
+    "represented_states": "Count of distinct reported state labels in category; not additive across categories",
+    "primary_source": "Original EIA workbook source URL",
+    "verified_date": "Original research verification date (ISO); rechecked independently December 29, 2026"
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts; no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). U.S. biofuel production capacity by nationally reported fuel category, January 1, 2026 (v1.0.0). Source: EIA Form EIA-819, official inventory as of January 1, 2026, released September 24, 2026; independently reconciled December 29, 2026.",
+  "discovery": {
+    "lifecycle": "static_historical_benchmark",
+    "temporal_coverage": "2026-01-01 inventory",
+    "update_frequency": "frozen historical benchmark"
+  }
+}
