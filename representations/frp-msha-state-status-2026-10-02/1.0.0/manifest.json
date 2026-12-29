@@ -1,0 +1,95 @@
+{
+  "dataset_id": "frp-msha-state-status-2026-10-02",
+  "version": "1.0.0",
+  "canonical": "https://firmrecordpartners.com/intelligence/factory-expansion/us-mine-status-by-state/",
+  "canonical_csv": {
+    "file": "msha-state-status-2026-10-02.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-msha-state-status-2026-10-02/1.0.0/msha-state-status-2026-10-02.csv",
+    "website_download": "https://firmrecordpartners.com/intelligence/data/msha-state-status-2026-10-02.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 7213,
+    "sha256": "11652f882429ca64bba2241cd69d7965efc91467a0c06e97423d2b7c7c96fdd5",
+    "records": 56,
+    "fields": [
+      "jurisdiction",
+      "total_mine_ids",
+      "reported_active",
+      "reported_intermittent",
+      "reported_temporarily_idled",
+      "reported_nonproducing",
+      "reported_new_mine",
+      "reported_abandoned",
+      "reported_abandoned_and_sealed",
+      "archive_publication_date",
+      "verified_date",
+      "source_url"
+    ],
+    "record_key": [
+      "jurisdiction"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "CRLF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Department of Labor, Mine Safety and Health Administration (MSHA); Catalyst Cooperative PUDL raw archive v81.0.0",
+    "report": "PUDL raw MSHA mines archive version 81.0.0; source reported mine status, jurisdiction and primary SIC fields",
+    "url": "https://zenodo.org/records/23094854",
+    "rights_url": "https://www.dol.gov/general/aboutdol/copyright",
+    "rights": "Underlying federal government factual records, archived by Catalyst Cooperative (PUDL raw data v81.0.0, Zenodo record 23094854, declared other-pd), retain public-domain status. Attribute MSHA/DOL and Catalyst Cooperative. FRP-authored documentation, schema and original aggregate analysis are licensed CC BY 4.0 only to the extent FRP holds rights. No source logos, raw records, mine IDs, names, precise locations, worker data, operator or controller identities, restricted records or state-by-commodity joins are included. This is not an official government publication or endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://zenodo.org/api/records/23094854/files/mshamines-mines.zip/content",
+        "role": "Original archived government source ZIP, prior verified exact official authorized mirror (not included in release)",
+        "bytes": 7304825,
+        "sha256": "3ddec0aebbc3fd4d70feeae0e507fd0ccee4e45516768b1a932e6e185f43fcd7",
+        "md5": "5ea3b944f3fb69ac37eb97356c9f4291",
+        "archive_publication_date": "2026-10-02"
+      }
+    ],
+    "original_aggregate_verification_date": "2026-12-26",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Frozen historical archive snapshot; no automatic refresh promised."
+  },
+  "methodology": {
+    "population": "92,028 distinct mine IDs in exact authorized MSHA archive v81.0.0; no duplicates. Mine IDs are counted, not released.",
+    "aggregation": "Counts grouped by reported state/territory and current status in the archived mine table, then pivoted to seven explicit status-count fields plus total. Observed absence is an explicit 0 in the jurisdiction pivot. The US total is the sum of 55 jurisdictions; never sum aggregate and subrows.",
+    "limitations": "Historical archive labels, not independently verified current operations, mine production, employment, ownership, legal status today, restart, closure, purchase intent, supplier opportunity or a comprehensive universe of current mines. Archive publication October 2, 2026; original aggregate verified December 26, 2026. No live update commitment."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts; source archive marked other-pd; attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). U.S. archived mine status by jurisdiction, October 2026 (v1.0.0). Derived from U.S. DOL MSHA records, Catalyst Cooperative PUDL raw archive v81.0.0 (Oct 2, 2026).",
+  "representations": [
+    {
+      "file": "msha-state-status-2026-10-02.json",
+      "bytes": 29166,
+      "sha256": "a44b29f7656bfa7d4cdbd1c5cb4486f8d36185846d807cb56ccbb5240f948331",
+      "roundtrip_csv_sha256": "11652f882429ca64bba2241cd69d7965efc91467a0c06e97423d2b7c7c96fdd5",
+      "media_type": "application/json"
+    },
+    {
+      "file": "msha-state-status-2026-10-02.jsonl",
+      "bytes": 22716,
+      "sha256": "0a84e08a4ec11f57709d28cda3c4d4c7ac40b7e6a122b1f9436319cb7196bb17",
+      "roundtrip_csv_sha256": "11652f882429ca64bba2241cd69d7965efc91467a0c06e97423d2b7c7c96fdd5",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "msha-state-status-2026-10-02.md",
+      "bytes": 10397,
+      "sha256": "ecd55d185cc84b068e12f31577104a9d49ed89202632c0550eb8fc6b78786f4b",
+      "roundtrip_csv_sha256": "11652f882429ca64bba2241cd69d7965efc91467a0c06e97423d2b7c7c96fdd5",
+      "media_type": "text/markdown"
+    }
+  ]
+}

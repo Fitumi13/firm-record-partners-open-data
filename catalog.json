@@ -460,6 +460,44 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-msha-commodity-status-2026-10-02",
+      "title": "U.S. archived mine counts by primary commodity and reported status, October 2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-msha-commodity-status-2026-10-02/1.0.0/manifest.json",
+          "documentation": "datasets/frp-msha-commodity-status-2026-10-02/1.0.0/README.md",
+          "data": "datasets/frp-msha-commodity-status-2026-10-02/1.0.0/msha-commodity-status-2026-10-02.csv",
+          "representations": "representations/frp-msha-commodity-status-2026-10-02/1.0.0/manifest.json",
+          "sha256": "3defbdcaecdb24e296ac19fc7d8acdc8bd5ab1fa090581d3dfd7175bc26d28cf",
+          "records": 358,
+          "canonical": "https://firmrecordpartners.com/intelligence/factory-expansion/us-mine-status-by-state/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-msha-state-status-2026-10-02",
+      "title": "U.S. archived mine status by jurisdiction, October 2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-msha-state-status-2026-10-02/1.0.0/manifest.json",
+          "documentation": "datasets/frp-msha-state-status-2026-10-02/1.0.0/README.md",
+          "data": "datasets/frp-msha-state-status-2026-10-02/1.0.0/msha-state-status-2026-10-02.csv",
+          "representations": "representations/frp-msha-state-status-2026-10-02/1.0.0/manifest.json",
+          "sha256": "11652f882429ca64bba2241cd69d7965efc91467a0c06e97423d2b7c7c96fdd5",
+          "records": 56,
+          "canonical": "https://firmrecordpartners.com/intelligence/factory-expansion/us-mine-status-by-state/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }
