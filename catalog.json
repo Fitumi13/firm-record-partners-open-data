@@ -517,7 +517,9 @@
           "sha256": "1ae1dc6a33900f1bce8ee0958f0706ee62000cadd1fee222ab98dc81a10d517b",
           "records": 54,
           "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-school-equipment-funding-history/",
-          "mirrors": {}
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026/tree/a21bbfb195c6e42a25ce13524d9ac556dcfdab6a"
+          }
         }
       ],
       "lifecycle": "static_historical"
@@ -536,7 +538,9 @@
           "sha256": "63da7ab7c7f6165d3372041610b473dc841761256ac019f3eaa5e1d8140cc79f",
           "records": 16,
           "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-school-equipment-funding-history/",
-          "mirrors": {}
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-usda-school-equipment-funding-round-history-2009-2026/tree/5dacf6fe8d1075235351789f07e6ee717824b3c2"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
