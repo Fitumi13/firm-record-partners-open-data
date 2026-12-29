@@ -47,9 +47,11 @@ All seven datasets are immutable v1.0.0 editions. EIA is a static historical ben
 
 - [Warehouse capacity Zenodo version DOI](https://doi.org/10.5281/zenodo.25740022)
 - [Warehouse capacity Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/us-cold-storage-capacity-2017-2025/tree/14369a2226a1d7c1c22549ffd3dafd8a9f4a133c)
+- [FDA device establishment roles Zenodo version DOI](https://doi.org/10.5281/zenodo.25740731)
 - [FDA device establishment roles Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/fda-medical-device-roles-by-reported-code-2026-12-25/tree/f0459cf3bafb3c4dfdd2bd13f3b8408804f3a247)
 - [EPA GreenChill certification records Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/greenchill-published-certification-snapshots-2022-2024/tree/dc64090b19a17a6f7694022204e8b3fcd5d40ba5)
+- [Medicare supplier directory changes Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/cms-supplier-market-monitor-2026-12-13/tree/6757e7ac40cb09b95d9cb11ac3e2525c0a02f837)
 
 [FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research)
 
-Where listed, mirror versions identify the same authoritative dataset and checksum. Medicare supplier directory changes external mirror links will appear only after verification. New mirror links are added only after independent publication verification.
+Where listed, mirror versions identify the same authoritative dataset and checksum. New mirror links are added only after independent publication verification.

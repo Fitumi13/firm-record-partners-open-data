@@ -107,7 +107,8 @@
           "records": 52,
           "canonical": "https://firmrecordpartners.com/intelligence/medical-devices/us-device-establishment-manufacturing-and-sterilization-roles/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/fda-medical-device-roles-by-reported-code-2026-12-25/tree/f0459cf3bafb3c4dfdd2bd13f3b8408804f3a247"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/fda-medical-device-roles-by-reported-code-2026-12-25/tree/f0459cf3bafb3c4dfdd2bd13f3b8408804f3a247",
+            "zenodo": "https://doi.org/10.5281/zenodo.25740731"
           }
         }
       ],
@@ -147,7 +148,10 @@
           "representations": "representations/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/manifest.json",
           "sha256": "545236c9df9c089aa3a36d6a696c278b41f55974e8d9aa825206bd7d5e03bc38",
           "records": 4,
-          "canonical": "https://firmrecordpartners.com/intelligence/medicare-equipment/supplier-market-monitor/"
+          "canonical": "https://firmrecordpartners.com/intelligence/medicare-equipment/supplier-market-monitor/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-supplier-market-monitor-2026-12-13/tree/6757e7ac40cb09b95d9cb11ac3e2525c0a02f837"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
