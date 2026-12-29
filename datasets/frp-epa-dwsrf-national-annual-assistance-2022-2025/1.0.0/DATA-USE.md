@@ -1,0 +1,7 @@
+# Data use and licensing
+
+Selected EPA official national aggregate federal facts only. EPA data license states that data are public domain except where otherwise noted. Source attribution retained; no EPA artwork, charts or narrative, third-party content, state-level or recipient records, or personal or commercially sensitive information. FRP-authored schema, documentation and original synthesis licensed CC BY 4.0 only to extent FRP holds rights. Underlying federal facts remain public domain; no EPA endorsement.
+
+Four national annual assistance values from the Highlights page (physical page 2, printed page 1) of the four separate reports. Values retain source-reported precision in billions of nominal US dollars, and are not estimates of contractor awards, equipment expenditure, federal allotments, disbursements, or remaining available funding. Annual assistance includes new agreements and adjustments to prior agreements, including deobligations (EPA SRF public portal reporting notes). Do not add the values to cumulative totals or infer open procurement. These are the report-specific published vintages, not a harmonized later revision. No missing or suppressed values in this selected table. Historical comparison, no promised refresh. Newly normalized table from the existing FRP original research (not existing website CSV).
+
+Rights: https://edg.epa.gov/epa_data_license.html; FRP materials: https://creativecommons.org/licenses/by/4.0/.

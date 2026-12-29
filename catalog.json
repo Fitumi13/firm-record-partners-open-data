@@ -374,6 +374,24 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-epa-dwsrf-national-annual-assistance-2022-2025",
+      "title": "EPA Drinking Water State Revolving Fund national annual reported assistance, state fiscal years 2022–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-dwsrf-national-annual-assistance-2022-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-dwsrf-national-annual-assistance-2022-2025/1.0.0/README.md",
+          "data": "datasets/frp-epa-dwsrf-national-annual-assistance-2022-2025/1.0.0/epa-dwsrf-national-annual-assistance-2022-2025.csv",
+          "representations": "representations/frp-epa-dwsrf-national-annual-assistance-2022-2025/1.0.0/manifest.json",
+          "sha256": "3247dd9b1ec10f8b3ff9138f5628b44e45457ffb3392ea3e7b9eaa25298b80a0",
+          "records": 4,
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/drinking-water-revolving-fund-assistance/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

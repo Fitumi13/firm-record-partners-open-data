@@ -1,0 +1,47 @@
+{
+  "dataset_id": "frp-epa-dwsrf-national-annual-assistance-2022-2025",
+  "version": "1.0.0",
+  "csv_sha256": "3247dd9b1ec10f8b3ff9138f5628b44e45457ffb3392ea3e7b9eaa25298b80a0",
+  "fields": [
+    "state_fiscal_year",
+    "geographic_scope",
+    "period_end",
+    "reported_annual_assistance_usd_billions",
+    "primary_source",
+    "original_verification_date"
+  ],
+  "records": [
+    {
+      "state_fiscal_year": "2022",
+      "geographic_scope": "United States",
+      "period_end": "2022-06-30",
+      "reported_annual_assistance_usd_billions": "4.41",
+      "primary_source": "https://www.epa.gov/system/files/documents/2023-10/2022-dwsrf-annual-report.pdf#page=2",
+      "original_verification_date": "2026-12-15"
+    },
+    {
+      "state_fiscal_year": "2023",
+      "geographic_scope": "United States",
+      "period_end": "2023-06-30",
+      "reported_annual_assistance_usd_billions": "4.35",
+      "primary_source": "https://www.epa.gov/system/files/documents/2024-10/2023-dwsrf-annual-report_0.pdf#page=2",
+      "original_verification_date": "2026-12-15"
+    },
+    {
+      "state_fiscal_year": "2024",
+      "geographic_scope": "United States",
+      "period_end": "2024-06-30",
+      "reported_annual_assistance_usd_billions": "5.6",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=2",
+      "original_verification_date": "2026-12-15"
+    },
+    {
+      "state_fiscal_year": "2025",
+      "geographic_scope": "United States",
+      "period_end": "2025-06-30",
+      "reported_annual_assistance_usd_billions": "8.3",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=2",
+      "original_verification_date": "2026-12-15"
+    }
+  ]
+}
