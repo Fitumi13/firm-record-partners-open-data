@@ -1,0 +1,5 @@
+# Data use and licensing
+
+This factual aggregate release is derived from openFDA Registration and Listing. The [official dataset](https://open.fda.gov/data/registrationlisting/) is identified as Public Domain and CC0; [openFDA licensing](https://open.fda.gov/license/) and [terms](https://open.fda.gov/terms/) explain the exceptions, including GMDN content and third-party rights. No GMDN terms, codes, definitions, private or contact details, named FEIs, raw listings, products or protected third-party materials are included. Underlying federal factual counts retain applicable public-domain/CC0 status. FRP-authored compilation and documentation are licensed under [CC BY 4.0 International](https://creativecommons.org/licenses/by/4.0/) only to the extent FRP holds rights. No FDA endorsement implied.
+
+Attribute Firm Record Partners, dataset version 1.0.0, canonical research, FDA Registration and Listing, source export date and original report definitions. Role counts overlap; reported geography may describe a U.S. agent; do not identify individuals or infer operating status, device safety, capacity, contracts or purchasing intent.

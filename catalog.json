@@ -83,7 +83,46 @@
           "representations": "representations/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/manifest.json",
           "sha256": "21cfc3c1e3769d7511cb8efdc0bfb747211f12cc121c202dbe09083ee8f68539",
           "records": 255,
-          "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/us-warehouse-capacity/"
+          "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/us-warehouse-capacity/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/us-cold-storage-capacity-2017-2025/tree/14369a2226a1d7c1c22549ffd3dafd8a9f4a133c"
+          }
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-fda-medical-device-roles-by-reported-code-2026-12-25",
+      "title": "FDA medical-device establishment roles by reported U.S. registration code, December 25, 2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/manifest.json",
+          "documentation": "datasets/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/README.md",
+          "data": "datasets/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/fda-medical-device-roles-by-reported-code-2026-12-25.csv",
+          "representations": "representations/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/manifest.json",
+          "sha256": "9e68e249050c1ea83190610daa6adb35efb6208cac64acca5608b66b71044325",
+          "records": 52,
+          "canonical": "https://firmrecordpartners.com/intelligence/medical-devices/us-device-establishment-manufacturing-and-sterilization-roles/"
+        }
+      ],
+      "lifecycle": "periodic_source_snapshot"
+    },
+    {
+      "dataset_id": "frp-epa-greenchill-published-certification-snapshots-2022-2024",
+      "title": "EPA GreenChill published certification records by state and tier, 2022–2024",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/README.md",
+          "data": "datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/greenchill-published-snapshots.csv",
+          "representations": "representations/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/manifest.json",
+          "sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+          "records": 136,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/"
         }
       ],
       "lifecycle": "longitudinal_historical"

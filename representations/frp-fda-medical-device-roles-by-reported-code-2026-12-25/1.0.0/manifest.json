@@ -1,0 +1,32 @@
+{
+  "dataset_id": "frp-fda-medical-device-roles-by-reported-code-2026-12-25",
+  "version": "1.0.0",
+  "canonical_csv": "../../../datasets/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/fda-medical-device-roles-by-reported-code-2026-12-25.csv",
+  "canonical_csv_sha256": "9e68e249050c1ea83190610daa6adb35efb6208cac64acca5608b66b71044325",
+  "records": 52,
+  "fields": 10,
+  "representations": [
+    {
+      "file": "fda-medical-device-roles-by-reported-code-2026-12-25.json",
+      "bytes": 25949,
+      "sha256": "5e4ac35c8f796afcf1a4462894913a4008e18782bf0dbbc9d8b74a9ba091f42b",
+      "roundtrip_csv_sha256": "9e68e249050c1ea83190610daa6adb35efb6208cac64acca5608b66b71044325",
+      "media_type": "application/json"
+    },
+    {
+      "file": "fda-medical-device-roles-by-reported-code-2026-12-25.jsonl",
+      "bytes": 20773,
+      "sha256": "52b1ed7bf8cf6f33b81e99350f917db47991f04bf1fd1eeee1a855f97a89b7b6",
+      "roundtrip_csv_sha256": "9e68e249050c1ea83190610daa6adb35efb6208cac64acca5608b66b71044325",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "fda-medical-device-roles-by-reported-code-2026-12-25.md",
+      "bytes": 10516,
+      "sha256": "5d16321b88f251a6bd713a5daf96c1bc46cb31763d88ce644d114e68cc9cf18d",
+      "roundtrip_csv_sha256": "9e68e249050c1ea83190610daa6adb35efb6208cac64acca5608b66b71044325",
+      "media_type": "text/markdown"
+    }
+  ],
+  "notes": "Lexical string values; exact UTF-8 comma CSV, quote-all CRLF and terminal CRLF. No new observations or identities; national reference and nonadditive roles retained."
+}

@@ -1,0 +1,1377 @@
+{
+  "dataset_id": "frp-epa-greenchill-published-certification-snapshots-2022-2024",
+  "version": "1.0.0",
+  "csv_sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+  "fields": [
+    "snapshot_year",
+    "known_as_of",
+    "jurisdiction",
+    "platinum_rows",
+    "gold_rows",
+    "silver_rows",
+    "total_rows",
+    "source_url"
+  ],
+  "records": [
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "US / all reported jurisdictions",
+      "platinum_rows": "610",
+      "gold_rows": "114",
+      "silver_rows": "169",
+      "total_rows": "893",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "AL",
+      "platinum_rows": "6",
+      "gold_rows": "1",
+      "silver_rows": "16",
+      "total_rows": "23",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "AZ",
+      "platinum_rows": "0",
+      "gold_rows": "1",
+      "silver_rows": "4",
+      "total_rows": "5",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "CA",
+      "platinum_rows": "103",
+      "gold_rows": "27",
+      "silver_rows": "20",
+      "total_rows": "150",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "CO",
+      "platinum_rows": "0",
+      "gold_rows": "2",
+      "silver_rows": "1",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "CT",
+      "platinum_rows": "22",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "22",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "DC",
+      "platinum_rows": "0",
+      "gold_rows": "3",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "DE",
+      "platinum_rows": "4",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "FL",
+      "platinum_rows": "11",
+      "gold_rows": "21",
+      "silver_rows": "53",
+      "total_rows": "85",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "GA",
+      "platinum_rows": "13",
+      "gold_rows": "4",
+      "silver_rows": "18",
+      "total_rows": "35",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "IA",
+      "platinum_rows": "12",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "IL",
+      "platinum_rows": "22",
+      "gold_rows": "2",
+      "silver_rows": "1",
+      "total_rows": "25",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "IN",
+      "platinum_rows": "10",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "KS",
+      "platinum_rows": "0",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "1",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "KY",
+      "platinum_rows": "0",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "LA",
+      "platinum_rows": "4",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "5",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "MA",
+      "platinum_rows": "10",
+      "gold_rows": "2",
+      "silver_rows": "0",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "MD",
+      "platinum_rows": "27",
+      "gold_rows": "2",
+      "silver_rows": "4",
+      "total_rows": "33",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "ME",
+      "platinum_rows": "1",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "1",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "MI",
+      "platinum_rows": "60",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "62",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "MN",
+      "platinum_rows": "42",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "42",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "MO",
+      "platinum_rows": "12",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "MS",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "NC",
+      "platinum_rows": "7",
+      "gold_rows": "10",
+      "silver_rows": "14",
+      "total_rows": "31",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "ND",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "NE",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "NH",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "NJ",
+      "platinum_rows": "22",
+      "gold_rows": "1",
+      "silver_rows": "0",
+      "total_rows": "23",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "NM",
+      "platinum_rows": "0",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "1",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "NV",
+      "platinum_rows": "0",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "NY",
+      "platinum_rows": "65",
+      "gold_rows": "9",
+      "silver_rows": "1",
+      "total_rows": "75",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "OH",
+      "platinum_rows": "33",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "34",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "OK",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "OR",
+      "platinum_rows": "2",
+      "gold_rows": "2",
+      "silver_rows": "0",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "PA",
+      "platinum_rows": "65",
+      "gold_rows": "5",
+      "silver_rows": "5",
+      "total_rows": "75",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "RI",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "SC",
+      "platinum_rows": "5",
+      "gold_rows": "2",
+      "silver_rows": "7",
+      "total_rows": "14",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "SD",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "TN",
+      "platinum_rows": "4",
+      "gold_rows": "2",
+      "silver_rows": "5",
+      "total_rows": "11",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "TX",
+      "platinum_rows": "2",
+      "gold_rows": "3",
+      "silver_rows": "6",
+      "total_rows": "11",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "UT",
+      "platinum_rows": "0",
+      "gold_rows": "2",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "VA",
+      "platinum_rows": "16",
+      "gold_rows": "6",
+      "silver_rows": "2",
+      "total_rows": "24",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "WA",
+      "platinum_rows": "0",
+      "gold_rows": "3",
+      "silver_rows": "1",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "WI",
+      "platinum_rows": "7",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "8",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2022",
+      "known_as_of": "",
+      "jurisdiction": "WV",
+      "platinum_rows": "4",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "5",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "US / all reported jurisdictions",
+      "platinum_rows": "610",
+      "gold_rows": "114",
+      "silver_rows": "169",
+      "total_rows": "893",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "AL",
+      "platinum_rows": "6",
+      "gold_rows": "1",
+      "silver_rows": "16",
+      "total_rows": "23",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "AZ",
+      "platinum_rows": "0",
+      "gold_rows": "1",
+      "silver_rows": "4",
+      "total_rows": "5",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "CA",
+      "platinum_rows": "103",
+      "gold_rows": "27",
+      "silver_rows": "20",
+      "total_rows": "150",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "CO",
+      "platinum_rows": "0",
+      "gold_rows": "2",
+      "silver_rows": "1",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "CT",
+      "platinum_rows": "22",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "22",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "DC",
+      "platinum_rows": "0",
+      "gold_rows": "3",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "DE",
+      "platinum_rows": "4",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "FL",
+      "platinum_rows": "11",
+      "gold_rows": "21",
+      "silver_rows": "53",
+      "total_rows": "85",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "GA",
+      "platinum_rows": "13",
+      "gold_rows": "4",
+      "silver_rows": "18",
+      "total_rows": "35",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "IA",
+      "platinum_rows": "12",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "IL",
+      "platinum_rows": "22",
+      "gold_rows": "2",
+      "silver_rows": "1",
+      "total_rows": "25",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "IN",
+      "platinum_rows": "10",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "KS",
+      "platinum_rows": "0",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "1",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "KY",
+      "platinum_rows": "0",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "LA",
+      "platinum_rows": "4",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "5",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "MA",
+      "platinum_rows": "10",
+      "gold_rows": "2",
+      "silver_rows": "0",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "MD",
+      "platinum_rows": "27",
+      "gold_rows": "2",
+      "silver_rows": "4",
+      "total_rows": "33",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "ME",
+      "platinum_rows": "1",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "1",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "MI",
+      "platinum_rows": "60",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "62",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "MN",
+      "platinum_rows": "42",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "42",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "MO",
+      "platinum_rows": "12",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "12",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "MS",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "NC",
+      "platinum_rows": "7",
+      "gold_rows": "10",
+      "silver_rows": "14",
+      "total_rows": "31",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "ND",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "NE",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "NH",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "NJ",
+      "platinum_rows": "22",
+      "gold_rows": "1",
+      "silver_rows": "0",
+      "total_rows": "23",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "NM",
+      "platinum_rows": "0",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "1",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "NV",
+      "platinum_rows": "0",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "NY",
+      "platinum_rows": "65",
+      "gold_rows": "9",
+      "silver_rows": "1",
+      "total_rows": "75",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "OH",
+      "platinum_rows": "33",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "34",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "OK",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "OR",
+      "platinum_rows": "2",
+      "gold_rows": "2",
+      "silver_rows": "0",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "PA",
+      "platinum_rows": "65",
+      "gold_rows": "5",
+      "silver_rows": "5",
+      "total_rows": "75",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "RI",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "SC",
+      "platinum_rows": "5",
+      "gold_rows": "2",
+      "silver_rows": "7",
+      "total_rows": "14",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "SD",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "TN",
+      "platinum_rows": "4",
+      "gold_rows": "2",
+      "silver_rows": "5",
+      "total_rows": "11",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "TX",
+      "platinum_rows": "2",
+      "gold_rows": "3",
+      "silver_rows": "6",
+      "total_rows": "11",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "UT",
+      "platinum_rows": "0",
+      "gold_rows": "2",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "VA",
+      "platinum_rows": "16",
+      "gold_rows": "6",
+      "silver_rows": "2",
+      "total_rows": "24",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "WA",
+      "platinum_rows": "0",
+      "gold_rows": "3",
+      "silver_rows": "1",
+      "total_rows": "4",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "WI",
+      "platinum_rows": "7",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "8",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2023",
+      "known_as_of": "",
+      "jurisdiction": "WV",
+      "platinum_rows": "4",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "5",
+      "source_url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "US / all reported jurisdictions",
+      "platinum_rows": "798",
+      "gold_rows": "74",
+      "silver_rows": "84",
+      "total_rows": "956",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "AL",
+      "platinum_rows": "10",
+      "gold_rows": "2",
+      "silver_rows": "8",
+      "total_rows": "20",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "AR",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "AZ",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "2",
+      "total_rows": "4",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "CA",
+      "platinum_rows": "125",
+      "gold_rows": "13",
+      "silver_rows": "4",
+      "total_rows": "142",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "CO",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "3",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "CT",
+      "platinum_rows": "21",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "21",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "DC",
+      "platinum_rows": "0",
+      "gold_rows": "1",
+      "silver_rows": "0",
+      "total_rows": "1",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "DE",
+      "platinum_rows": "6",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "6",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "FL",
+      "platinum_rows": "19",
+      "gold_rows": "19",
+      "silver_rows": "28",
+      "total_rows": "66",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "GA",
+      "platinum_rows": "19",
+      "gold_rows": "3",
+      "silver_rows": "9",
+      "total_rows": "31",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "IA",
+      "platinum_rows": "14",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "14",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "ID",
+      "platinum_rows": "1",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "1",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "IL",
+      "platinum_rows": "32",
+      "gold_rows": "3",
+      "silver_rows": "1",
+      "total_rows": "36",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "IN",
+      "platinum_rows": "14",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "15",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "KY",
+      "platinum_rows": "1",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "3",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "LA",
+      "platinum_rows": "14",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "14",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "MA",
+      "platinum_rows": "13",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "13",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "MD",
+      "platinum_rows": "31",
+      "gold_rows": "3",
+      "silver_rows": "1",
+      "total_rows": "35",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "ME",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "MI",
+      "platinum_rows": "70",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "72",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "MN",
+      "platinum_rows": "51",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "51",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "MO",
+      "platinum_rows": "20",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "20",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "MS",
+      "platinum_rows": "7",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "7",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "MT",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "NC",
+      "platinum_rows": "9",
+      "gold_rows": "4",
+      "silver_rows": "9",
+      "total_rows": "22",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "ND",
+      "platinum_rows": "5",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "5",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "NE",
+      "platinum_rows": "2",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "NH",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "NJ",
+      "platinum_rows": "25",
+      "gold_rows": "1",
+      "silver_rows": "1",
+      "total_rows": "27",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "NV",
+      "platinum_rows": "0",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "1",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "NY",
+      "platinum_rows": "75",
+      "gold_rows": "5",
+      "silver_rows": "0",
+      "total_rows": "80",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "OH",
+      "platinum_rows": "48",
+      "gold_rows": "0",
+      "silver_rows": "1",
+      "total_rows": "49",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "OK",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "OR",
+      "platinum_rows": "1",
+      "gold_rows": "1",
+      "silver_rows": "0",
+      "total_rows": "2",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "PA",
+      "platinum_rows": "79",
+      "gold_rows": "4",
+      "silver_rows": "5",
+      "total_rows": "88",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "RI",
+      "platinum_rows": "4",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "4",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "SC",
+      "platinum_rows": "8",
+      "gold_rows": "2",
+      "silver_rows": "4",
+      "total_rows": "14",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "SD",
+      "platinum_rows": "3",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "TN",
+      "platinum_rows": "7",
+      "gold_rows": "2",
+      "silver_rows": "2",
+      "total_rows": "11",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "TX",
+      "platinum_rows": "7",
+      "gold_rows": "2",
+      "silver_rows": "1",
+      "total_rows": "10",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "UT",
+      "platinum_rows": "2",
+      "gold_rows": "1",
+      "silver_rows": "0",
+      "total_rows": "3",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "VA",
+      "platinum_rows": "18",
+      "gold_rows": "3",
+      "silver_rows": "3",
+      "total_rows": "24",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "WA",
+      "platinum_rows": "2",
+      "gold_rows": "3",
+      "silver_rows": "0",
+      "total_rows": "5",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "WI",
+      "platinum_rows": "12",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "12",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    },
+    {
+      "snapshot_year": "2024",
+      "known_as_of": "2024-07-19",
+      "jurisdiction": "WV",
+      "platinum_rows": "6",
+      "gold_rows": "0",
+      "silver_rows": "0",
+      "total_rows": "6",
+      "source_url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json"
+    }
+  ]
+}

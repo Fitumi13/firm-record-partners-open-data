@@ -1,0 +1,109 @@
+{
+  "dataset_id": "frp-fda-medical-device-roles-by-reported-code-2026-12-25",
+  "version": "1.0.0",
+  "title": "FDA medical-device establishment roles by reported U.S. registration code, December 25, 2026",
+  "canonical": "https://firmrecordpartners.com/intelligence/medical-devices/us-device-establishment-manufacturing-and-sterilization-roles/",
+  "distribution": {
+    "file": "fda-medical-device-roles-by-reported-code-2026-12-25.csv",
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/fda-medical-device-roles-by-reported-code-2026-12-25.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 9298,
+    "sha256": "9e68e249050c1ea83190610daa6adb35efb6208cac64acca5608b66b71044325",
+    "records": 52,
+    "fields": [
+      "record_type",
+      "reported_registration_code",
+      "contract_sterilizer_feis",
+      "contract_manufacturer_feis",
+      "manufacturer_feis",
+      "specification_development_feis",
+      "bulk_export_date",
+      "verified_date",
+      "source_url",
+      "field_definitions_url"
+    ],
+    "record_key": [
+      "record_type",
+      "reported_registration_code"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "all fields",
+      "doublequote": true,
+      "line_terminator": "CRLF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Food and Drug Administration (openFDA)",
+    "report": "Registration and Listing bulk export",
+    "observation_export_date": "2026-12-25",
+    "verified_date": "2026-12-26",
+    "url": "https://open.fda.gov/data/registrationlisting/",
+    "rights_url": "https://open.fda.gov/license/",
+    "terms_url": "https://open.fda.gov/terms/",
+    "field_definitions_url": "https://open.fda.gov/fields/devicereglist_reference.pdf",
+    "rights": "The official openFDA Registration and Listing dataset is identified as Public Domain and CC0. Its licensing and terms permit commercial copying and redistribution of government data subject to exceptions, including GMDN content and third-party rights, privacy and publicity. This release includes only factual aggregate counts of registration roles by reported code, not restricted GMDN content, names, contacts, FEIs, raw listings or third-party protected text. FRP-authored compilation and documentation is licensed under CC BY 4.0 only to the extent FRP holds rights; underlying federal factual data remain public-domain/CC0 as applicable. No FDA endorsement.",
+    "download_manifest_url": "https://api.fda.gov/download.json",
+    "download_manifest_bytes": 603052,
+    "download_manifest_sha256": "798ee3fd290e6db3f63d37cbcdfce6730f3cf9545f14c7590f7216a3fb0089b0",
+    "archive_parts": [
+      {
+        "file": "device-registrationlisting-0001-of-0002.json.zip",
+        "url": "https://download.open.fda.gov/device/registrationlisting/device-registrationlisting-0001-of-0002.json.zip",
+        "bytes": 65005863,
+        "sha256": "b5678e4b9c925d251ca24990423e726c7121a616a1f33a4fa74225f839d69d1b",
+        "source_listing_records": 250000
+      },
+      {
+        "file": "device-registrationlisting-0002-of-0002.json.zip",
+        "url": "https://download.open.fda.gov/device/registrationlisting/device-registrationlisting-0002-of-0002.json.zip",
+        "bytes": 23281365,
+        "sha256": "07eac899a4364aa69cb9930b970359ba7d544d0538755256c7a04d5dcaba98c2",
+        "source_listing_records": 89422
+      }
+    ],
+    "cadence": "FDA dataset page states monthly updates; this release is a frozen vintage. Current bulk filenames may later point to a different export, so compare pinned hashes before deriving results."
+  },
+  "methodology": {
+    "population": "339,422 listing records across the two frozen source ZIPs; 157,172 listing records reported US country code (including Puerto Rico); 157,041 linked to a usable FEI; 131 invalid/missing FEI records excluded. Positive normalized exact decimal FEI, source-consistent reported registration code. 10,338 distinct usable FEIs across all US-coded registration roles, not companies or unique devices. Four selected role categories here.",
+    "aggregation": "Presence of each reported activity per distinct FEI, not number of listings, by reported registration code. A role count can share FEIs with another role. 68 FEIs report both contract sterilizer and contract manufacturer; the union of those two categories is 2,278, not their sum.",
+    "national_counts": {
+      "contract_sterilizer_feis": 153,
+      "contract_manufacturer_feis": 2193,
+      "manufacturer_feis": 5273,
+      "specification_development_feis": 3610
+    },
+    "geography": "Reported codes for 49 states (Alaska absent), District of Columbia and Puerto Rico (51 codes). Absence of a code or reported zero does not establish absence of physical facilities.",
+    "small_cells": {
+      "one_count_cells_in_reported_code_rows": 10,
+      "zero_count_cells_in_reported_code_rows": 22,
+      "note": "No individual linkage or reconstruction; all published values are aggregate factual counts from public registration activity."
+    },
+    "limitations": "Role counts are nonadditive because an FEI can appear in several roles; the four columns do not measure distinct establishments, companies or devices in aggregate. The national US_CODED_TOTAL reference duplicates the sum of reported-code rows for each role and must not be added to them. Reported code may describe an establishment or U.S. agent; it is not independent physical-location evidence. The snapshot includes registration/listing activity, not current operational availability, regulatory approval, device manufacture by any particular holder, product safety, capacity, purchasing intent or supply contract. Source zero means no FEI with that role in the frozen reported-code cohort, not no such physical facility. Small counts are public aggregate activity counts, not an invitation to resolve individual identities. No named entities, contacts, FEI-level records or GMDN content or device details are distributed."
+  },
+  "field_dictionary": {
+    "record_type": "us_coded_total national reference, or reported_code geographical category.",
+    "reported_registration_code": "U.S.-coded national reference or one reported registration state/territory code; may refer to a facility or U.S. agent, not verified physical location.",
+    "contract_sterilizer_feis": "Distinct usable FEIs with a reported contract sterilizer activity in this geographic cohort.",
+    "contract_manufacturer_feis": "Distinct usable FEIs with a reported contract manufacturer activity in this geographic cohort.",
+    "manufacturer_feis": "Distinct usable FEIs with a reported manufacturing activity in this geographic cohort.",
+    "specification_development_feis": "Distinct usable FEIs with reported specification development without manufacturing at the specified facility. Other activities may also be reported for that FEI.",
+    "bulk_export_date": "Date of frozen openFDA bulk export (2026-12-25), not a date of independent observation of operation.",
+    "verified_date": "Date of existing FRP source verification (2026-12-26).",
+    "source_url": "Official FDA Registration and Listing dataset information.",
+    "field_definitions_url": "Official FDA registration/listing data dictionary."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_fda_facts": "Public-domain/CC0 as applicable; GMDN and third-party works excluded; no implied endorsement.",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners, FDA medical-device establishment roles by reported U.S. registration code, December 25, 2026, dataset v1.0.0. Data provided by the U.S. Food and Drug Administration (openFDA Registration and Listing).",
+  "discovery": {
+    "instructions": "Compare selected reported roles by code; keep national reference separate; preserve role definitions, geographic caveat, vintage and source citations. Interpret source zeros as absence of counted records only. Never use counts to identify individual registrants or infer a current purchasing opportunity."
+  }
+}

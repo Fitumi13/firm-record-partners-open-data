@@ -1,0 +1,32 @@
+{
+  "dataset_id": "frp-epa-greenchill-published-certification-snapshots-2022-2024",
+  "version": "1.0.0",
+  "canonical_csv": "../../../datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/greenchill-published-snapshots.csv",
+  "canonical_csv_sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+  "records": 136,
+  "fields": 8,
+  "representations": [
+    {
+      "file": "greenchill-published-snapshots.json",
+      "bytes": 48821,
+      "sha256": "fae778e2bc9112325b9a1b1509cf1a46aad24ac5da785d0166b0f44c8755624e",
+      "roundtrip_csv_sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+      "media_type": "application/json"
+    },
+    {
+      "file": "greenchill-published-snapshots.jsonl",
+      "bytes": 38376,
+      "sha256": "b50d22fb45f31dc01c6000a7f6ce3e78a8829984e79addc83d2755a7131d42b8",
+      "roundtrip_csv_sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "greenchill-published-snapshots.md",
+      "bytes": 24436,
+      "sha256": "cd6d7270013dd4c5b911b95671c62c3c13d91ec81f1fe9c6684039951b2ce6b5",
+      "roundtrip_csv_sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+      "media_type": "text/markdown"
+    }
+  ],
+  "notes": "Equivalent lexical-string records; exact UTF-8 comma CSV, minimal quoting, LF and terminal LF. Known-as-of blanks are unknown dates; numeric zero and absent jurisdiction distinct. No new observations."
+}

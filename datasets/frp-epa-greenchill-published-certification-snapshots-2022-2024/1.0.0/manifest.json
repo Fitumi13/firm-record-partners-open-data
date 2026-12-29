@@ -1,0 +1,119 @@
+{
+  "dataset_id": "frp-epa-greenchill-published-certification-snapshots-2022-2024",
+  "version": "1.0.0",
+  "title": "EPA GreenChill published certification records by state and tier, 2022–2024",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/",
+  "distribution": {
+    "file": "greenchill-published-snapshots.csv",
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/greenchill-published-snapshots.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 20657,
+    "sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+    "records": 136,
+    "fields": [
+      "snapshot_year",
+      "known_as_of",
+      "jurisdiction",
+      "platinum_rows",
+      "gold_rows",
+      "silver_rows",
+      "total_rows",
+      "source_url"
+    ],
+    "record_key": [
+      "snapshot_year",
+      "jurisdiction"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency, GreenChill Program",
+    "report": "Published GreenChill Certified Stores historical workbooks and map snapshot",
+    "url": "https://www.epa.gov/greenchill/greenchill-certified-stores",
+    "historical_index_url": "https://www.epa.gov/greenchill/greenchill-certified-stores-historical-data",
+    "rights_url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
+    "specific_item_rights_url": "https://epa.maps.arcgis.com/sharing/rest/content/items/22f26d5aa95e4384b6cbd636aa964bbc?f=json",
+    "rights": "The release contains aggregate factual certification counts derived from official EPA GreenChill publications. EPA public geospatial data are public domain by default unless otherwise specified; the specific EPA-controlled public ArcGIS item explicitly permits public access without restraints. Commercial redistribution of third-party copyrighted documents may be limited; this release does not redistribute raw documents, cartography, feature geometry, company/individual names, brands, or protected third-party content. Underlying government factual data retain applicable public-domain status; FRP-authored compilation/documentation is licensed CC BY 4.0 only to the extent FRP holds rights. No EPA endorsement implied.",
+    "snapshots": [
+      {
+        "snapshot_year": "2022",
+        "known_as_of": "",
+        "type": "EPA historical workbook",
+        "url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx",
+        "bytes": 81312,
+        "sha256": "6c4d04d3197afb82af84a092b99b2394720b11428ca4f711a3feaf53be7b9935",
+        "rows": 893,
+        "reported_jurisdictions": 44,
+        "platinum": 610,
+        "gold": 114,
+        "silver": 169
+      },
+      {
+        "snapshot_year": "2023",
+        "known_as_of": "",
+        "type": "EPA historical workbook",
+        "url": "https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx",
+        "bytes": 83303,
+        "sha256": "55bec27bc35fe6c819fba9ea4c60cd630f8bfe61b18fde12f0b9f0450efbf044",
+        "rows": 893,
+        "reported_jurisdictions": 44,
+        "platinum": 610,
+        "gold": 114,
+        "silver": 169
+      },
+      {
+        "snapshot_year": "2024",
+        "known_as_of": "2024-07-19",
+        "type": "EPA public ArcGIS feature query, returnGeometry=false",
+        "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json",
+        "bytes": 80347,
+        "sha256": "dd9c0518d314a78d226ac07e6dabb1bd38cfa56516e8409d75097b8f44f9378f",
+        "rows": 956,
+        "reported_jurisdictions": 45,
+        "platinum": 798,
+        "gold": 74,
+        "silver": 84
+      }
+    ]
+  },
+  "methodology": {
+    "population": "Rows in published certification source records, including voluntary program participation; no claim of complete national store inventory.",
+    "aggregation": "Count rows by normalized jurisdiction and reported Platinum, Gold, Silver tier; separate per-snapshot national/all-reported-jurisdictions total; state/tier row aggregation independently reconciled across all three official source files/response.",
+    "comparability": "2022 and 2023 each contain 893 rows and identical state/tier aggregates in this extract; 2024 contains 956 rows. 2024 July 19 as-of official page; prior exact dates not established. No claimed same-store panel.",
+    "missing_values": "90 blank known_as_of cells in 2022 and 2023, 46 known as-of cells in 2024. Numeric zero is no observed source certification row for a listed jurisdiction/tier; unlisted jurisdiction is not a zero row.",
+    "small_cells": {
+      "one_count_cells_across_four_count_fields": 74,
+      "zero_count_cells_across_four_count_fields": 142,
+      "rule": "Do not use small counts to identify stores, infer equipment or current procurement."
+    },
+    "limitations": "This release counts certification rows in three published snapshot sources, not necessarily distinct stores, current operations, annual issuance flows, complete grocery-market populations or active sourcing. The 2022 and 2023 workbooks are separately named and have different binary bytes, but match exactly on state/tier aggregate counts; they do not establish identical individual stores or absence of change. Exact as-of dates for those workbooks were not established and remain blank; 2024 source July 19, 2024. Jurisdictions absent from a snapshot are not zero rows; zero means no source certification record in that tier for a reported jurisdiction. National rows duplicate the sum of reported jurisdictions; keep separate. Small counts are source-public aggregate certification facts, not a basis for identifying stores or inferring procurement. No store-level records, names, addresses, coordinates, contacts, refrigerant or equipment specifications, maps, workbooks or private commercial enrichment."
+  },
+  "field_dictionary": {
+    "snapshot_year": "Year label of EPA-published source snapshot, not individual issuance or renewal year.",
+    "known_as_of": "Exact published snapshot date where established; blank for 2022/2023, not unknown numeric data or zero.",
+    "jurisdiction": "State/DC abbreviation reported in source or separately labelled U.S./all reported jurisdictions aggregate.",
+    "platinum_rows": "Number of source certification records classified Platinum in jurisdiction/year.",
+    "gold_rows": "Number of source certification records classified Gold in jurisdiction/year.",
+    "silver_rows": "Number of source certification records classified Silver in jurisdiction/year.",
+    "total_rows": "Sum of the three source-public certification-tier record counts. Not individual verified operations.",
+    "source_url": "Exact official EPA workbook or EPA-controlled ArcGIS feature query for the snapshot."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_epa_facts": "Applicable public-domain government factual aggregates; third-party protected materials and mapping assets excluded.",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners, EPA GreenChill published certification records by state and tier, 2022–2024, dataset v1.0.0. Derived from U.S. Environmental Protection Agency GreenChill program, historical 2022 and 2023 certified-store workbooks and July 19, 2024 published map snapshot.",
+  "discovery": {
+    "instructions": "Compare snapshot-level reported certification counts by tiers and jurisdictions. Keep US aggregate separate, preserve source URL, year and known as-of date. Distinguish blank dates, no row and numeric zero. Never infer individual continuity, current operating status or purchase."
+  }
+}
