@@ -129,7 +129,8 @@
           "records": 136,
           "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/greenchill-published-certification-snapshots-2022-2024/tree/dc64090b19a17a6f7694022204e8b3fcd5d40ba5"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/greenchill-published-certification-snapshots-2022-2024/tree/dc64090b19a17a6f7694022204e8b3fcd5d40ba5",
+            "zenodo": "https://doi.org/10.5281/zenodo.25741504"
           }
         }
       ],
@@ -169,7 +170,10 @@
           "representations": "representations/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/manifest.json",
           "sha256": "c59357ad90f1e489cc75a557aa51dad2edf427b6a663b9fc917ca5449786d993",
           "records": 19,
-          "canonical": "https://firmrecordpartners.com/intelligence/federal-procurement/incumbent-retention-recompetes/"
+          "canonical": "https://firmrecordpartners.com/intelligence/federal-procurement/incumbent-retention-recompetes/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/federal-recompete-retention-fy2024-2026-12-24/tree/8349a71c711c6d205fdae0581ae912e245489f64"
+          }
         }
       ],
       "lifecycle": "static_historical"
