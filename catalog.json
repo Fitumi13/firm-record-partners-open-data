@@ -581,7 +581,9 @@
           "sha256": "a36f77da4a436cb4f63e40ee73e5a2ebef5aa199cf3a755a8d0c022de2ca6c0d",
           "records": 9,
           "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
-          "mirrors": {}
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025/tree/13b529eee1ac27d7beab548e4a037cb884409b23"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
