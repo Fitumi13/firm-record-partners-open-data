@@ -69,6 +69,24 @@
         }
       ],
       "lifecycle": "periodic_source_snapshot"
+    },
+    {
+      "dataset_id": "frp-nass-us-cold-storage-capacity-2017-2025",
+      "title": "U.S. refrigerated warehouse capacity: USDA state and national survey benchmarks, 2017–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/README.md",
+          "data": "datasets/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/us-cold-storage-capacity-2017-2025.csv",
+          "representations": "representations/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/manifest.json",
+          "sha256": "21cfc3c1e3769d7511cb8efdc0bfb747211f12cc121c202dbe09083ee8f68539",
+          "records": 255,
+          "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/us-warehouse-capacity/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

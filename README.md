@@ -9,6 +9,7 @@
 | [U.S. commercial refrigeration energy benchmarks](datasets/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/README.md) | 1.0.0 | 2018 EIA CBECS; seven anonymized, overlapping building cohorts (six reportable, one suppressed) |
 | [USDA RFSI refrigeration-scope candidates by jurisdiction](datasets/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/README.md) | 1.0.0 | 57 national/jurisdiction aggregate rows; whole awards and candidate screening, not purchasing commitments |
 | [USDA refrigerated warehouse counts by state](datasets/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/README.md) | 1.0.0 | 50-state 2025 survey counts and separate dated FRP directory snapshot; populations not matched |
+| [U.S. refrigerated warehouse capacity, 2017–2025](datasets/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/README.md) | 1.0.0 | Five USDA Oct. 1 survey vintages; 255 aggregate geography-year rows, reported capacity and withheld cells, not a current facility census |
 
 [Machine-readable catalog](catalog.json) · [Data use and licensing](DATA-USE.md)
 
@@ -24,10 +25,11 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 
 - [RFSI JSON/JSONL/Markdown metadata](representations/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/representations-manifest.json)
 - [Warehouse counts JSON/JSONL/Markdown metadata](representations/frp-nass-refrigerated-warehouse-state-benchmark-2025/1.0.0/manifest.json)
+- [Warehouse capacity series JSON/JSONL/Markdown metadata](representations/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/manifest.json)
 
 ## Verified mirrors
 
-All three datasets are immutable v1.0.0 editions. EIA is a static historical benchmark; the two USDA datasets are single frozen snapshots of periodically reported sources, not longitudinal histories. See individual documentation for observation and reporting dates.
+All four datasets are immutable v1.0.0 editions. EIA is a static historical benchmark; the RFSI and warehouse-counts datasets are single frozen snapshots of periodically reported sources; the warehouse capacity series is a historical longitudinal compilation, not a live capacity or facility census. See individual documentation for observation and reporting dates.
 
 - [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)
@@ -39,4 +41,4 @@ All three datasets are immutable v1.0.0 editions. EIA is a static historical ben
 
 [FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research)
 
-All mirror versions identify the same authoritative dataset and checksum. New mirror links are added only after independent publication verification.
+Where listed, mirror versions identify the same authoritative dataset and checksum. The warehouse capacity series has no verified external mirror link yet. New mirror links are added only after independent publication verification.

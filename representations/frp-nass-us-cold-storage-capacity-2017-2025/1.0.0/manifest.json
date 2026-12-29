@@ -1,0 +1,32 @@
+{
+  "dataset_id": "frp-nass-us-cold-storage-capacity-2017-2025",
+  "version": "1.0.0",
+  "canonical_csv": "../../../datasets/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/us-cold-storage-capacity-2017-2025.csv",
+  "canonical_csv_sha256": "21cfc3c1e3769d7511cb8efdc0bfb747211f12cc121c202dbe09083ee8f68539",
+  "records": 255,
+  "fields": 24,
+  "representations": [
+    {
+      "file": "us-cold-storage-capacity-2017-2025.json",
+      "bytes": 342534,
+      "sha256": "968aa2840fbd11ba2f606af159a588328522bd9b5c9cb922c2eb4d2532469ff1",
+      "roundtrip_csv_sha256": "21cfc3c1e3769d7511cb8efdc0bfb747211f12cc121c202dbe09083ee8f68539",
+      "media_type": "application/json"
+    },
+    {
+      "file": "us-cold-storage-capacity-2017-2025.jsonl",
+      "bytes": 289789,
+      "sha256": "6841a519c391c5c072a2e67973ab2ce6f705565451444623047e7138bad52e47",
+      "roundtrip_csv_sha256": "21cfc3c1e3769d7511cb8efdc0bfb747211f12cc121c202dbe09083ee8f68539",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "us-cold-storage-capacity-2017-2025.md",
+      "bytes": 60709,
+      "sha256": "c3906013b8dcac00e9829b078b2be54c9c08abab560667f2a9759bdbdcc129b9",
+      "roundtrip_csv_sha256": "21cfc3c1e3769d7511cb8efdc0bfb747211f12cc121c202dbe09083ee8f68539",
+      "media_type": "text/markdown"
+    }
+  ],
+  "notes": "Equivalent lexical-string records; exact UTF-8 comma CSV, minimal quoting, LF and terminal LF; blank source (D) vs 0 preserved. No new observations or suppressed reconstruction."
+}

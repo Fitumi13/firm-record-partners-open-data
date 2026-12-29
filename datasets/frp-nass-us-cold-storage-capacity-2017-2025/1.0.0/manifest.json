@@ -1,0 +1,182 @@
+{
+  "dataset_id": "frp-nass-us-cold-storage-capacity-2017-2025",
+  "version": "1.0.0",
+  "title": "U.S. refrigerated warehouse capacity: USDA state and national survey benchmarks, 2017–2025",
+  "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/us-warehouse-capacity/",
+  "distribution": {
+    "file": "us-cold-storage-capacity-2017-2025.csv",
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/us-cold-storage-capacity-2017-2025.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 46867,
+    "sha256": "21cfc3c1e3769d7511cb8efdc0bfb747211f12cc121c202dbe09083ee8f68539",
+    "records": 255,
+    "fields": [
+      "survey_date",
+      "geography",
+      "count_public",
+      "count_private_or_semiprivate",
+      "count_total",
+      "refrigerated_gross_public_thousand_cu_ft",
+      "refrigerated_gross_private_or_semiprivate_thousand_cu_ft",
+      "refrigerated_gross_total_thousand_cu_ft",
+      "refrigerated_usable_public_thousand_cu_ft",
+      "refrigerated_usable_private_or_semiprivate_thousand_cu_ft",
+      "refrigerated_usable_total_thousand_cu_ft",
+      "cooler_gross_public_thousand_cu_ft",
+      "cooler_gross_private_or_semiprivate_thousand_cu_ft",
+      "cooler_gross_total_thousand_cu_ft",
+      "cooler_usable_public_thousand_cu_ft",
+      "cooler_usable_private_or_semiprivate_thousand_cu_ft",
+      "cooler_usable_total_thousand_cu_ft",
+      "freezer_gross_public_thousand_cu_ft",
+      "freezer_gross_private_or_semiprivate_thousand_cu_ft",
+      "freezer_gross_total_thousand_cu_ft",
+      "freezer_usable_public_thousand_cu_ft",
+      "freezer_usable_private_or_semiprivate_thousand_cu_ft",
+      "freezer_usable_total_thousand_cu_ft",
+      "source_url"
+    ],
+    "record_key": [
+      "survey_date",
+      "geography"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "USDA National Agricultural Statistics Service",
+    "report": "Capacity of Refrigerated Warehouses biennial summaries, 2017–2025",
+    "url": "https://esmis.nal.usda.gov/sites/default/release-files/795764/rfwh0126.txt",
+    "rights_url": "https://www.usda.gov/about-usda/policies-and-links",
+    "rights": "The underlying federal factual aggregate observations retain applicable public-domain status under USDA digital rights policy. Exclude raw reports, private/confidential records, third-party materials, individual facility data, and source-protected content. FRP-authored compilation and documentation licensed CC BY 4.0 only to the extent FRP holds rights; no agency endorsement.",
+    "reports": [
+      {
+        "observation_date": "2017-10-01",
+        "report_release_date": "2018-01-24",
+        "url": "https://esmis.nal.usda.gov/sites/default/release-files/x059c7329/tb09j8472/4f16c569t/CapaRefrWa-01-24-2018.pdf",
+        "table_pages": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "methodology_page": 12,
+        "usable_firm_reports_approx": 745,
+        "tabulated_capacity_coverage_pct_approx": 78
+      },
+      {
+        "observation_date": "2019-10-01",
+        "report_release_date": "2020-01-27",
+        "url": "https://esmis.nal.usda.gov/sites/default/release-files/x059c7329/zg64v297x/z029pm98z/rfwh0120.txt",
+        "table_pages": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "methodology_page": 12,
+        "usable_firm_reports_approx": 690,
+        "tabulated_capacity_coverage_pct_approx": 72
+      },
+      {
+        "observation_date": "2021-10-01",
+        "report_release_date": "2022-01-31",
+        "url": "https://esmis.nal.usda.gov/sites/default/release-files/x059c7329/kd17dw989/xd07hw40n/rfwh0122.txt",
+        "table_pages": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "methodology_page": 12,
+        "usable_firm_reports_approx": 650,
+        "tabulated_capacity_coverage_pct_approx": 68
+      },
+      {
+        "observation_date": "2023-10-01",
+        "report_release_date": "2024-01-31",
+        "url": "https://esmis.nal.usda.gov/sites/default/release-files/x059c7329/cc08k3098/8p58r0665/rfwh0125.txt",
+        "table_pages": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "methodology_page": 12,
+        "usable_firm_reports_approx": 550,
+        "tabulated_capacity_coverage_pct_approx": 58
+      },
+      {
+        "observation_date": "2025-10-01",
+        "report_release_date": "2026-02-09",
+        "url": "https://esmis.nal.usda.gov/sites/default/release-files/795764/rfwh0126.txt",
+        "table_pages": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "methodology_page": 12,
+        "usable_firm_reports_approx": 374,
+        "tabulated_capacity_coverage_pct_approx": 38
+      }
+    ]
+  },
+  "methodology": {
+    "population": "Qualifying food warehouse locations artificially refrigerated at 50°F or below, storing food normally at least 30 days and at least one of the 110 commodities reported in the Monthly Cold Storage Report. Rapid-turnover operations and plants that do not meet the storage criteria may be outside the population. The 2017 report describes a program definition change; earlier years are not joined.",
+    "type": "Public means for-hire; private and semiprivate may include storage serving the operator and limited outside customers. Locations separately counted regardless of common management.",
+    "measures": "Gross space measures total refrigerated volume; usable measures commodity storage space excluding nonstorage areas. Capacity tables include frozen juice tank storage. Units thousand cubic feet; source totals may differ by rounding. No current space available for rent established.",
+    "source_coverage": "Five publication dates and usable report coverage are listed above. These are shares of tabulated capacity, not firm response rates. Other values are agency estimates.",
+    "missingness": {
+      "suppression": "Source (D) indicates values withheld to protect individual operations; encoded as the exact empty lexical string in all representations.",
+      "zero": "Source dash indicates zero, encoded as string 0. Do not treat suppression as zero.",
+      "blank_cells": 2255,
+      "zero_cells": 582
+    },
+    "limitations": "The five survey snapshots are minimum estimates for a qualifying NASS survey population, not a complete census, current facility availability, or purchasing intent. Survey response coverage differs across vintages; non-reporting firms estimated from earlier reports or administrative data. Use reported totals independently; rounding can make component sums differ. Do not sum the United States row with the 50 state rows. Do not estimate suppressed cells by subtraction, join them to identify firms, or conflate blanks and zero. No capacity, ownership, supplier, demand or opening status for individual facilities can be derived."
+  },
+  "field_dictionary": {
+    "survey_date": "October 1 reference date of the biennial survey (ISO 8601).",
+    "geography": "State name or United States national row, not a facility identity.",
+    "count_public": "Reported number of qualifying public-for-hire warehouse locations.",
+    "count_private_or_semiprivate": "Reported number of qualifying private/semiprivate warehouse locations.",
+    "count_total": "Reported total qualifying warehouse locations; national counts need not represent all U.S. commercial facilities.",
+    "refrigerated_gross_public_thousand_cu_ft": "Total refrigerated space, gross (total refrigerated volume including structural/nonstorage areas), for public-for-hire warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "refrigerated_gross_private_or_semiprivate_thousand_cu_ft": "Total refrigerated space, gross (total refrigerated volume including structural/nonstorage areas), for private and semiprivate warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "refrigerated_gross_total_thousand_cu_ft": "Total refrigerated space, gross (total refrigerated volume including structural/nonstorage areas), for all reported qualifying warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "refrigerated_usable_public_thousand_cu_ft": "Total refrigerated space, usable (volume actually available for commodity storage), for public-for-hire warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "refrigerated_usable_private_or_semiprivate_thousand_cu_ft": "Total refrigerated space, usable (volume actually available for commodity storage), for private and semiprivate warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "refrigerated_usable_total_thousand_cu_ft": "Total refrigerated space, usable (volume actually available for commodity storage), for all reported qualifying warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "cooler_gross_public_thousand_cu_ft": "Cooler space, gross (total refrigerated volume including structural/nonstorage areas), for public-for-hire warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "cooler_gross_private_or_semiprivate_thousand_cu_ft": "Cooler space, gross (total refrigerated volume including structural/nonstorage areas), for private and semiprivate warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "cooler_gross_total_thousand_cu_ft": "Cooler space, gross (total refrigerated volume including structural/nonstorage areas), for all reported qualifying warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "cooler_usable_public_thousand_cu_ft": "Cooler space, usable (volume actually available for commodity storage), for public-for-hire warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "cooler_usable_private_or_semiprivate_thousand_cu_ft": "Cooler space, usable (volume actually available for commodity storage), for private and semiprivate warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "cooler_usable_total_thousand_cu_ft": "Cooler space, usable (volume actually available for commodity storage), for all reported qualifying warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "freezer_gross_public_thousand_cu_ft": "Freezer space, gross (total refrigerated volume including structural/nonstorage areas), for public-for-hire warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "freezer_gross_private_or_semiprivate_thousand_cu_ft": "Freezer space, gross (total refrigerated volume including structural/nonstorage areas), for private and semiprivate warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "freezer_gross_total_thousand_cu_ft": "Freezer space, gross (total refrigerated volume including structural/nonstorage areas), for all reported qualifying warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "freezer_usable_public_thousand_cu_ft": "Freezer space, usable (volume actually available for commodity storage), for public-for-hire warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "freezer_usable_private_or_semiprivate_thousand_cu_ft": "Freezer space, usable (volume actually available for commodity storage), for private and semiprivate warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "freezer_usable_total_thousand_cu_ft": "Freezer space, usable (volume actually available for commodity storage), for all reported qualifying warehouses, in thousands of cubic feet. Blank denotes source-disclosure suppression; 0 denotes reported zero.",
+    "source_url": "Exact official USDA National Agricultural Library (ESMIS) report for this observation."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International, only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_facts": "Applicable public-domain status retained; no exclusive rights in government facts.",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners, U.S. refrigerated warehouse capacity: USDA state and national survey benchmarks, 2017–2025, dataset v1.0.0. Derived from USDA National Agricultural Statistics Service, Capacity of Refrigerated Warehouses, 2017, 2019, 2021, 2023 and 2025 summaries.",
+  "discovery": {
+    "instructions": "Select desired survey years and state or US. Compare reported counts and capacity using matched type and gross/usable definitions. Preserve source URLs, observation and release dates, suppression blanks, zeros and rounding. Use only reported values; no suppressed reconstruction or facility-level inference. Cite the version and canonical research.",
+    "schema": "255 rows, 24 columns; 51 geographies (50 states + separately reported United States) for five survey dates."
+  }
+}

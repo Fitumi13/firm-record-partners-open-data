@@ -1,0 +1,5 @@
+# Data use and licensing
+
+This dataset is a factual aggregate compilation from five official USDA NASS biennial reports. The underlying federal factual observations retain applicable public-domain status. [USDA digital rights policy](https://www.usda.gov/about-usda/policies-and-links) describes the default and exceptions. No raw reports, protected third-party material, confidential data, individual facility records, contact details or commercial enrichment are distributed. FRP-authored compilation and documentation are licensed under [CC BY 4.0 International](https://creativecommons.org/licenses/by/4.0/) only to the extent FRP holds rights. This does not place new restrictions on government facts. No USDA endorsement implied.
+
+Attribute Firm Record Partners, dataset version 1.0.0, canonical research, original agency reports and observation/release dates. Preserve source-reported blanks (D) and zeros; do not reconstruct withheld values, join to identify individual operations, or misstate gross/usable capacity or survey coverage. Verify primary evidence before relying on a finding.
