@@ -1,0 +1,119 @@
+{
+  "dataset_id": "frp-epa-greenchill-jurisdiction-endpoint-comparison-2019-2024",
+  "version": "1.0.0",
+  "title": "EPA GreenChill certification records by jurisdiction: 2019 and 2024 comparison",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/",
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency (EPA) GreenChill Program",
+    "url": "https://www.epa.gov/greenchill/greenchill-certified-stores",
+    "historical_index_url": "https://www.epa.gov/greenchill/greenchill-certified-stores-historical-data",
+    "rights_url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
+    "rights": "Only derived jurisdiction-level counts and shares from government-published certification facts are distributed with attribution. EPA disclaimers note commercial reproduction of individual documents may be restricted; no raw workbooks, individual/store rows, graphics, addresses, coordinates, brand details, third-party material, personal or proprietary enrichment is redistributed. Underlying government factual aggregates retain public-domain status where applicable; FRP-authored analysis, schema, compilation and documentation only CC BY 4.0 to the extent FRP holds rights. No EPA endorsement.",
+    "new_workbooks": [
+      {
+        "snapshot_year": "2019",
+        "url": "https://www.epa.gov/sites/default/files/2021-05/greenchill_2019_certified_stores.xls",
+        "bytes": 165376,
+        "sha256": "eddd08ecb8149e956774c86d840749e70c70ece9ba37d9314a5398fc20a08a1d",
+        "http_last_modified_date": "2021-06-25",
+        "http_last_modified_meaning": "Server file modification date is not a certification snapshot as-of date."
+      }
+    ],
+    "previous_verified_aggregate": {
+      "dataset_id": "frp-epa-greenchill-published-certification-snapshots-2022-2024",
+      "version": "1.0.0",
+      "url": "https://github.com/Fitumi13/firm-record-partners-open-data/tree/c35aaa458c37a2230b0eae1af962a1fcb51b31d6/datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0",
+      "bytes": 20657,
+      "sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+      "source_workbooks_or_map_not_redownloaded": true
+    },
+    "verification_date": "2026-12-29",
+    "cadence": "Frozen historical analysis; no promised refresh."
+  },
+  "methodology": {
+    "population": "47-jurisdiction union of the 2019 historical source and July 19, 2024 map snapshot, including 40 common jurisdictions.",
+    "aggregation": "Count only the two-letter jurisdiction and literal certification tier fields in the EPA 2019 historical workbook. Reconcile 584 rows including 341 Platinum across 42 represented jurisdictions. Compare with the exact prior verified 136-row FRP state/tier aggregate (SHA-256 e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b) selecting its 45 July 19, 2024 jurisdiction rows, excluding the separate national total, and independently re-summing 956 rows including 798 Platinum. Union jurisdictions; compare counts only for the 40 represented in both. Platinum share is Platinum rows / all tier rows × 100, rounded to two decimals. Change in share uses unrounded shares, rounded to two decimal percentage points. No imputation for absent jurisdictions. The exact 2019 as-of date is not established.",
+    "limitations": "The endpoint snapshots cover voluntary certification records, not a stable panel of stores or market share. Counts may represent a store in multiple vintages. The 2019 source has only a year label; current EPA web page reports July 19, 2024 map data, not 2026. A change in record count is not a measure of openings, closures, transitions, purchase, installed capacity or current operation. Jurisdictions not present in an endpoint are blank; do not infer zero or calculate changes. No per-store data or individual identifiers included. This comparative dataset overlaps with the national historical and 2022–2024 state/tier datasets; do not add these records together."
+  },
+  "field_dictionary": {
+    "jurisdiction": "Reported two-letter jurisdiction label.",
+    "presence_in_published_snapshots": "Whether the jurisdiction is represented in both, 2019 only, or 2024 only; not evidence of zero.",
+    "2019_total_rows": "Count of 2019 source records; blank if jurisdiction absent.",
+    "2019_platinum_rows": "2019 Platinum rows; blank if absent.",
+    "2019_platinum_share_pct": "2019 Platinum share of all jurisdiction rows, percent, blank if absent.",
+    "2024_total_rows": "Count of July 19, 2024 source records; blank if absent.",
+    "2024_platinum_rows": "2024 Platinum rows; blank if absent.",
+    "2024_platinum_share_pct": "2024 Platinum share, percent, blank if absent.",
+    "total_rows_change_if_both": "2024 minus 2019 total count only for jurisdictions present in both.",
+    "platinum_share_point_change_if_both": "2024 minus 2019 Platinum share, percentage points, calculated from unrounded shares for both only.",
+    "verified_date": "FRP verification date."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government factual aggregates as applicable, attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). EPA GreenChill certification records by jurisdiction: 2019 and 2024 comparison (v1.0.0). Historical EPA GreenChill workbooks and July 19, 2024 map snapshot (jurisdiction endpoint comparison), source verification December 29, 2026.",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "temporal_coverage": "2019 label versus 2024-07-19 endpoint, 2019 as-of unknown",
+    "update_frequency": "Frozen historical benchmark"
+  },
+  "canonical_csv": {
+    "file": "epa-greenchill-jurisdiction-endpoint-comparison-2019-2024.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-greenchill-jurisdiction-endpoint-comparison-2019-2024/1.0.0/epa-greenchill-jurisdiction-endpoint-comparison-2019-2024.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 2485,
+    "sha256": "91913c1e0de702c54a16ff3dc7878e54d21f929af1ce9380b3c4e1e3addf2bdf",
+    "records": 47,
+    "fields": [
+      "jurisdiction",
+      "presence_in_published_snapshots",
+      "2019_total_rows",
+      "2019_platinum_rows",
+      "2019_platinum_share_pct",
+      "2024_total_rows",
+      "2024_platinum_rows",
+      "2024_platinum_share_pct",
+      "total_rows_change_if_both",
+      "platinum_share_point_change_if_both",
+      "verified_date"
+    ],
+    "record_key": [
+      "jurisdiction"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "representations": [
+    {
+      "file": "epa-greenchill-jurisdiction-endpoint-comparison-2019-2024.json",
+      "bytes": 20790,
+      "sha256": "2a8e7e21a4ed69f61ac5f9f02075b3cf1a0b4701b4252fe9edce0e194a0e5b12",
+      "roundtrip_csv_sha256": "91913c1e0de702c54a16ff3dc7878e54d21f929af1ce9380b3c4e1e3addf2bdf",
+      "media_type": "application/json"
+    },
+    {
+      "file": "epa-greenchill-jurisdiction-endpoint-comparison-2019-2024.jsonl",
+      "bytes": 15641,
+      "sha256": "b09edb4ccde3dd246b28bae9c1149d2c59b8aa2917884d2bad2063076ef5f9cb",
+      "roundtrip_csv_sha256": "91913c1e0de702c54a16ff3dc7878e54d21f929af1ce9380b3c4e1e3addf2bdf",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "epa-greenchill-jurisdiction-endpoint-comparison-2019-2024.md",
+      "bytes": 6175,
+      "sha256": "d585769483a1e4a5fc9edd88b76e1a0bce01f3d09ad2702a6aeb727c7ff6186a",
+      "roundtrip_csv_sha256": "91913c1e0de702c54a16ff3dc7878e54d21f929af1ce9380b3c4e1e3addf2bdf",
+      "media_type": "text/markdown"
+    }
+  ]
+}

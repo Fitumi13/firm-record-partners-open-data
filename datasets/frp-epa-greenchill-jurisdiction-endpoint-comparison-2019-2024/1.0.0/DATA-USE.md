@@ -1,0 +1,7 @@
+# Data use and attribution
+
+Only derived jurisdiction-level counts and shares from government-published certification facts are distributed with attribution. EPA disclaimers note commercial reproduction of individual documents may be restricted; no raw workbooks, individual/store rows, graphics, addresses, coordinates, brand details, third-party material, personal or proprietary enrichment is redistributed. Underlying government factual aggregates retain public-domain status where applicable; FRP-authored analysis, schema, compilation and documentation only CC BY 4.0 to the extent FRP holds rights. No EPA endorsement.
+
+[EPA terms](https://www.epa.gov/web-policies-and-procedures/epa-disclaimers) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The endpoint snapshots cover voluntary certification records, not a stable panel of stores or market share. Counts may represent a store in multiple vintages. The 2019 source has only a year label; current EPA web page reports July 19, 2024 map data, not 2026. A change in record count is not a measure of openings, closures, transitions, purchase, installed capacity or current operation. Jurisdictions not present in an endpoint are blank; do not infer zero or calculate changes. No per-store data or individual identifiers included. This comparative dataset overlaps with the national historical and 2022–2024 state/tier datasets; do not add these records together.
