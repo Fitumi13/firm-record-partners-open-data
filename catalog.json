@@ -151,7 +151,8 @@
           "records": 4,
           "canonical": "https://firmrecordpartners.com/intelligence/medicare-equipment/supplier-market-monitor/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-supplier-market-monitor-2026-12-13/tree/6757e7ac40cb09b95d9cb11ac3e2525c0a02f837"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-supplier-market-monitor-2026-12-13/tree/6757e7ac40cb09b95d9cb11ac3e2525c0a02f837",
+            "zenodo": "https://doi.org/10.5281/zenodo.25741760"
           }
         }
       ],
@@ -172,7 +173,8 @@
           "records": 19,
           "canonical": "https://firmrecordpartners.com/intelligence/federal-procurement/incumbent-retention-recompetes/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/federal-recompete-retention-fy2024-2026-12-24/tree/8349a71c711c6d205fdae0581ae912e245489f64"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/federal-recompete-retention-fy2024-2026-12-24/tree/8349a71c711c6d205fdae0581ae912e245489f64",
+            "zenodo": "https://doi.org/10.5281/zenodo.25742079"
           }
         }
       ],
