@@ -349,7 +349,8 @@
           "records": 4,
           "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-densified-biomass-capacity-history/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-densified-biomass-national-inventory-history-2025-2026/tree/fd14025a230c81f71f0ba1affe9878c1b4f6072a"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-densified-biomass-national-inventory-history-2025-2026/tree/fd14025a230c81f71f0ba1affe9878c1b4f6072a",
+            "zenodo": "https://doi.org/10.5281/zenodo.25748627"
           }
         }
       ],
