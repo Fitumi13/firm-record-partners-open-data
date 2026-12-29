@@ -684,6 +684,25 @@
         }
       ],
       "lifecycle": "periodic_source_snapshot"
+    },
+    {
+      "dataset_id": "frp-eia-battery-schedule-benchmark-geographic-groups-2025",
+      "title": "How often battery generators met reported 2025 operating schedules: California and Texas versus other states",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-eia-battery-schedule-benchmark-geographic-groups-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-eia-battery-schedule-benchmark-geographic-groups-2025/1.0.0/README.md",
+          "data": "datasets/frp-eia-battery-schedule-benchmark-geographic-groups-2025/1.0.0/eia-battery-schedule-benchmark-geographic-groups-2025.csv",
+          "representations": "representations/frp-eia-battery-schedule-benchmark-geographic-groups-2025/1.0.0/manifest.json",
+          "sha256": "f0ee76b21d1c95052ab92ed97da9d2c999e224c0c5cae61c48bba976b8cfbd3e",
+          "records": 9,
+          "canonical": "https://firmrecordpartners.com/intelligence/power-projects/year-end-schedule-benchmark/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }
