@@ -371,7 +371,8 @@
           "records": 4,
           "canonical": "https://firmrecordpartners.com/intelligence/healthcare/dialysis-service-mix-water-treatment-equipment/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-dialysis-national-service-mix-2026-july-october/tree/66cb99eed1bbfac1a146ab1df22cfd10e2432a45"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-dialysis-national-service-mix-2026-july-october/tree/66cb99eed1bbfac1a146ab1df22cfd10e2432a45",
+            "zenodo": "https://doi.org/10.5281/zenodo.25750579"
           }
         }
       ],
