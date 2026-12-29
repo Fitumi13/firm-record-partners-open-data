@@ -452,7 +452,10 @@
           "representations": "representations/frp-epa-biosolids-national-reported-management-2019-2024/1.0.0/manifest.json",
           "sha256": "2c19a6fb8392fbcbaa73c0bfc6d3feb632d77f4c68018ea38071fcee644d8354",
           "records": 3,
-          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/reported-biosolids-pathway-changes/"
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/reported-biosolids-pathway-changes/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-epa-biosolids-national-reported-management-2019-2024/tree/ab88f997fe73cdf60d78cbbf0326c16f93955cb5"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
