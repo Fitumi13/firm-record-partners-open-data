@@ -1,0 +1,96 @@
+{
+  "dataset_id": "frp-cms-dmepos-supplier-market-monitor-2026-12-13",
+  "version": "1.0.0",
+  "title": "Medicare equipment supplier directory changes: four national historical comparison windows",
+  "canonical": "https://firmrecordpartners.com/intelligence/medicare-equipment/supplier-market-monitor/",
+  "distribution": {
+    "file": "medicare-supplier-market-monitor-2026-12-13.csv",
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/medicare-supplier-market-monitor-2026-12-13.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 1520,
+    "sha256": "545236c9df9c089aa3a36d6a696c278b41f55974e8d9aa825206bd7d5e03bc38",
+    "records": 4,
+    "fields": [
+      "old_date",
+      "new_date",
+      "days",
+      "old_records",
+      "new_records",
+      "both",
+      "current_only",
+      "prior_only",
+      "changed_address_fields",
+      "changed_display_name_fields",
+      "changed_product_labels",
+      "changed_assignment_source_flag",
+      "old_source",
+      "new_source"
+    ],
+    "record_key": [
+      "old_date",
+      "new_date"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "Centers for Medicare & Medicaid Services",
+    "report": "Medicare equipment supplier directory archived data",
+    "url": "https://data.cms.gov/provider-data/archived-data/supplier-directory",
+    "rights_url": "https://data.cms.gov/provider-data/about/program-overview",
+    "catalog_url": "https://catalog.data.gov/dataset/medical-equipment-suppliers",
+    "field_definitions_url": "https://data.cms.gov/provider-data/sites/default/files/data_dictionaries/supplier/Supplier_Directory_Data_Dictionary.pdf",
+    "rights": "CMS Provider Data Catalog makes government data public subject to applicable exceptions and attribution. Release limited to factual national aggregate counts, dates and official source links. FRP-authored documentation and compilation are CC BY 4.0 only to the extent FRP holds rights. No source record rows or personal identifiers, protected third-party material, endorsement or claims about individual suppliers.",
+    "coverage_start": "2025-12-28",
+    "coverage_end": "2026-12-13",
+    "cadence": "CMS source weekly; fixed historical comparison release, not a weekly live feed.",
+    "archives": [
+      "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/supplier-directory/supplier-directory_2025-12-28.zip",
+      "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/supplier-directory/supplier-directory_2026-09-13.zip",
+      "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/supplier-directory/supplier-directory_2026-11-15.zip",
+      "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/supplier-directory/supplier-directory_2026-12-06.zip",
+      "https://data.cms.gov/provider-data/sites/default/files/dataset-archives/theme/supplier-directory/supplier-directory_2026-12-13.zip"
+    ]
+  },
+  "methodology": {
+    "population": "Published national supplier directory snapshot identifiers; comparison across four overlapping 7, 28, 91 and 350-day windows ending 2026-12-13.",
+    "aggregation": "Matched identifiers across exact historical snapshots; change columns count differing reported fields among matched records.",
+    "limitations": "The four overlapping windows share December 13, 2026 as the later snapshot; do not add their totals. Changes are counts among matched published supplier identifiers, not individual address or name values. Supplier identifiers are directory records, not verified unique firms, facilities or current operating locations. Current-only and prior-only records are appearances and absences in snapshots, not confirmed openings or closures. Reported field changes can reflect administrative or coding changes; especially the product-label change across the autumn reporting transition. No purchasing activity, supplier revenue, ownership change or purchasing intent is established. The release contains only national aggregate counts and official source ZIP links; no supplier identifiers, names, address values or beneficiary information. The source is periodically refreshed; these four comparisons are frozen, not live."
+  },
+  "field_dictionary": {
+    "old_date": "Earlier source snapshot date",
+    "new_date": "Later source snapshot date",
+    "days": "Calendar days between source snapshots",
+    "old_records": "Supplier directory identifiers in earlier snapshot",
+    "new_records": "Supplier directory identifiers in later snapshot",
+    "both": "Identifiers matched in both snapshots",
+    "current_only": "Identifiers present only in later snapshot",
+    "prior_only": "Identifiers present only in earlier snapshot",
+    "changed_address_fields": "Number of matched identifiers with changed address fields; no address values",
+    "changed_display_name_fields": "Number of matched identifiers with changed display name fields; no name values",
+    "changed_product_labels": "Number of matched identifiers with changed product labels",
+    "changed_assignment_source_flag": "Number of matched identifiers with changed assignment source flag",
+    "old_source": "Official earlier source archive ZIP",
+    "new_source": "Official later source archive ZIP"
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to the extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_cms_facts": "Applicable federal public-domain factual aggregates; no third-party protected material included; no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners. Medicare equipment supplier directory changes: four national historical comparison windows (v1.0.0). CMS supplier directory archived snapshots through December 13, 2026.",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "spatial_coverage": "United States",
+    "temporal_coverage": "2025-12-28/2026-12-13",
+    "update_frequency": "frozen historical release"
+  }
+}

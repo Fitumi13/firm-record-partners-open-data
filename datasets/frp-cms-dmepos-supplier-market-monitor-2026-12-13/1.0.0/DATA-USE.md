@@ -1,0 +1,7 @@
+# Data use and rights
+
+CMS Provider Data Catalog makes government data public subject to applicable exceptions and attribution. Release limited to factual national aggregate counts, dates and official source links. FRP-authored documentation and compilation are CC BY 4.0 only to the extent FRP holds rights. No source record rows or personal identifiers, protected third-party material, endorsement or claims about individual suppliers.
+
+The four overlapping windows share December 13, 2026 as the later snapshot; do not add their totals. Changes are counts among matched published supplier identifiers, not individual address or name values. Supplier identifiers are directory records, not verified unique firms, facilities or current operating locations. Current-only and prior-only records are appearances and absences in snapshots, not confirmed openings or closures. Reported field changes can reflect administrative or coding changes; especially the product-label change across the autumn reporting transition. No purchasing activity, supplier revenue, ownership change or purchasing intent is established. The release contains only national aggregate counts and official source ZIP links; no supplier identifiers, names, address values or beneficiary information. The source is periodically refreshed; these four comparisons are frozen, not live.
+
+Official rights: https://data.cms.gov/provider-data/about/program-overview; catalog: https://catalog.data.gov/dataset/medical-equipment-suppliers.

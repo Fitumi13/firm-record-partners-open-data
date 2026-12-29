@@ -85,7 +85,8 @@
           "records": 255,
           "canonical": "https://firmrecordpartners.com/intelligence/cold-storage/us-warehouse-capacity/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/us-cold-storage-capacity-2017-2025/tree/14369a2226a1d7c1c22549ffd3dafd8a9f4a133c"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/us-cold-storage-capacity-2017-2025/tree/14369a2226a1d7c1c22549ffd3dafd8a9f4a133c",
+            "zenodo": "https://doi.org/10.5281/zenodo.25740022"
           }
         }
       ],
@@ -104,7 +105,10 @@
           "representations": "representations/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/manifest.json",
           "sha256": "9e68e249050c1ea83190610daa6adb35efb6208cac64acca5608b66b71044325",
           "records": 52,
-          "canonical": "https://firmrecordpartners.com/intelligence/medical-devices/us-device-establishment-manufacturing-and-sterilization-roles/"
+          "canonical": "https://firmrecordpartners.com/intelligence/medical-devices/us-device-establishment-manufacturing-and-sterilization-roles/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/fda-medical-device-roles-by-reported-code-2026-12-25/tree/f0459cf3bafb3c4dfdd2bd13f3b8408804f3a247"
+          }
         }
       ],
       "lifecycle": "periodic_source_snapshot"
@@ -122,7 +126,28 @@
           "representations": "representations/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/manifest.json",
           "sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
           "records": 136,
-          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/"
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/greenchill-published-certification-snapshots-2022-2024/tree/dc64090b19a17a6f7694022204e8b3fcd5d40ba5"
+          }
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-cms-dmepos-supplier-market-monitor-2026-12-13",
+      "title": "Medicare equipment supplier directory changes: four national historical comparison windows",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/manifest.json",
+          "documentation": "datasets/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/README.md",
+          "data": "datasets/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/medicare-supplier-market-monitor-2026-12-13.csv",
+          "representations": "representations/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/manifest.json",
+          "sha256": "545236c9df9c089aa3a36d6a696c278b41f55974e8d9aa825206bd7d5e03bc38",
+          "records": 4,
+          "canonical": "https://firmrecordpartners.com/intelligence/medicare-equipment/supplier-market-monitor/"
         }
       ],
       "lifecycle": "longitudinal_historical"

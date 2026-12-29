@@ -12,6 +12,7 @@
 | [U.S. refrigerated warehouse capacity, 2017–2025](datasets/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/README.md) | 1.0.0 | Five USDA Oct. 1 survey vintages; 255 aggregate geography-year rows, reported capacity and withheld cells, not a current facility census |
 | [FDA device establishment roles by reported U.S. registration code](datasets/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/README.md) | 1.0.0 | 52 aggregate rows; reported facility or U.S. agent code, overlapping registration roles, not verified operating facilities |
 | [EPA GreenChill certification records by state and tier, 2022–2024](datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/README.md) | 1.0.0 | 136 aggregate rows; voluntary certification snapshots, not current inventory or same-store continuity |
+| [Medicare equipment supplier directory changes](datasets/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/README.md) | 1.0.0 | Four overlapping national historical comparisons ending Dec. 13, 2026; directory-record changes, not confirmed openings or closures |
 
 [Machine-readable catalog](catalog.json) · [Data use and licensing](DATA-USE.md)
 
@@ -30,10 +31,11 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 - [Warehouse capacity series JSON/JSONL/Markdown metadata](representations/frp-nass-us-cold-storage-capacity-2017-2025/1.0.0/manifest.json)
 - [FDA device establishment roles by reported U.S. registration code JSON/JSONL/Markdown metadata](representations/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/manifest.json)
 - [EPA GreenChill certification records by state and tier, 2022–2024 JSON/JSONL/Markdown metadata](representations/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/manifest.json)
+- [Medicare supplier directory changes JSON/JSONL/Markdown metadata](representations/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/manifest.json)
 
 ## Verified mirrors
 
-All six datasets are immutable v1.0.0 editions. EIA is a static historical benchmark; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity and GreenChill certification counts are historical longitudinal compilations, not live facility censuses or current capacity or certification claims. See individual documentation for observation and reporting dates.
+All seven datasets are immutable v1.0.0 editions. EIA is a static historical benchmark; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
 
 - [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)
@@ -43,8 +45,11 @@ All six datasets are immutable v1.0.0 editions. EIA is a static historical bench
 - [Warehouse-counts Zenodo version DOI](https://doi.org/10.5281/zenodo.25739036)
 - [Warehouse-counts Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/refrigerated-warehouse-state-benchmark-2026-12-24/tree/657b8c9dac9620d53d709b1d549628813a6b9902)
 
+- [Warehouse capacity Zenodo version DOI](https://doi.org/10.5281/zenodo.25740022)
 - [Warehouse capacity Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/us-cold-storage-capacity-2017-2025/tree/14369a2226a1d7c1c22549ffd3dafd8a9f4a133c)
+- [FDA device establishment roles Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/fda-medical-device-roles-by-reported-code-2026-12-25/tree/f0459cf3bafb3c4dfdd2bd13f3b8408804f3a247)
+- [EPA GreenChill certification records Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/greenchill-published-certification-snapshots-2022-2024/tree/dc64090b19a17a6f7694022204e8b3fcd5d40ba5)
 
 [FRP refrigeration and cold chain collection on Hugging Face](https://huggingface.co/collections/firmrecordpartners/frp-refrigeration-and-cold-chain-research)
 
-Where listed, mirror versions identify the same authoritative dataset and checksum. FDA and GreenChill external mirror links will appear only after verification; the warehouse capacity Zenodo record is not yet published. New mirror links are added only after independent publication verification.
+Where listed, mirror versions identify the same authoritative dataset and checksum. Medicare supplier directory changes external mirror links will appear only after verification. New mirror links are added only after independent publication verification.
