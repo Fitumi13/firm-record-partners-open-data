@@ -13,6 +13,7 @@
 | [FDA device establishment roles by reported U.S. registration code](datasets/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/README.md) | 1.0.0 | 52 aggregate rows; reported facility or U.S. agent code, overlapping registration roles, not verified operating facilities |
 | [EPA GreenChill certification records by state and tier, 2022–2024](datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/README.md) | 1.0.0 | 136 aggregate rows; voluntary certification snapshots, not current inventory or same-store continuity |
 | [Medicare equipment supplier directory changes](datasets/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/README.md) | 1.0.0 | Four overlapping national historical comparisons ending Dec. 13, 2026; directory-record changes, not confirmed openings or closures |
+| [Incumbent retention in a defined FY2024 federal standalone-contract cohort](datasets/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/README.md) | 1.0.0 | 19 aggregate and historical reference rows; [USAspending.gov](https://www.usaspending.gov/) study of seven civilian agencies, not a national or per-bid estimate |
 
 [Machine-readable catalog](catalog.json) · [Data use and licensing](DATA-USE.md)
 
@@ -32,10 +33,11 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 - [FDA device establishment roles by reported U.S. registration code JSON/JSONL/Markdown metadata](representations/frp-fda-medical-device-roles-by-reported-code-2026-12-25/1.0.0/manifest.json)
 - [EPA GreenChill certification records by state and tier, 2022–2024 JSON/JSONL/Markdown metadata](representations/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0/manifest.json)
 - [Medicare supplier directory changes JSON/JSONL/Markdown metadata](representations/frp-cms-dmepos-supplier-market-monitor-2026-12-13/1.0.0/manifest.json)
+- [Federal recompete retention JSON/JSONL/Markdown metadata](representations/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/manifest.json)
 
 ## Verified mirrors
 
-All seven datasets are immutable v1.0.0 editions. EIA is a static historical benchmark; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
+All eight datasets are immutable v1.0.0 editions. EIA and federal recompete retention are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
 
 - [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)

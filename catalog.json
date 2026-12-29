@@ -155,6 +155,24 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-federal-recompete-retention-fy2024-2026-12-24",
+      "title": "Incumbent retention in a defined FY2024 federal standalone-contract cohort",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/manifest.json",
+          "documentation": "datasets/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/README.md",
+          "data": "datasets/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/federal-recompete-retention-2026-12-24.csv",
+          "representations": "representations/frp-federal-recompete-retention-fy2024-2026-12-24/1.0.0/manifest.json",
+          "sha256": "c59357ad90f1e489cc75a557aa51dad2edf427b6a663b9fc917ca5449786d993",
+          "records": 19,
+          "canonical": "https://firmrecordpartners.com/intelligence/federal-procurement/incumbent-retention-recompetes/"
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }

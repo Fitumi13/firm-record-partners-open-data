@@ -1,0 +1,187 @@
+{
+  "dataset_id": "frp-federal-recompete-retention-fy2024-2026-12-24",
+  "version": "1.0.0",
+  "csv_sha256": "c59357ad90f1e489cc75a557aa51dad2edf427b6a663b9fc917ca5449786d993",
+  "fields": [
+    "metric_id",
+    "metric",
+    "observed_or_modeled_value",
+    "scope_and_limitation",
+    "primary_source",
+    "source_name",
+    "verified_date"
+  ],
+  "records": [
+    {
+      "metric_id": "scope",
+      "metric": "Screened contracts",
+      "observed_or_modeled_value": "2,297 screened",
+      "scope_and_limitation": "FY2024; seven civilian agencies, selected PSC families; not a complete federal census.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "retained-stratum",
+      "metric": "Raw retained stratum",
+      "observed_or_modeled_value": "284 population; 60 hand-checked",
+      "scope_and_limitation": "45 genuine retained, 14 no-link, one indeterminate; counts in that order, zero switched and unresolved.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "switched-stratum",
+      "metric": "Raw switched stratum",
+      "observed_or_modeled_value": "1,137 population; 60 hand-checked",
+      "scope_and_limitation": "Two genuine retained, one genuine switch, 46 no-link, 11 indeterminate, zero unresolved.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "ambiguous-stratum",
+      "metric": "Raw ambiguous stratum",
+      "observed_or_modeled_value": "301 population; 40 hand-checked",
+      "scope_and_limitation": "18 genuine retained, zero switched, 18 no-link, zero indeterminate, four unresolved.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "no-candidate-stratum",
+      "metric": "Raw no-candidate stratum",
+      "observed_or_modeled_value": "574 population; 40 hand-checked",
+      "scope_and_limitation": "Two genuine retained, zero switched, 36 no-link, two indeterminate, zero unresolved.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "name-only",
+      "metric": "Raw name-only stratum",
+      "observed_or_modeled_value": "1 excluded",
+      "scope_and_limitation": "Outside four validation strata; only 2,296 records adjusted.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "raw-classified",
+      "metric": "Raw retention",
+      "observed_or_modeled_value": "284 of 1,421 (20.0%)",
+      "scope_and_limitation": "Raw classifications, not findings; demonstrates why naïve matching is not reliable.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "model-retention",
+      "metric": "Modeled retention",
+      "observed_or_modeled_value": "88.5% (76.1–96.1% credible interval)",
+      "scope_and_limitation": "Alpha 1 model; conditional on genuine visible standalone follow-on, contract instances. Not national or per-bid.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "plugin-retention",
+      "metric": "Plug-in estimate",
+      "observed_or_modeled_value": "95.6%",
+      "scope_and_limitation": "About 415 retained, 19 switched; separate estimator from model median.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "prior-sensitivity",
+      "metric": "Prior sensitivity",
+      "observed_or_modeled_value": "95.9% / 92.3% / 88.5% / 82.8%",
+      "scope_and_limitation": "For alpha 0.1 / 0.5 / 1 / 2, corresponding model-conditioned intervals: 84.3–99.7%, 80.1–98.3%, 76.1–96.1%, 70.3–91.7%.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "no-link",
+      "metric": "No verified link",
+      "observed_or_modeled_value": "About 1,590 plug-in estimated cases",
+      "scope_and_limitation": "Not proof of ended requirements or future acquisition route.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "unresolved",
+      "metric": "Unresolved cases",
+      "observed_or_modeled_value": "About 272 plug-in estimated cases",
+      "scope_and_limitation": "Separate from no-link.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "single-offer",
+      "metric": "Single offers",
+      "observed_or_modeled_value": "34 of 45 (75.6%)",
+      "scope_and_limitation": "Within this descriptive sample only; 33 of 44 distinct selected successors (75.0%).",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "offers-distribution",
+      "metric": "Offer counts in 45 retained-class confirmed instances",
+      "observed_or_modeled_value": "1:34; 2:3; 3:2; 4:3; 5:1; 10:1; 13:1",
+      "scope_and_limitation": "Award-record offer count describes offers received, not solicitation eligibility.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "competed-sap",
+      "metric": "Competed under SAP",
+      "observed_or_modeled_value": "7 single / 10 multiple of 17",
+      "scope_and_limitation": "One offer is not proof of a restricted competition; remaining coded procedures include 27 non-competed or unavailable and one full and open.",
+      "primary_source": "https://www.usaspending.gov/",
+      "source_name": "USAspending.gov · federal award records",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "bridge-reference",
+      "metric": "VA bridge 36C26024P0609",
+      "observed_or_modeled_value": "Signed May 17, 2024; ended September 7, 2024",
+      "scope_and_limitation": "Archived study award: $183,095.11, one offer, not competed under SAP; scope is a single case.",
+      "primary_source": "https://www.usaspending.gov/award/CONT_AWD_36C26024P0609_3600_-NONE-_-NONE-/",
+      "source_name": "USAspending.gov · Bridge award",
+      "verified_date": "2026-12-23"
+    },
+    {
+      "metric_id": "successor-reference",
+      "metric": "VA successor 36C26024P1041",
+      "observed_or_modeled_value": "Signed August 23, 2024; began September 8, 2024",
+      "scope_and_limitation": "10 offers; competed under SAP; $780,000 initially obligated; $2,042,221.28 cumulative obligations; $3,369,661.28 potential with options. Not payments.",
+      "primary_source": "https://www.usaspending.gov/award/CONT_AWD_36C26024P1041_3600_-NONE-_-NONE-/",
+      "source_name": "USAspending.gov · Successor award",
+      "verified_date": "2026-12-24"
+    },
+    {
+      "metric_id": "solicitation-reference",
+      "metric": "VA solicitation 36C26024Q0643",
+      "observed_or_modeled_value": "Solicitation: SDVOSB set-aside",
+      "scope_and_limitation": "The corresponding award record says no set-aside used. Discrepancy is not silently resolved.",
+      "primary_source": "https://sam.gov/workspace/contract/opp/3fb575ade04c407783f6de0b859fc507/view",
+      "source_name": "SAM.gov · Official solicitation",
+      "verified_date": "2026-12-24"
+    },
+    {
+      "metric_id": "reuse-rights",
+      "metric": "Official source reuse terms",
+      "observed_or_modeled_value": "Treasury commercial reuse with D&B limitation",
+      "scope_and_limitation": "No D&B fields, private candidate identifiers or personal information; archive remains private.",
+      "primary_source": "https://www.usaspending.gov/about?section=data-quality",
+      "source_name": "USAspending.gov · Data licensing",
+      "verified_date": "2026-12-24"
+    }
+  ]
+}
