@@ -1,0 +1,143 @@
+{
+  "dataset_id": "frp-epa-national-refrigerant-received-mass-2010-2025",
+  "version": "1.0.0",
+  "csv_sha256": "c955de5941904917349d32da22b68cf8429d17c5e10cf330485746183c9e18d0",
+  "fields": [
+    "calendar_year",
+    "reported_received_pounds",
+    "hfc_received_reporting_requirement",
+    "source_page_last_updated",
+    "original_frp_verification_date",
+    "source_url"
+  ],
+  "records": [
+    {
+      "calendar_year": "2010",
+      "reported_received_pounds": "9236800",
+      "hfc_received_reporting_requirement": "not_required_before_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2011",
+      "reported_received_pounds": "9128726",
+      "hfc_received_reporting_requirement": "not_required_before_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2012",
+      "reported_received_pounds": "10517549",
+      "hfc_received_reporting_requirement": "not_required_before_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2013",
+      "reported_received_pounds": "12244890",
+      "hfc_received_reporting_requirement": "not_required_before_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2014",
+      "reported_received_pounds": "10240184",
+      "hfc_received_reporting_requirement": "not_required_before_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2015",
+      "reported_received_pounds": "11880944",
+      "hfc_received_reporting_requirement": "not_required_before_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2016",
+      "reported_received_pounds": "16156981",
+      "hfc_received_reporting_requirement": "not_required_before_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2017",
+      "reported_received_pounds": "17373256",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2018",
+      "reported_received_pounds": "18067745",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2019",
+      "reported_received_pounds": "18445030",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2020",
+      "reported_received_pounds": "15539944",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2021",
+      "reported_received_pounds": "15539908",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2022",
+      "reported_received_pounds": "15225978",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2023",
+      "reported_received_pounds": "16096556",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2024",
+      "reported_received_pounds": "17716607",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    },
+    {
+      "calendar_year": "2025",
+      "reported_received_pounds": "17797475",
+      "hfc_received_reporting_requirement": "required_from_2017",
+      "source_page_last_updated": "2026-09-24",
+      "original_frp_verification_date": "2026-12-27",
+      "source_url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf"
+    }
+  ]
+}

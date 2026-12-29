@@ -1,0 +1,82 @@
+{
+  "dataset_id": "frp-epa-national-refrigerant-received-mass-2010-2025",
+  "version": "1.0.0",
+  "title": "U.S. reported refrigerant received mass, 2010–2025",
+  "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency (EPA)",
+    "url": "https://www.epa.gov/section608/summary-refrigerant-reclamation-trends",
+    "rights_url": "https://edg.epa.gov/epa_data_license.html",
+    "rights": "Underlying official EPA federal facts remain public domain unless otherwise specified by EPA’s default data license; attribute EPA Section 608 Summary of Refrigerant Reclamation Trends. Only FRP-authored compilation, schema and documentation licensed under CC BY 4.0 International to the extent FRP holds rights. No EPA endorsement, logos, source graphics or raw PDF redistributed.",
+    "source_vintages": [
+      {
+        "url": "https://www.epa.gov/system/files/documents/2026-08/total-refrigerant-received-totals-by-year-2010-2025.pdf",
+        "role": "Official national received-mass one-page table, not redistributed",
+        "bytes": 137930,
+        "sha256": "a89c6b0d522964c0258df4678c66c8ca8c30507c235588d32cd1c0fccc669d2d",
+        "source_page_last_updated": "2026-09-24"
+      }
+    ],
+    "original_aggregate_verification_date": "2026-12-27",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Frozen historical annual series; no automatic update promise"
+  },
+  "methodology": {
+    "population": "Sixteen national EPA annual totals of received mass in pounds, with explicit HFC scope break in 2017.",
+    "aggregation": "Transcribe the 16 annual national totals in pounds from the official one-page EPA table, verify contiguous calendar years 2010–2025, no missing years or imputation. Preserve the scope marker at the 2017 reporting change. Avoid cross-break comparisons implying constant population or chemical scope. Values for 2024 and 2025 also appear in the separate FRP detailed received/reclaimed mass comparator; this is a source-specific extension with 14 additional historical rows. The separate nine-year broad-category reclaimed output series uses a different measure. Never add overlapping records, subtract received and reclaimed flows as an inventory balance, or divide them as reclamation yield.",
+    "limitations": "National annually reported received mass only. No chemical-by-chemical breakdown, reclaimer-level records, inventory at a date, product availability, source origin, installed capacity, supplier market share, recovery/reclamation yield, commercial intent or procurement. HFC reporting before 2017 not required; earlier totals cannot be labeled ODS-only and cross-scope trend percentages are misleading. No inference of future demand, purchasing or supplier behavior. Source page last-updated is not a dataset release timestamp.",
+    "related_dataset_ids": [
+      "frp-epa-refrigerant-reclamation-trends-national-2024-2025",
+      "frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025"
+    ],
+    "related_dataset_relationship": "Received flow 2024–25 overlaps detailed comparator, not additive; reclaimed output has different measure/definition."
+  },
+  "field_dictionary": {
+    "calendar_year": "Calendar year of national EPA received-mass report.",
+    "reported_received_pounds": "Total refrigerant received reported to EPA, pounds; not reclaimed output.",
+    "hfc_received_reporting_requirement": "Scope of HFC received-mass reporting: source notes reclaimers were not required to include HFC receipts before 2017; required from 2017. Pre-2017 totals are not established as ODS-only.",
+    "source_page_last_updated": "EPA source landing page last updated date, not PDF release or activity date.",
+    "original_frp_verification_date": "Original FRP verification date; separate independent audit Dec29, 2026.",
+    "source_url": "Direct official EPA national annual received-mass PDF."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public domain; EPA attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). U.S. reported refrigerant received mass, 2010–2025 (v1.0.0). Derived from EPA national Section 608 received-mass annual totals 2010–2025, source page last updated September 24, 2026.",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "temporal_coverage": "Calendar years 2010–2025",
+    "update_frequency": "Frozen historical compilation"
+  },
+  "distribution": {
+    "file": "epa-national-refrigerant-received-mass-2010-2025.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-national-refrigerant-received-mass-2010-2025/1.0.0/epa-national-refrigerant-received-mass-2010-2025.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 2773,
+    "sha256": "c955de5941904917349d32da22b68cf8429d17c5e10cf330485746183c9e18d0",
+    "records": 16,
+    "fields": [
+      "calendar_year",
+      "reported_received_pounds",
+      "hfc_received_reporting_requirement",
+      "source_page_last_updated",
+      "original_frp_verification_date",
+      "source_url"
+    ],
+    "record_key": [
+      "calendar_year"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  }
+}

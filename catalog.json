@@ -627,6 +627,25 @@
         }
       ],
       "lifecycle": "periodic_source_snapshot"
+    },
+    {
+      "dataset_id": "frp-epa-national-refrigerant-received-mass-2010-2025",
+      "title": "U.S. reported refrigerant received mass, 2010–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-national-refrigerant-received-mass-2010-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-national-refrigerant-received-mass-2010-2025/1.0.0/README.md",
+          "data": "datasets/frp-epa-national-refrigerant-received-mass-2010-2025/1.0.0/epa-national-refrigerant-received-mass-2010-2025.csv",
+          "representations": "representations/frp-epa-national-refrigerant-received-mass-2010-2025/1.0.0/manifest.json",
+          "sha256": "c955de5941904917349d32da22b68cf8429d17c5e10cf330485746183c9e18d0",
+          "records": 16,
+          "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }
