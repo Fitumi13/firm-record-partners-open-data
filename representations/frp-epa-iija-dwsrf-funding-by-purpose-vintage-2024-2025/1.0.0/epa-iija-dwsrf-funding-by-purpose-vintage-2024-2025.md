@@ -1,0 +1,20 @@
+# EPA IIJA drinking-water revolving fund reported primary-purpose loan values by funding purpose and report vintage, 2024–2025
+
+Across lead service line replacement and emerging contaminants, annual reported primary-purpose loan values sum to $967 million in the 2024 report and $2.4 billion in the 2025 report. The two report vintages give different cumulative 2022–2024 amounts. Both are preserved; the values measure reported program loan amounts, not equipment spending or uncommitted purchasing.
+
+Dataset ID: `frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025`; version 1.0.0. FRP research: https://firmrecordpartners.com/intelligence/funded-water/iija-drinking-water-funding-by-purpose/
+
+Sources: https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=3 and https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=3
+
+Six national purpose/report-vintage rows from page 3 of two official EPA Drinking Water State Revolving Fund (DWSRF) annual reports. The values are rounded nominal millions of U.S. dollars. The report counts the equivalency amount when specified for the primary IIJA loan purpose; otherwise uses the full loan value. These values are not appropriations, federal allotments, actual disbursements, equipment purchases, contract values, individual recipients, or supplier sales. State fiscal-year periods are as reported. The 2024 report presents annual SFY2024 and cumulative SFY2022–2024; it does not present a through-2025 value. The three literal `Not stated` values are explicit FRP missingness markers for that nonreported column, not zeros, not suppression claims, no imputation. The 2025 report presents 2025, 2022–2024 and cumulative through 2025. The 2022–2024 amounts in the two reports differ; preserve each vintage independently without merging or inferring a revision cause, do not construct a synthetic cumulative history. The reported figures are not directly linked to equipment procurement. This is a newly normalized selected comparative national table from published FRP research, not an existing website CSV or source microdata release. Historical comparison; no future update promise.
+
+EPA official national aggregate federal facts only. EPA data license states that data are public domain except where otherwise noted; source attribution retained. No original PDF artwork, charts, narrative, third-party logos or facility, state, recipient, individual, restricted or commercially sensitive records included. FRP-authored schema, structure, documentation and original synthesis licensed CC BY 4.0 only to extent FRP holds rights. Underlying federal facts remain public domain; no EPA endorsement.
+
+| report_year | funding_purpose | geographic_scope | annual_state_fiscal_year | annual_primary_purpose_loan_value_usd_millions | reported_cumulative_2022_2024_usd_millions | reported_cumulative_through_2025_usd_millions | primary_source | verified_date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2024 | General supplemental | United States | 2024 | 1550 | 2300 | Not stated | https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=3 | 2026-12-26 |
+| 2024 | Lead service line replacement | United States | 2024 | 616 | 850 | Not stated | https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=3 | 2026-12-26 |
+| 2024 | Emerging contaminants | United States | 2024 | 351 | 526 | Not stated | https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=3 | 2026-12-26 |
+| 2025 | General supplemental | United States | 2025 | 1700 | 3800 | 5500 | https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=3 | 2026-12-26 |
+| 2025 | Lead service line replacement | United States | 2025 | 1500 | 900 | 2400 | https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=3 | 2026-12-26 |
+| 2025 | Emerging contaminants | United States | 2025 | 900 | 600 | 1500 | https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=3 | 2026-12-26 |

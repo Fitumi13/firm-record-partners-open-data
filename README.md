@@ -20,6 +20,7 @@
 | [CMS Rural Health Transformation Program state awards, fiscal years 2026 and 2027](datasets/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/README.md) | 1.0.0 | 50 state pairs; reported cooperative-agreement awards, not obligations, expenditures or purchases |
 | [U.S. biofuel production capacity by nationally reported fuel category, January 1, 2026](datasets/frp-eia-us-national-biofuel-capacity-2026/1.0.0/README.md) | 1.0.0 | Three national aggregate fuel categories; rounded capacity inventory, not output or operating status |
 | [U.S. biofuel production capacity and reported plant counts by national fuel category, 2022–2026](datasets/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/README.md) | 1.0.0 | 15 national category-year reported daily capacity and plant-count rows, not rounded annual workbook sums or facility operations |
+| [EPA IIJA drinking-water revolving fund reported primary-purpose loan values by funding purpose and report vintage, 2024–2025](datasets/frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/1.0.0/README.md) | 1.0.0 | Six national purpose/report-vintage comparisons; rounded primary-purpose loan values, distinct from spending or procurement |
 
 [Machine-readable catalog](catalog.json) · [Data use and licensing](DATA-USE.md)
 
@@ -28,6 +29,8 @@
 Start with `catalog.json`, select the stable dataset ID and version, then read its manifest and README for the original source, definitions and limits. Retrieve the CSV from the corresponding version directory; verify the SHA-256 before analysis. Cite the version, original source and canonical FRP research. For reproducible retrieval, use a commit-pinned raw URL or GitHub Contents API ref. Do not infer current purchasing activity from historical aggregate survey records.
 
 Version directories are immutable snapshots. Corrections receive a new version and catalog entry; consult the canonical research for updates. Open government facts remain in the public domain; FRP-authored compilation and documentation are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent FRP holds rights. No government endorsement implied. No private records or application code are included.
+
+**Typed Dataset Viewer versus exact versions.** Hugging Face’s public Dataset Viewer can return typed numbers and nulls rather than the original lexical strings. For exact reconstruction or citation, use the immutable version-pinned CSV or JSON together with its manifest and field definitions. For example, the [public Viewer rows API for the warehouse capacity series](https://datasets-server.huggingface.co/rows?dataset=firmrecordpartners%2Fus-cold-storage-capacity-2017-2025&config=default&split=train&offset=0&length=100) can be retrieved in pages; check total row count, offsets, partial or truncated indicators and compare to the pinned data before treating it as a complete version. A null is not zero; this warehouse series uses blank canonical values for USDA-withheld values. Other datasets may have different missingness rules. Do not silently convert unknown, withheld or nonreported values into numerical zeros.
 
 ## Alternative representations
 
@@ -46,10 +49,11 @@ For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](represe
 - [CMS rural health state awards JSON/JSONL/Markdown metadata](representations/frp-cms-rural-health-transformation-awards-2026-2027/1.0.0/manifest.json)
 - [EIA national biofuel capacity JSON/JSONL/Markdown metadata](representations/frp-eia-us-national-biofuel-capacity-2026/1.0.0/manifest.json)
 - [EIA national biofuel daily history JSON/JSONL/Markdown metadata](representations/frp-eia-national-biofuel-capacity-history-2022-2026/1.0.0/manifest.json)
+- [EPA IIJA drinking-water purpose/vintage JSON/JSONL/Markdown metadata](representations/frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/1.0.0/manifest.json)
 
 ## Verified mirrors
 
-All fourteen datasets are immutable v1.0.0 editions. Twelve have fully verified mirrors listed below; the EIA 2026 annual national biofuel capacity and separate 2022–2026 daily capacity and plant-count history have verified Hugging Face mirrors, with Zenodo verification pending. EIA refrigeration energy, federal recompete retention and the two generator-year-end tables are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
+All fifteen datasets are immutable v1.0.0 editions. Twelve have fully verified mirrors listed below; the EIA 2026 annual national biofuel capacity and separate 2022–2026 daily capacity and plant-count history have verified Hugging Face mirrors, with Zenodo verification pending. The EPA 2024–2025 IIJA drinking-water loan-value report-vintage comparison has mirror verification pending. EIA refrigeration energy, federal recompete retention and the two generator-year-end tables are static historical benchmarks; RFSI, warehouse counts and FDA registration roles are single frozen snapshots of periodically reported sources. Warehouse capacity, GreenChill certification counts and Medicare supplier directory changes are historical longitudinal compilations, not live facility censuses, current capacity or certification claims, or confirmed supplier openings or closures. See individual documentation for observation and reporting dates.
 
 - [EIA Zenodo version DOI](https://doi.org/10.5281/zenodo.25738415)
 - [EIA Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/commercial-refrigeration-energy-cbecs-2018/tree/74ea66e83e4db1c4c4f59754e9c17c2264d55149)

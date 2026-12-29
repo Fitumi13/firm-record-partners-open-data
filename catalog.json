@@ -309,6 +309,24 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025",
+      "title": "EPA IIJA drinking-water revolving fund reported primary-purpose loan values by funding purpose and report vintage, 2024–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/1.0.0/README.md",
+          "data": "datasets/frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/1.0.0/epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025.csv",
+          "representations": "representations/frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/1.0.0/manifest.json",
+          "sha256": "ee9ceb05ad675eb73071cd764674837996cce8e174543c50527b51c14a236336",
+          "records": 6,
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/iija-drinking-water-funding-by-purpose/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

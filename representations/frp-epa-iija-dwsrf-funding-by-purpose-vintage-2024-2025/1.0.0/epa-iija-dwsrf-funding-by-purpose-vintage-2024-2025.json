@@ -1,0 +1,84 @@
+{
+  "dataset_id": "frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025",
+  "version": "1.0.0",
+  "csv_sha256": "ee9ceb05ad675eb73071cd764674837996cce8e174543c50527b51c14a236336",
+  "fields": [
+    "report_year",
+    "funding_purpose",
+    "geographic_scope",
+    "annual_state_fiscal_year",
+    "annual_primary_purpose_loan_value_usd_millions",
+    "reported_cumulative_2022_2024_usd_millions",
+    "reported_cumulative_through_2025_usd_millions",
+    "primary_source",
+    "verified_date"
+  ],
+  "records": [
+    {
+      "report_year": "2024",
+      "funding_purpose": "General supplemental",
+      "geographic_scope": "United States",
+      "annual_state_fiscal_year": "2024",
+      "annual_primary_purpose_loan_value_usd_millions": "1550",
+      "reported_cumulative_2022_2024_usd_millions": "2300",
+      "reported_cumulative_through_2025_usd_millions": "Not stated",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=3",
+      "verified_date": "2026-12-26"
+    },
+    {
+      "report_year": "2024",
+      "funding_purpose": "Lead service line replacement",
+      "geographic_scope": "United States",
+      "annual_state_fiscal_year": "2024",
+      "annual_primary_purpose_loan_value_usd_millions": "616",
+      "reported_cumulative_2022_2024_usd_millions": "850",
+      "reported_cumulative_through_2025_usd_millions": "Not stated",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=3",
+      "verified_date": "2026-12-26"
+    },
+    {
+      "report_year": "2024",
+      "funding_purpose": "Emerging contaminants",
+      "geographic_scope": "United States",
+      "annual_state_fiscal_year": "2024",
+      "annual_primary_purpose_loan_value_usd_millions": "351",
+      "reported_cumulative_2022_2024_usd_millions": "526",
+      "reported_cumulative_through_2025_usd_millions": "Not stated",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-05/2024-dwsrf-annual-report_0.pdf#page=3",
+      "verified_date": "2026-12-26"
+    },
+    {
+      "report_year": "2025",
+      "funding_purpose": "General supplemental",
+      "geographic_scope": "United States",
+      "annual_state_fiscal_year": "2025",
+      "annual_primary_purpose_loan_value_usd_millions": "1700",
+      "reported_cumulative_2022_2024_usd_millions": "3800",
+      "reported_cumulative_through_2025_usd_millions": "5500",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=3",
+      "verified_date": "2026-12-26"
+    },
+    {
+      "report_year": "2025",
+      "funding_purpose": "Lead service line replacement",
+      "geographic_scope": "United States",
+      "annual_state_fiscal_year": "2025",
+      "annual_primary_purpose_loan_value_usd_millions": "1500",
+      "reported_cumulative_2022_2024_usd_millions": "900",
+      "reported_cumulative_through_2025_usd_millions": "2400",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=3",
+      "verified_date": "2026-12-26"
+    },
+    {
+      "report_year": "2025",
+      "funding_purpose": "Emerging contaminants",
+      "geographic_scope": "United States",
+      "annual_state_fiscal_year": "2025",
+      "annual_primary_purpose_loan_value_usd_millions": "900",
+      "reported_cumulative_2022_2024_usd_millions": "600",
+      "reported_cumulative_through_2025_usd_millions": "1500",
+      "primary_source": "https://www.epa.gov/system/files/documents/2026-11/2025-dwsrf-annual-report.pdf#page=3",
+      "verified_date": "2026-12-26"
+    }
+  ]
+}
