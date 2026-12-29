@@ -1,0 +1,93 @@
+{
+  "dataset_id": "frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025",
+  "version": "1.0.0",
+  "title": "U.S. reported reclaimed refrigerant mass by broad category, 2017–2025",
+  "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency (EPA)",
+    "url": "https://www.epa.gov/section608/summary-refrigerant-reclamation-trends",
+    "rights_url": "https://edg.epa.gov/epa_data_license.html",
+    "rights": "Underlying U.S. EPA federal government facts remain in the public domain; EPA default data license indicates public domain unless otherwise noted. Attribute U.S. Environmental Protection Agency, Section 608 Summary of Refrigerant Reclamation Trends. FRP-authored compilation, documentation and schema licensed CC BY 4.0 International only to the extent FRP holds rights. No agency endorsement or source graphics/raw workbook redistributed.",
+    "source_vintages": [
+      {
+        "url": "https://www.epa.gov/system/files/documents/2026-08/section-608-total-material-reclaimed-2017-2025.xlsx",
+        "role": "Exact official national broad-category workbook, independently re-read; not redistributed",
+        "bytes": 9967,
+        "sha256": "ba96097972f065826f910a918100629260c81b9e6541e384dba03a695632c317",
+        "source_page_last_updated": "2026-09-24"
+      },
+      {
+        "url": "https://www.epa.gov/section608/summary-refrigerant-reclamation-trends",
+        "role": "Official source landing page, last updated 2026-09-24",
+        "bytes": 59580,
+        "sha256": "0702b1c12ec7ecebbe88b748f0832776ac4f9845ed8feeef50d9bb86ea9f38e4"
+      },
+      {
+        "url": "https://edg.epa.gov/epa_data_license.html",
+        "role": "EPA default data license",
+        "bytes": 10968,
+        "sha256": "deff40a15da6593a56f4c3bf4a975b1430c809635d382da95cb9dbd3da4ef052"
+      }
+    ],
+    "original_aggregate_verification_date": "2026-12-27",
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "EPA source annual reporting; frozen historical compilation; no promise of automatic refresh."
+  },
+  "methodology": {
+    "population": "Nine calendar years of EPA reported national broad-category totals, selecting pounds only.",
+    "aggregation": "The official workbook contains 36 observations: nine calendar years, two broad categories (HFC and ODS), and two unit variants (pounds and kilograms). Preserve the 18 source-reported pounds values exactly; exclude the redundant kilogram variants without conversion. Group by calendar year; sum HFC and ODS to obtain the derived combined mass. No missing years or imputation. HFC reporting starts in 2017. The 2024 broad-source total is 18,017,330 pounds; the independently verified detailed category-quantity workbook sums to 18,017,332 pounds (one pound higher for each broad category). Both sources total 18,412,543 pounds in 2025. The earlier FRP 2024–2025 dataset preserves detailed-source and received-flow values; the two overlapping years provide continuity, not independent observations. Never add the two datasets.",
+    "limitations": "National annual reported reclaimed mass by broad category only. Not individual reclaimers, pure chemical composition, CO2-equivalent mass, amounts available to sell, inventory, installed capacity, reclamation yield, recovery rate, equipment demand, procurement or purchase intent. Received refrigerant is a different measure and is not included. Data do not establish source-specific or firm-level market shares, purchasing relationships or current operational status. Frozen historical compilation; do not extrapolate beyond 2025 or assume reporting continuity before 2017.",
+    "related_dataset_id": "frp-epa-refrigerant-reclamation-trends-national-2024-2025",
+    "related_dataset_relationship": "Overlapping 2024–2025 observations; different scope, not additive."
+  },
+  "field_dictionary": {
+    "calendar_year": "Calendar year of EPA reported reclamation.",
+    "hfc_reported_reclaimed_pounds": "EPA broad hydrofluorocarbon category, reported reclaimed pounds.",
+    "ods_reported_reclaimed_pounds": "EPA broad ozone-depleting substances category, reported reclaimed pounds.",
+    "combined_derived_reclaimed_pounds": "FRP derived arithmetic sum of the two reported broad categories, not a third separately reported source measure.",
+    "source_page_last_updated": "Last-updated date displayed on the EPA source landing page; not the report release date or year of activity.",
+    "original_frp_verification_date": "Date of original FRP aggregate verification.",
+    "source_url": "Direct official EPA broad-category workbook."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public domain; EPA attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). U.S. reported reclaimed refrigerant mass by broad category, 2017–2025 (v1.0.0). Derived from U.S. EPA Section 608 national broad-category reclaimed-mass workbook (source landing page last updated September 24, 2026).",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "temporal_coverage": "Calendar years 2017–2025",
+    "update_frequency": "Frozen historical compilation"
+  },
+  "distribution": {
+    "file": "epa-national-reclaimed-mass-hfc-ods-history-2017-2025.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025/1.0.0/epa-national-reclaimed-mass-hfc-ods-history-2017-2025.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 1573,
+    "sha256": "a36f77da4a436cb4f63e40ee73e5a2ebef5aa199cf3a755a8d0c022de2ca6c0d",
+    "records": 9,
+    "fields": [
+      "calendar_year",
+      "hfc_reported_reclaimed_pounds",
+      "ods_reported_reclaimed_pounds",
+      "combined_derived_reclaimed_pounds",
+      "source_page_last_updated",
+      "original_frp_verification_date",
+      "source_url"
+    ],
+    "record_key": [
+      "calendar_year"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  }
+}

@@ -566,6 +566,25 @@
         }
       ],
       "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025",
+      "title": "U.S. reported reclaimed refrigerant mass by broad category, 2017–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025/1.0.0/README.md",
+          "data": "datasets/frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025/1.0.0/epa-national-reclaimed-mass-hfc-ods-history-2017-2025.csv",
+          "representations": "representations/frp-epa-national-reclaimed-mass-hfc-ods-history-2017-2025/1.0.0/manifest.json",
+          "sha256": "a36f77da4a436cb4f63e40ee73e5a2ebef5aa199cf3a755a8d0c022de2ca6c0d",
+          "records": 9,
+          "canonical": "https://firmrecordpartners.com/intelligence/industrial-refrigeration/us-refrigerant-reclamation-trends/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }
