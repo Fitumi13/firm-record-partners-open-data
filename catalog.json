@@ -475,7 +475,9 @@
           "sha256": "3defbdcaecdb24e296ac19fc7d8acdc8bd5ab1fa090581d3dfd7175bc26d28cf",
           "records": 358,
           "canonical": "https://firmrecordpartners.com/intelligence/factory-expansion/us-mine-status-by-state/",
-          "mirrors": {}
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-msha-commodity-status-2026-10-02/tree/a321274bfa1eea00400a440669659117d51bdf58"
+          }
         }
       ],
       "lifecycle": "static_historical"
@@ -494,7 +496,9 @@
           "sha256": "11652f882429ca64bba2241cd69d7965efc91467a0c06e97423d2b7c7c96fdd5",
           "records": 56,
           "canonical": "https://firmrecordpartners.com/intelligence/factory-expansion/us-mine-status-by-state/",
-          "mirrors": {}
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-msha-state-status-2026-10-02/tree/bff366ea6b3ba3676b9b3c89b35167b38e1c07bd"
+          }
         }
       ],
       "lifecycle": "static_historical"
