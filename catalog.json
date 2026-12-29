@@ -438,6 +438,24 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-epa-biosolids-national-reported-management-2019-2024",
+      "title": "EPA reported U.S. biosolids generation and management, selected 2019, 2021 and 2024 vintages",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-biosolids-national-reported-management-2019-2024/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-biosolids-national-reported-management-2019-2024/1.0.0/README.md",
+          "data": "datasets/frp-epa-biosolids-national-reported-management-2019-2024/1.0.0/epa-biosolids-national-reported-management-2019-2024.csv",
+          "representations": "representations/frp-epa-biosolids-national-reported-management-2019-2024/1.0.0/manifest.json",
+          "sha256": "2c19a6fb8392fbcbaa73c0bfc6d3feb632d77f4c68018ea38071fcee644d8354",
+          "records": 3,
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/reported-biosolids-pathway-changes/"
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

@@ -1,0 +1,108 @@
+{
+  "dataset_id": "frp-epa-biosolids-national-reported-management-2019-2024",
+  "version": "1.0.0",
+  "canonical": "https://firmrecordpartners.com/intelligence/funded-water/reported-biosolids-pathway-changes/",
+  "canonical_csv": {
+    "file": "epa-biosolids-national-reported-management-2019-2024.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-biosolids-national-reported-management-2019-2024/1.0.0/epa-biosolids-national-reported-management-2019-2024.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 1224,
+    "sha256": "2c19a6fb8392fbcbaa73c0bfc6d3feb632d77f4c68018ea38071fcee644d8354",
+    "records": 3,
+    "fields": [
+      "reporting_year",
+      "guidance_edition_date",
+      "reported_to_epa_as_of",
+      "npdes_permits_issued_to_potws",
+      "biosolids_npdes_permits",
+      "biosolids_annual_reporters",
+      "generated_label_as_reported",
+      "mass_unit_as_reported",
+      "generated_mass_as_reported",
+      "land_application_mass_as_reported",
+      "surface_disposal_mass_as_reported",
+      "incineration_mass_as_reported",
+      "landfilling_mass_as_reported",
+      "other_management_mass_as_reported",
+      "source_table_and_printed_page",
+      "primary_source_url"
+    ],
+    "record_key": [
+      "reporting_year"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency (EPA)",
+    "report": "Interim Guidance on the Destruction and Disposal of Perfluoroalkyl and Polyfluoroalkyl Substances and Materials Containing Perfluoroalkyl and Polyfluoroalkyl Substances, Table 2-3 in 2020, 2024 and 2026 editions",
+    "url": "https://www.epa.gov/system/files/documents/2026-04/2026-interim-guidance-on-pfas-destruction-and-disposal.pdf#page=37",
+    "rights_url": "https://edg.epa.gov/epa_data_license.html",
+    "rights": "EPA agency-produced public factual table values only. EPA Standard Open Data License places agency-produced data in the public domain unless otherwise specified; no contrary source restriction was identified for the selected federal table facts. No source tables as images, guidance prose, third-party material or individual records are redistributed. FRP-authored normalized schema, documentation and synthesis licensed CC BY 4.0 only to the extent FRP holds rights; underlying public-domain government facts remain public domain. No EPA endorsement.",
+    "coverage_context_url": "https://www.epa.gov/biosolids/basic-information-about-sewage-sludge-and-biosolids",
+    "source_vintages": [
+      {
+        "url": "https://www.epa.gov/system/files/documents/2021-11/epa-hq-olem-2020-0527-0002_content.pdf#page=30",
+        "bytes": 1697848,
+        "sha256": "9f5b760a7c74cbe09d26c3842cbf29fe5f612e64ec6f99b2809071153b3875fa",
+        "role": "Official selected reporting-year 2019 Table 2-3, physical PDF p30, printed p21; guidance edition 2020-12-18; report cutoff 2020-05-05"
+      },
+      {
+        "url": "https://www.epa.gov/system/files/documents/2024-04/2024-interim-guidance-on-pfas-destruction-and-disposal.pdf#page=37",
+        "bytes": 2834789,
+        "sha256": "41524cfc0f570d8086635dd611121b0f81d065f65f91ca4aae5943f8c566ac00",
+        "role": "Official selected reporting-year 2021 Table 2-3, physical PDF p37, printed p28; guidance edition 2024-04-08; report cutoff 2023-01-09"
+      },
+      {
+        "url": "https://www.epa.gov/system/files/documents/2026-04/2026-interim-guidance-on-pfas-destruction-and-disposal.pdf#page=37",
+        "bytes": 3871273,
+        "sha256": "ea8107c7465210e6679305f61c00c876fda4c8486b75f4e9f3d55a137041eb23",
+        "role": "Official selected reporting-year 2024 Table 2-3, physical PDF p37, printed p28; guidance edition 2026-04-20; report cutoff 2025-09-25"
+      }
+    ],
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Frozen historical report-vintage comparison; no future refresh promised."
+  },
+  "methodology": {
+    "population": "EPA-reported national totals for selected reporting years, not comprehensive facility universe.",
+    "aggregation": "Transcribed all nine numerical measures from each source Table 2-3; preserved year, edition, cutoff, generation labels and exact unit labels.",
+    "limitations": "Three national report-vintage aggregate rows transcribed from EPA Table 2-3 in its 2020, 2024 and 2026 editions of interim guidance issued for public comment, not a binding regulatory requirement. Date of reported data and guidance edition are separate. The 2019 and 2021 source tables label mass as metric tons and do not explicitly say dry; the 2024 table labels dry metric tons. Preserve original labels, do not infer equivalence, convert or compute cross-vintage unit-dependent percentage changes without a separate basis. The source generation label also changes from biosolids to sewage sludge. NPDES permits and annual reporters are different measures; counts of 16,109 and 9,834 recur as published in all three tables and do not demonstrate stable current populations. Annual-report coverage is incomplete and report populations, state reporting and qualifying criteria can differ. The separate EPA basic-information page describes 2024 reporting coverage restrictions including smaller or otherwise excluded facilities and nine delegated states, and warns there is no definitive annual national total; do not apply that exact geography retroactively to all source editions. The source states that generation totals need not equal management-category sums; in these three tables the five reported management categories do sum to each total, but not an independent mass-balance validation or evidence of common reporting scope. Table 2-3 reports surface disposal and landfilling as separate categories; EPA’s broader landfilling statistic combines them. Other management is not a landfill category. These are all reported biosolids or sewage sludge amounts, NOT amounts containing PFAS, contaminant concentrations, health risks, treatment efficacy, known procurement, actual equipment demand or supplier turnover. The related FRP P0155 article concerns matched permits reporting pathway changes, not these aggregate mass measures. This is a distinct related historical source normalization, not an existing website CSV. No individual permit, facility, location or contact is included. No future refresh promised."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts; no endorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). EPA reported U.S. biosolids generation and management, selected 2019, 2021 and 2024 vintages (v1.0.0). Source: U.S. EPA interim guidance editions dated December 18, 2020; April 8, 2024; and April 20, 2026; Table 2-3 in each. Independent reconciliation December 29, 2026.",
+  "representations": [
+    {
+      "file": "epa-biosolids-national-reported-management-2019-2024.json",
+      "bytes": 3451,
+      "sha256": "5c5cfa96f8190a90d87efe9b094926dfcead658b1c6fabffb64bbda2a470e844",
+      "roundtrip_csv_sha256": "2c19a6fb8392fbcbaa73c0bfc6d3feb632d77f4c68018ea38071fcee644d8354",
+      "media_type": "application/json"
+    },
+    {
+      "file": "epa-biosolids-national-reported-management-2019-2024.jsonl",
+      "bytes": 2276,
+      "sha256": "2665e5e18fe83703ad9d816dd24ee7cffbef19726ad823cec27742df2f964e2e",
+      "roundtrip_csv_sha256": "2c19a6fb8392fbcbaa73c0bfc6d3feb632d77f4c68018ea38071fcee644d8354",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "epa-biosolids-national-reported-management-2019-2024.md",
+      "bytes": 5196,
+      "sha256": "2ec5c583d4457ec9f355a46169db6d8f747cabdef320a76f6613b29d7b688c46",
+      "roundtrip_csv_sha256": "2c19a6fb8392fbcbaa73c0bfc6d3feb632d77f4c68018ea38071fcee644d8354",
+      "media_type": "text/markdown"
+    }
+  ]
+}
