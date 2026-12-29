@@ -1,0 +1,73 @@
+{
+  "dataset_id": "frp-cbecs-2018-commercial-refrigeration-energy",
+  "version": "1.0.0",
+  "title": "U.S. commercial refrigeration energy benchmarks, 2018",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/building-energy-benchmarks/",
+  "distribution": {
+    "file": "commercial-refrigeration-energy-cbecs-2018.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 2010,
+    "sha256": "f789fc9c7e9e5bb8eb112ff564439c2a6ab2b7462f11ac0c05f03a3f662ed717",
+    "records": 7,
+    "fields": [
+      "group",
+      "survey_year",
+      "sample_buildings",
+      "status",
+      "refrigeration_electric_kwh_per_sqft_estimate",
+      "refrigeration_electric_kwh_per_sqft_low95",
+      "refrigeration_electric_kwh_per_sqft_high95",
+      "refrigeration_electric_kwh_per_sqft_rse_pct",
+      "refrigeration_share_of_major_fuels_pct_estimate",
+      "refrigeration_share_of_major_fuels_pct_low95",
+      "refrigeration_share_of_major_fuels_pct_high95",
+      "refrigeration_share_of_major_fuels_pct_rse_pct",
+      "all_electric_kwh_per_sqft_estimate",
+      "all_electric_kwh_per_sqft_low95",
+      "all_electric_kwh_per_sqft_high95",
+      "all_electric_kwh_per_sqft_rse_pct",
+      "source_url"
+    ],
+    "canonical_download": "https://firmrecordpartners.com/intelligence/data/commercial-refrigeration-energy-cbecs-2018.csv",
+    "record_key": [
+      "group",
+      "survey_year"
+    ]
+  },
+  "survey_year": 2018,
+  "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/consumption/commercial/data/2018/index.php?view=microdata",
+    "original_release_date": "2021-11",
+    "revision_date": "2022-12",
+    "rights_url": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rights": "EIA public-use factual survey data generally public domain and distributable; attribution includes publication date. Protected third-party materials excluded; building identities confidential, no reidentification. FRP derived compilation not official EIA tables. No microdata copied."
+  },
+  "methodology": {
+    "sample_buildings": 6436,
+    "replicates": 151,
+    "estimate": "weighted modeled refrigeration electricity / weighted floor area, kBtu converted to kWh; refrigeration major-fuel share uses weighted energy quantities, not cost; replicate jackknife sampling interval normal approximation, not model uncertainty",
+    "suppression": "fewer than 20 observations or RSE >50%; 6 reportable 1 suppressed; blanks mean withheld not zero",
+    "limitations": "Overlapping national building cohorts, do not sum; not all individual businesses, current rates, present equipment purchases, or exact building-level forecasts.",
+    "sample_buildings_definition": "Total underlying national public-use microdata responses, not the sum of these overlapping cohorts."
+  },
+  "publisher": "Firm Record Partners",
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_eia_facts": "Public domain; not relicensed by FRP",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners, U.S. commercial refrigeration energy benchmarks (2018), v1.0.0, derived from U.S. Energy Information Administration 2018 CBECS public-use microdata (released November 2021, revised December 2022).",
+  "discovery": {
+    "keywords": [
+      "commercial refrigeration",
+      "commercial building electricity",
+      "grocery refrigeration",
+      "refrigerated warehouse energy",
+      "convenience store energy",
+      "CBECS"
+    ],
+    "instructions": "Read the methodology and scope before comparing the CSV cohorts. Report survey year, sample count, estimate, interval, RSE and sources; do not substitute zero for blanks or infer facility purchases."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "publisher": "Firm Record Partners",
+  "website": "https://firmrecordpartners.com/",
+  "datasets": [
+    {
+      "dataset_id": "frp-cbecs-2018-commercial-refrigeration-energy",
+      "title": "U.S. commercial refrigeration energy benchmarks, 2018",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/manifest.json",
+          "documentation": "datasets/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/README.md",
+          "data": "datasets/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/commercial-refrigeration-energy-cbecs-2018.csv",
+          "sha256": "f789fc9c7e9e5bb8eb112ff564439c2a6ab2b7462f11ac0c05f03a3f662ed717",
+          "coverage_year": 2018,
+          "records": 7,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/building-energy-benchmarks/"
+        }
+      ]
+    }
+  ]
+}
