@@ -1,0 +1,137 @@
+{
+  "dataset_id": "frp-epa-greenchill-national-certification-history-2019-2024",
+  "version": "1.0.0",
+  "title": "EPA GreenChill certification records and tier mix, 2019–2024",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/",
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency (EPA) GreenChill Program",
+    "url": "https://www.epa.gov/greenchill/greenchill-certified-stores",
+    "historical_index_url": "https://www.epa.gov/greenchill/greenchill-certified-stores-historical-data",
+    "rights_url": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
+    "rights": "Only derived national counts and shares of government-published certification records, with attribution. EPA disclaimers note commercial reproduction of individual documents may be restricted; no source workbook, underlying individual/store rows, graphics, addresses, coordinates, brand details, third-party material, personal or proprietary enrichment is redistributed. Underlying government factual aggregates retain public-domain status where applicable; FRP-authored analysis, schema, compilation and documentation only CC BY 4.0 to the extent FRP holds rights. No EPA endorsement.",
+    "new_workbooks": [
+      {
+        "snapshot_year": "2019",
+        "url": "https://www.epa.gov/sites/default/files/2021-05/greenchill_2019_certified_stores.xls",
+        "bytes": 165376,
+        "sha256": "eddd08ecb8149e956774c86d840749e70c70ece9ba37d9314a5398fc20a08a1d",
+        "http_last_modified_date": "2021-06-25",
+        "http_last_modified_meaning": "Server file modification date is not a certification snapshot as-of date."
+      },
+      {
+        "snapshot_year": "2020",
+        "url": "https://www.epa.gov/system/files/documents/2023-04/greenchill_2020_certified_stores.xls",
+        "bytes": 207872,
+        "sha256": "a0d82a4b064854ec662183fe33986d8389e7cd2254532e120feaec797bea060a",
+        "http_last_modified_date": "2023-04-03",
+        "http_last_modified_meaning": "Server file modification date is not a certification snapshot as-of date."
+      },
+      {
+        "snapshot_year": "2021",
+        "url": "https://www.epa.gov/system/files/documents/2023-04/greenchill_2021_certified_stores.xls",
+        "bytes": 243200,
+        "sha256": "cab568139ca9d9e7f7da5d6592e2df114fd05f905e7e89ee8e2767e26bc8ae2e",
+        "http_last_modified_date": "2023-04-03",
+        "http_last_modified_meaning": "Server file modification date is not a certification snapshot as-of date."
+      }
+    ],
+    "previous_verified_aggregate": {
+      "dataset_id": "frp-epa-greenchill-published-certification-snapshots-2022-2024",
+      "version": "1.0.0",
+      "url": "https://github.com/Fitumi13/firm-record-partners-open-data/tree/c35aaa458c37a2230b0eae1af962a1fcb51b31d6/datasets/frp-epa-greenchill-published-certification-snapshots-2022-2024/1.0.0",
+      "bytes": 20657,
+      "sha256": "e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b",
+      "source_workbooks_or_map_not_redownloaded": true
+    },
+    "verification_date": "2026-12-29",
+    "cadence": "Frozen historical analysis; no promised refresh."
+  },
+  "methodology": {
+    "population": "Six published vintages of voluntary GreenChill certification rows, three newly verified historical workbooks and three prior verified national aggregates.",
+    "aggregation": "Select all rows beneath the single header in each of the official 2019–2021 GreenChill historical workbooks. Count only the State and Certification Level columns, normalize two-letter jurisdiction labels with trim and uppercase, and count literal Platinum, Gold and Silver. All 584, 662 and 809 rows reconcile with no missing jurisdiction or tier. For 2022–2024 use the exact prior FRP aggregate 136-row v1.0.0 CSV (SHA-256 e944f272548e0262fd96b96806bd66a0ab14034931e367e00cda05f9d668e91b), keeping national totals separate from state rows and independently re-summing the latter. One row per EPA snapshot year. Compute Platinum share as Platinum count divided by total count × 100, Decimal rounding to two decimal places. Non-Platinum is Gold plus Silver; no additional data inferred. The current EPA web page confirms July 19, 2024 data, not a 2026 snapshot. Its December 4, 2026 page update and workbook HTTP Last-Modified dates are not source as-of dates.",
+    "limitations": "The sources are historical snapshots or workbooks labelled by year, not necessarily an annual issuance series or complete census. Date blank for 2019–2023 because exact as-of dates were not established; 2024 is July 19, 2024. The 2022 and 2023 separately named files have identical aggregate counts, not necessarily identical stores. No same-store panel, equipment specifications, identities, facility locations, current operations, certification retention/expiry, actual retrofit or purchase inferred. National counts do not measure market share. No inter-year totals added; counts may include certifications for a store over multiple vintages. Prior 2022–2024 table and new companion overlap; do not add them."
+  },
+  "field_dictionary": {
+    "snapshot_year": "Published source year label, not issuance/renewal date.",
+    "known_as_of": "Exact as-of date only where established; empty means unknown.",
+    "source_kind": "Historical EPA workbook or published EPA map snapshot.",
+    "reported_jurisdictions": "Number of two-letter state/DC labels represented in source (not full national universe).",
+    "platinum_rows": "Count of source-public Platinum certification rows.",
+    "gold_rows": "Count of source-public Gold certification rows.",
+    "silver_rows": "Count of source-public Silver certification rows.",
+    "total_rows": "Sum of Platinum, Gold and Silver source rows.",
+    "platinum_share_pct": "Platinum share of this snapshot’s rows, percent, rounded to two decimals.",
+    "non_platinum_rows": "Gold plus Silver rows, not distinct stores or inferred low-GWP equipment.",
+    "verified_date": "FRP aggregate verification date.",
+    "source_url": "Original official source URL, prior 2022–24 source links unchanged."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government factual aggregates as applicable, attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). EPA GreenChill certification records and tier mix, 2019–2024 (v1.0.0). Historical EPA GreenChill workbooks and July 19, 2024 map snapshot (national counts), source verification December 29, 2026.",
+  "discovery": {
+    "lifecycle": "longitudinal_historical",
+    "temporal_coverage": "2019–2024 labels; exact as-of known solely for 2024-07-19",
+    "update_frequency": "Frozen historical benchmark"
+  },
+  "canonical_csv": {
+    "file": "epa-greenchill-national-certification-history-2019-2024.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-greenchill-national-certification-history-2019-2024/1.0.0/epa-greenchill-national-certification-history-2019-2024.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 1235,
+    "sha256": "a9eda511c56acd4dd15969779daeed54548d1ec3df5b2765ead7279db331354a",
+    "records": 6,
+    "fields": [
+      "snapshot_year",
+      "known_as_of",
+      "source_kind",
+      "reported_jurisdictions",
+      "platinum_rows",
+      "gold_rows",
+      "silver_rows",
+      "total_rows",
+      "platinum_share_pct",
+      "non_platinum_rows",
+      "verified_date",
+      "source_url"
+    ],
+    "record_key": [
+      "snapshot_year"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "representations": [
+    {
+      "file": "epa-greenchill-national-certification-history-2019-2024.json",
+      "bytes": 3500,
+      "sha256": "2adbddc6b8b65f9b4faddd56a421450f4272ae2ef8e26a68650bc3e28051c3e0",
+      "roundtrip_csv_sha256": "a9eda511c56acd4dd15969779daeed54548d1ec3df5b2765ead7279db331354a",
+      "media_type": "application/json"
+    },
+    {
+      "file": "epa-greenchill-national-certification-history-2019-2024.jsonl",
+      "bytes": 2385,
+      "sha256": "cfee3f002a6e6eb3f1988edf73f252c18a0741221f1b1ecc447393c9193b4414",
+      "roundtrip_csv_sha256": "a9eda511c56acd4dd15969779daeed54548d1ec3df5b2765ead7279db331354a",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "epa-greenchill-national-certification-history-2019-2024.md",
+      "bytes": 4109,
+      "sha256": "2c744554f445b54e6f9b8309b8d277d2c03ca0841836fe7937415286f47ef935",
+      "roundtrip_csv_sha256": "a9eda511c56acd4dd15969779daeed54548d1ec3df5b2765ead7279db331354a",
+      "media_type": "text/markdown"
+    }
+  ]
+}

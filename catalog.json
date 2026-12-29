@@ -722,6 +722,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-epa-greenchill-national-certification-history-2019-2024",
+      "title": "EPA GreenChill certification records and tier mix, 2019–2024",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-greenchill-national-certification-history-2019-2024/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-greenchill-national-certification-history-2019-2024/1.0.0/README.md",
+          "data": "datasets/frp-epa-greenchill-national-certification-history-2019-2024/1.0.0/epa-greenchill-national-certification-history-2019-2024.csv",
+          "representations": "representations/frp-epa-greenchill-national-certification-history-2019-2024/1.0.0/manifest.json",
+          "sha256": "a9eda511c56acd4dd15969779daeed54548d1ec3df5b2765ead7279db331354a",
+          "records": 6,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/greenchill-certified-stores-by-state/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }

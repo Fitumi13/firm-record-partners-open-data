@@ -1,0 +1,7 @@
+snapshot_year,known_as_of,source_kind,reported_jurisdictions,platinum_rows,gold_rows,silver_rows,total_rows,platinum_share_pct,non_platinum_rows,verified_date,source_url
+2019,,EPA historical workbook,42,341,67,176,584,58.39,243,2026-12-29,https://www.epa.gov/sites/default/files/2021-05/greenchill_2019_certified_stores.xls
+2020,,EPA historical workbook,42,419,76,167,662,63.29,243,2026-12-29,https://www.epa.gov/system/files/documents/2023-04/greenchill_2020_certified_stores.xls
+2021,,EPA historical workbook,43,504,101,204,809,62.30,305,2026-12-29,https://www.epa.gov/system/files/documents/2023-04/greenchill_2021_certified_stores.xls
+2022,,EPA historical workbook,44,610,114,169,893,68.31,283,2026-12-29,https://www.epa.gov/system/files/documents/2024-07/greenchill_2022_certified_stores.xlsx
+2023,,EPA historical workbook,44,610,114,169,893,68.31,283,2026-12-29,https://www.epa.gov/system/files/documents/2024-07/greenchill_2023_certified_stores.xlsx
+2024,2024-07-19,EPA map snapshot,45,798,74,84,956,83.47,158,2026-12-29,https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Certified_GreenChill_Stores/FeatureServer/0/query?where=1%3D1&outFields=State%2CCertificationLevel%2CSupermarket&returnGeometry=false&f=json

@@ -1,0 +1,7 @@
+# Data use and attribution
+
+Only derived national counts and shares of government-published certification records, with attribution. EPA disclaimers note commercial reproduction of individual documents may be restricted; no source workbook, underlying individual/store rows, graphics, addresses, coordinates, brand details, third-party material, personal or proprietary enrichment is redistributed. Underlying government factual aggregates retain public-domain status where applicable; FRP-authored analysis, schema, compilation and documentation only CC BY 4.0 to the extent FRP holds rights. No EPA endorsement.
+
+[EPA terms](https://www.epa.gov/web-policies-and-procedures/epa-disclaimers) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The sources are historical snapshots or workbooks labelled by year, not necessarily an annual issuance series or complete census. Date blank for 2019–2023 because exact as-of dates were not established; 2024 is July 19, 2024. The 2022 and 2023 separately named files have identical aggregate counts, not necessarily identical stores. No same-store panel, equipment specifications, identities, facility locations, current operations, certification retention/expiry, actual retrofit or purchase inferred. National counts do not measure market share. No inter-year totals added; counts may include certifications for a store over multiple vintages. Prior 2022–2024 table and new companion overlap; do not add them.
