@@ -608,6 +608,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-usda-fy2027-school-equipment-allocation-ceilings",
+      "title": "USDA FY 2027 school kitchen equipment funding ceilings by jurisdiction",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-usda-fy2027-school-equipment-allocation-ceilings/1.0.0/manifest.json",
+          "documentation": "datasets/frp-usda-fy2027-school-equipment-allocation-ceilings/1.0.0/README.md",
+          "data": "datasets/frp-usda-fy2027-school-equipment-allocation-ceilings/1.0.0/usda-fy2027-school-equipment-allocation-ceilings.csv",
+          "representations": "representations/frp-usda-fy2027-school-equipment-allocation-ceilings/1.0.0/manifest.json",
+          "sha256": "3bf06a225275cf43bd88de4a67e7e1eef0fed2493b49975e4288beb214bf3467",
+          "records": 54,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/fy2027-school-lunch-equipment-grants/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "periodic_source_snapshot"
     }
   ]
 }
