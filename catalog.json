@@ -305,7 +305,8 @@
           "records": 15,
           "canonical": "https://firmrecordpartners.com/intelligence/power-projects/us-biofuel-capacity-by-state-and-type/",
           "mirrors": {
-            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-national-biofuel-capacity-history-2022-2026/tree/e242ce009842c9a31bb6bb64912ebadd86cd18e8"
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/eia-national-biofuel-capacity-history-2022-2026/tree/e242ce009842c9a31bb6bb64912ebadd86cd18e8",
+            "zenodo": "https://doi.org/10.5281/zenodo.25745969"
           }
         }
       ],
@@ -366,7 +367,10 @@
           "representations": "representations/frp-cms-dialysis-national-service-mix-2026-july-october/1.0.0/manifest.json",
           "sha256": "292b55e9f358d8b65d65dc477e13f3c33a2e01755fb089882035cfe6039e7c9d",
           "records": 4,
-          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/dialysis-service-mix-water-treatment-equipment/"
+          "canonical": "https://firmrecordpartners.com/intelligence/healthcare/dialysis-service-mix-water-treatment-equipment/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/cms-dialysis-national-service-mix-2026-july-october/tree/66cb99eed1bbfac1a146ab1df22cfd10e2432a45"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
