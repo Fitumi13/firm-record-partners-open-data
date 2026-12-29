@@ -1,0 +1,46 @@
+{
+  "dataset_id": "frp-msha-national-labor-hours-sensitivity-2024-2025",
+  "version": "1.0.0",
+  "csv_sha256": "ae0f628301a70c69183af2d4a4a8eae572c3fd93def2db807dc8d6c9be21d178",
+  "fields": [
+    "sensitivity_version",
+    "eligible_mine_count",
+    "not_flagged_count",
+    "flagged_count",
+    "q2_comparable_flagged_count",
+    "q2_untestable_flagged_count",
+    "below_lower_q2_threshold_count",
+    "met_lower_q2_threshold_count",
+    "archive_publication_date",
+    "original_aggregate_verification_date",
+    "source_url"
+  ],
+  "records": [
+    {
+      "sensitivity_version": "available_numeric_hours",
+      "eligible_mine_count": "6865",
+      "not_flagged_count": "6771",
+      "flagged_count": "94",
+      "q2_comparable_flagged_count": "92",
+      "q2_untestable_flagged_count": "2",
+      "below_lower_q2_threshold_count": "35",
+      "met_lower_q2_threshold_count": "57",
+      "archive_publication_date": "2026-10-02",
+      "original_aggregate_verification_date": "2026-12-26",
+      "source_url": "https://zenodo.org/records/23094854"
+    },
+    {
+      "sensitivity_version": "strict_complete_case",
+      "eligible_mine_count": "6864",
+      "not_flagged_count": "6770",
+      "flagged_count": "94",
+      "q2_comparable_flagged_count": "92",
+      "q2_untestable_flagged_count": "2",
+      "below_lower_q2_threshold_count": "35",
+      "met_lower_q2_threshold_count": "57",
+      "archive_publication_date": "2026-10-02",
+      "original_aggregate_verification_date": "2026-12-26",
+      "source_url": "https://zenodo.org/records/23094854"
+    }
+  ]
+}

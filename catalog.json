@@ -544,6 +544,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-msha-national-labor-hours-sensitivity-2024-2025",
+      "title": "U.S. mine labor-hours threshold sensitivity, 2024–2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-msha-national-labor-hours-sensitivity-2024-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-msha-national-labor-hours-sensitivity-2024-2025/1.0.0/README.md",
+          "data": "datasets/frp-msha-national-labor-hours-sensitivity-2024-2025/1.0.0/msha-national-labor-hours-sensitivity-2024-2025.csv",
+          "representations": "representations/frp-msha-national-labor-hours-sensitivity-2024-2025/1.0.0/manifest.json",
+          "sha256": "ae0f628301a70c69183af2d4a4a8eae572c3fd93def2db807dc8d6c9be21d178",
+          "records": 2,
+          "canonical": "https://firmrecordpartners.com/intelligence/factory-expansion/mine-labor-hours-purchasing-signals/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }
