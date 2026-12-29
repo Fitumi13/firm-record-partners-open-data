@@ -1,0 +1,109 @@
+{
+  "dataset_id": "frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026",
+  "version": "1.0.0",
+  "title": "USDA school equipment funding cumulative totals by jurisdiction, FY2009–2026",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-school-equipment-funding-history/",
+  "distribution": {
+    "file": "usda-school-equipment-funding-jurisdiction-totals-2009-2026.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026/1.0.0/usda-school-equipment-funding-jurisdiction-totals-2009-2026.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 9702,
+    "sha256": "1ae1dc6a33900f1bce8ee0958f0706ee62000cadd1fee222ab98dc81a10d517b",
+    "records": 54,
+    "fields": [
+      "jurisdiction",
+      "funding_rounds_in_workbook",
+      "positive_amount_rounds",
+      "blank_amount_rounds",
+      "literal_zero_rounds",
+      "missing_round_ids",
+      "source_reported_jurisdiction_total_usd",
+      "recalculated_round_sum_usd",
+      "source_minus_sum_usd",
+      "source_page_updated_date",
+      "verified_date",
+      "source_url"
+    ],
+    "record_key": [
+      "jurisdiction"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "source": {
+    "publisher": "U.S. Department of Agriculture, Food and Nutrition Service/Food and Nutrition Administration (USDA)",
+    "report": "National School Lunch Program Equipment Assistance Grants, State Awards FY 2009–2026",
+    "url": "https://www.fna.usda.gov/nslp/equipment-assistance-grants",
+    "rights_url": "https://www.usda.gov/about-usda/policies-and-links",
+    "rights": "Underlying U.S. federal government funding-allocation facts are public domain. USDA official digital rights policy permits reuse of public-domain information with attribution and identifies exceptions; the relevant state-awards table is agency fiscal data and has no third-party restriction identified. FRP-authored analysis, documentation and schema are licensed CC BY 4.0 International only to the extent FRP holds rights. No raw workbook, source branding, individual school, recipient, dealer, personal record, restricted content, customer-specific or proprietary purchasing enrichment is distributed. No USDA endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://www.fna.usda.gov/sites/default/files/resource-files/nslp-equipmentAssistanceGrants2026.xlsx",
+        "bytes": 31043,
+        "sha256": "43b68d844661552f4452e6999c41a77dab50aae8124acd02765b1554208e73c7",
+        "role": "Original public agency workbook linked on source page updated August 24, 2026. Not redistributed."
+      }
+    ],
+    "independent_aggregate_reconciliation_date": "2026-12-29",
+    "cadence": "Static historical source workbook edition; no future refresh automatically promised."
+  },
+  "methodology": {
+    "population": "54 jurisdiction labels,16 historical funding columns across15 fiscal-year labels. 864 potential source cells,822 positive,42 blank,0 explicit zero/negative. Blank cells excluded from sums; not imputed.",
+    "aggregation": "One jurisdiction row summarizing the 16 historic funding columns; sum exact listed amounts excluding blank cells and compare to source-reported row total. Missing round IDs preserve all 42 exact missing positions without reproducing the full state-by-round amount matrix. Empty missing_round_ids means no source blank; no source missing allocation is represented as zero.",
+    "calculation": "Read exact numeric OOXML cell values as Decimal; sum before rounding to cents, ROUND_HALF_UP; source minus calculated sign. Cached public source totals separately retained, not forced to agree. Totals in cents rounded once; summing displayed rows may produce a cent-level difference. Do not add round and jurisdiction tables together, same source universe.",
+    "limitations": "Historical funding amounts listed by USDA, not expenditures, school-level awards, refrigeration-only spending, payments, individual purchases, supplier revenue or current procurement opportunities. The 54 workbook jurisdictions include states and other listed jurisdictions; no unlisted fiscal year is inferred or filled. FY2009 ARRA and FY2022 two distinct columns are preserved. The page was updated August 24, 2026; this is the source-page date, not a grant-award date. No automatic update commitment.",
+    "reconciliation": {
+      "jurisdictions": 54,
+      "funding_rounds": 16,
+      "fiscal_year_labels": 15,
+      "possible_jurisdiction_round_cells": 864,
+      "positive_cells": 822,
+      "blank_cells": 42,
+      "literal_zero_cells": 0,
+      "source_reported_grand_total_unrounded_usd": "500433798.64724028",
+      "recalculated_all_nonblank_cells_unrounded_usd": "500433797.678848815445",
+      "source_minus_recalculated_unrounded_usd": "0.968391464555",
+      "reported_grand_total_usd": "500433798.65",
+      "recalculated_grand_total_usd": "500433797.68",
+      "source_minus_recalculated_usd": "0.97",
+      "sum_source_reported_round_totals_unrounded_usd": "500433798.6472402494",
+      "sum_source_reported_jurisdiction_totals_unrounded_usd": "500433797.67884883459",
+      "sum_of_display_rounded_round_recalculated_usd": "500433797.68",
+      "sum_of_display_rounded_jurisdiction_recalculated_usd": "500433797.63",
+      "max_abs_source_vs_calculated_jurisdiction_total_subcent_usd": "0.0000000065"
+    }
+  },
+  "field_dictionary": {
+    "jurisdiction": "Exact USDA jurisdiction label, including territories and DC as listed; not individual school names.",
+    "funding_rounds_in_workbook": "16 observed source columns across 15 fiscal-year labels; no other years implied.",
+    "positive_amount_rounds": "Number of positive listed jurisdiction round amounts.",
+    "blank_amount_rounds": "Number of blank source rounds; not zero.",
+    "literal_zero_rounds": "Number of explicitly zero source amounts; zero throughout.",
+    "missing_round_ids": "Semicolon-delimited stable IDs of exact source blank cells, empty string means no missing round. Preserves missingness without releasing the entire state-round allocation matrix.",
+    "source_reported_jurisdiction_total_usd": "USDA row total (column R), rounded once to cents.",
+    "recalculated_round_sum_usd": "Sum of exact nonblank round amounts for jurisdiction, then rounded once to cents.",
+    "source_minus_sum_usd": "Source-reported total minus recalculated sum of nonblank exact allocation values, rounded to cents after subtraction. Negative means recalculated greater; zero may include subcent computational precision.",
+    "source_page_updated_date": "USDA program page last updated date (ISO), not a specific award or payment date.",
+    "verified_date": "FRP independent recalculation date (ISO), not a transaction date.",
+    "source_url": "Official original public USDA workbook URL."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government facts, attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). USDA school equipment funding cumulative totals by jurisdiction, FY2009–2026 (v1.0.0). Derived from USDA historical school equipment state awards workbook, page updated August 24, 2026.",
+  "discovery": {
+    "lifecycle": "static_historical",
+    "temporal_coverage": "FY2009–FY2026 selected 16 funding columns, source page updated 2026-08-24",
+    "update_frequency": "Frozen historical dataset"
+  }
+}

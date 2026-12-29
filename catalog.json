@@ -502,6 +502,44 @@
         }
       ],
       "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026",
+      "title": "USDA school equipment funding cumulative totals by jurisdiction, FY2009–2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026/1.0.0/README.md",
+          "data": "datasets/frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026/1.0.0/usda-school-equipment-funding-jurisdiction-totals-2009-2026.csv",
+          "representations": "representations/frp-usda-school-equipment-funding-jurisdiction-totals-2009-2026/1.0.0/manifest.json",
+          "sha256": "1ae1dc6a33900f1bce8ee0958f0706ee62000cadd1fee222ab98dc81a10d517b",
+          "records": 54,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-school-equipment-funding-history/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-usda-school-equipment-funding-round-history-2009-2026",
+      "title": "USDA school equipment funding by historical funding round, FY2009–2026",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-usda-school-equipment-funding-round-history-2009-2026/1.0.0/manifest.json",
+          "documentation": "datasets/frp-usda-school-equipment-funding-round-history-2009-2026/1.0.0/README.md",
+          "data": "datasets/frp-usda-school-equipment-funding-round-history-2009-2026/1.0.0/usda-school-equipment-funding-round-history-2009-2026.csv",
+          "representations": "representations/frp-usda-school-equipment-funding-round-history-2009-2026/1.0.0/manifest.json",
+          "sha256": "63da7ab7c7f6165d3372041610b473dc841761256ac019f3eaa5e1d8140cc79f",
+          "records": 16,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-school-equipment-funding-history/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "longitudinal_historical"
     }
   ]
 }
