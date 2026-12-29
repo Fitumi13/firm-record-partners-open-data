@@ -388,7 +388,10 @@
           "representations": "representations/frp-epa-dwsrf-national-annual-assistance-2022-2025/1.0.0/manifest.json",
           "sha256": "3247dd9b1ec10f8b3ff9138f5628b44e45457ffb3392ea3e7b9eaa25298b80a0",
           "records": 4,
-          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/drinking-water-revolving-fund-assistance/"
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/drinking-water-revolving-fund-assistance/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/frp-epa-dwsrf-national-annual-assistance-2022-2025/tree/0543a20c9de0a534efcb2b5d41113535949f7010"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
