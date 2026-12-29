@@ -1,0 +1,95 @@
+{
+  "dataset_id": "frp-usda-rfsi-funding-by-program-type-2026-11-02",
+  "version": "1.0.0",
+  "title": "USDA RFSI funding and refrigeration text-screen prevalence by project type",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-rfsi-refrigeration-investments/",
+  "source": {
+    "publisher": "U.S. Department of Agriculture, Agricultural Marketing Service",
+    "url": "https://www.ams.usda.gov/sites/default/files/media/RFSISubAwardPublicDataset.xlsx",
+    "rights_url": "https://www.usda.gov/about-usda/policies-and-links",
+    "rights": "USDA federal factual aggregates are public domain; the exact same official workbook and facts-only source scope were previously rights-cleared and distributed in the public FRP RFSI aggregate. USDA policies linked below; no applicant-written text, third-party content, graphic, logos or raw workbook redistributed. FRP-authored compilation/schema/documentation only CC BY 4.0 International to extent FRP holds rights. No USDA endorsement.",
+    "source_vintages": [
+      {
+        "url": "https://www.ams.usda.gov/sites/default/files/media/RFSISubAwardPublicDataset.xlsx",
+        "bytes": 501749,
+        "sha256": "22f69eea45a658528af199b4f429b4dff1a3fd07c918ab2b08ecdf8991086673",
+        "workbook_modified_date": "2026-11-02"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/33dde663717e2e4cf3fb5fb2031f119cefcc58af/datasets/frp-usda-rfsi-refrigeration-screen-2026-12-22/1.0.0/rfsi-refrigeration-screen-by-jurisdiction-2026-12-22.csv",
+        "bytes": 12710,
+        "sha256": "f3e0d7bc7ccd69e153608da1bf3cd8f6b8e44ffd870e47a6dda4165b10180b39",
+        "role": "Prior independently verified FRP national text-screen candidate counts from exact same source"
+      }
+    ],
+    "original_aggregate_verification_date": "2026-12-29",
+    "cadence": "Frozen workbook vintage; no automatic update promise"
+  },
+  "methodology": {
+    "population": "All 1,463 unique listed projects by two reported USDA project types; candidate counts from exact prior published national row.",
+    "aggregation": "Read the official RFSI Public Dataset sheet; count unique nonblank Project ID by exact Project Type, sum decimal Total Funding Awarded values. Six blank/non-data rows excluded; no duplicate IDs or missing counted funding amounts. The prior independently verified, published FRP national text-screen row from the identical source workbook supplies candidate counts by project type; the text regex was not rerun for this companion. Subtract prior candidates from the all-project denominator and calculate candidate share rounded to two decimals. Not in the strict screen means no match to the prior screen, not proof of no refrigeration. Do not allocate candidate funding to equipment-only versus infrastructure without separate evidence.",
+    "limitations": "Reported USDA workbook project type and listed whole-project awards, not grant agreements, actual disbursements, eligible refrigeration-only dollars, equipment orders, supplier revenue, uncommitted scope, specified quantities, installation or facility count. Text candidates are not independently confirmed purchasing opportunities and may include false positives/negatives. No recipient identities, names, narratives, product descriptions, personal information or raw spreadsheet redistributed. No new narrative or independent reclassification of the 485 prior candidates. Only frozen workbook vintage, not the current program universe.",
+    "related_dataset_ids": [
+      "frp-usda-rfsi-refrigeration-screen-2026-12-22"
+    ],
+    "related_dataset_relationship": "Companion denominator by type; overlaps all projects/candidates in earlier geography table, not additive."
+  },
+  "field_dictionary": {
+    "reported_project_type": "Exact reported source Project Type label.",
+    "all_project_count": "Count unique nonblank Project ID in project type.",
+    "listed_whole_project_funding_usd": "Sum of listed Total Funding Awarded for whole projects, USD, two decimals.",
+    "prior_strict_refrigeration_text_screen_count": "Candidate count from previously published corresponding program-type field of national row, not new screen.",
+    "not_in_prior_strict_screen_count": "All count less prior candidate count; not evidence of no refrigeration.",
+    "prior_strict_screen_share_pct": "Prior strict candidates divided by all projects in type ×100 rounded to two decimals.",
+    "source_workbook_modified_date": "Official workbook core metadata modified date, not release or award date.",
+    "source_retrieval_date": "Date exact source bytes retrieved for companion aggregation.",
+    "source_workbook_url": "Original official USDA workbook.",
+    "source_workbook_sha256": "Exact source workbook SHA-256.",
+    "prior_screen_csv_sha256": "Exact already-published related national-screen CSV checksum."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public domain; USDA attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). USDA RFSI funding and refrigeration text-screen prevalence by project type (v1.0.0). USDA RFSI workbook metadata modified November 2, 2026; companion calculation verified December 29, 2026.",
+  "discovery": {
+    "lifecycle": "periodic_source_snapshot",
+    "temporal_coverage": "USDA workbook metadata modified November 2, 2026",
+    "update_frequency": "Frozen source snapshot"
+  },
+  "distribution": {
+    "file": "usda-rfsi-funding-by-program-type-2026-11-02.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-usda-rfsi-funding-by-program-type-2026-11-02/1.0.0/usda-rfsi-funding-by-program-type-2026-11-02.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 860,
+    "sha256": "bda0ecd65546908e1434c69391abce8d53ffd4b9ed0563e70a6b68eaa5c65419",
+    "records": 2,
+    "fields": [
+      "reported_project_type",
+      "all_project_count",
+      "listed_whole_project_funding_usd",
+      "prior_strict_refrigeration_text_screen_count",
+      "not_in_prior_strict_screen_count",
+      "prior_strict_screen_share_pct",
+      "source_workbook_modified_date",
+      "source_retrieval_date",
+      "source_workbook_url",
+      "source_workbook_sha256",
+      "prior_screen_csv_sha256"
+    ],
+    "record_key": [
+      "reported_project_type"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  }
+}

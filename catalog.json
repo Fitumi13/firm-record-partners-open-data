@@ -665,6 +665,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-usda-rfsi-funding-by-program-type-2026-11-02",
+      "title": "USDA RFSI funding and refrigeration text-screen prevalence by project type",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-usda-rfsi-funding-by-program-type-2026-11-02/1.0.0/manifest.json",
+          "documentation": "datasets/frp-usda-rfsi-funding-by-program-type-2026-11-02/1.0.0/README.md",
+          "data": "datasets/frp-usda-rfsi-funding-by-program-type-2026-11-02/1.0.0/usda-rfsi-funding-by-program-type-2026-11-02.csv",
+          "representations": "representations/frp-usda-rfsi-funding-by-program-type-2026-11-02/1.0.0/manifest.json",
+          "sha256": "bda0ecd65546908e1434c69391abce8d53ffd4b9ed0563e70a6b68eaa5c65419",
+          "records": 2,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/usda-rfsi-refrigeration-investments/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "periodic_source_snapshot"
     }
   ]
 }
