@@ -323,7 +323,10 @@
           "representations": "representations/frp-epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/1.0.0/manifest.json",
           "sha256": "ee9ceb05ad675eb73071cd764674837996cce8e174543c50527b51c14a236336",
           "records": 6,
-          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/iija-drinking-water-funding-by-purpose/"
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/iija-drinking-water-funding-by-purpose/",
+          "mirrors": {
+            "huggingface": "https://huggingface.co/datasets/firmrecordpartners/epa-iija-dwsrf-funding-by-purpose-vintage-2024-2025/tree/71396b233c6aaa881ad6a206588287bee8b5840f"
+          }
         }
       ],
       "lifecycle": "longitudinal_historical"
