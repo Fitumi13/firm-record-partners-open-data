@@ -43,6 +43,7 @@
 | [EPA GreenChill certification records and tier mix, 2019–2024](datasets/frp-epa-greenchill-national-certification-history-2019-2024/1.0.0/README.md) | 1.0.0 | Six national historical snapshot rows including three new 2019–21 source vintages; reported tier share, not unique stores or current operation/purchasing |
 | [EPA GreenChill certification records by jurisdiction: 2019 and 2024 comparison](datasets/frp-epa-greenchill-jurisdiction-endpoint-comparison-2019-2024/1.0.0/README.md) | 1.0.0 | 47 reported jurisdictions; 40 comparable across two source vintages, absent endpoints blank; historical record-count and tier-share changes, not store openings or purchases |
 | [EIA published refrigeration electricity estimates by building activity, 2012 and 2018](datasets/frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018/1.0.0/README.md) | 1.0.0 | 38 historical survey-table rows with complete principal activities and national totals; rounded shares and marker preserved; differing models do not establish measured change |
+| [How EPA changed state-level lead-service-line estimates, 2024 to 2025](datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/README.md) | 1.0.0 | 58 geography rows, 2024 survey and 2025 revised projection; distinct methods, 24 fields, missingness and original precision retained; not physical replacements or current procurement |
 
 [Machine-readable catalog](catalog.json) · [Data use and licensing](DATA-USE.md)
 

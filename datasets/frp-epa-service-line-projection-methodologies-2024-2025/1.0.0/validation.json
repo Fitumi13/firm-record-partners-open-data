@@ -1,0 +1,30 @@
+{
+  "geography_rows": 58,
+  "fields": 24,
+  "logical_cells": 1392,
+  "matched_geography_rows": 56,
+  "unmatched_rows": 2,
+  "all_formats_equal": true,
+  "state_sum_minus_source_national_total": {
+    "reported_2024_lead_content": "0",
+    "reported_2024_standalone_galvanized": "0",
+    "reported_2024_no_lead_content": "0",
+    "reported_2024_unknown_material": "0",
+    "reported_2024_not_reported": "0",
+    "reported_2024_total": "0",
+    "projected_2024_lead_content": "3.285248E-9",
+    "projected_2024_standalone_galvanized": "-2.67501E-10",
+    "projected_2024_not_lead_or_galvanized": "-1.3815E-8",
+    "projected_2024_total": "0",
+    "projected_2025_grr": "0",
+    "projected_2025_lead": "0",
+    "projected_2025_lead_and_grr": "0",
+    "projected_2025_unknown_material": "0",
+    "projected_2025_non_lead": "0",
+    "projected_2025_total": "0"
+  },
+  "national_2024_precision_reconciliation_tolerance": "0.000001 line (source floating-point rounding); all count sums exact except expected decimal residuals",
+  "2025_count_reconciliation": "exact",
+  "source_cells_verified": "all included numeric source lexical values",
+  "json_schema_validation": "passed"
+}

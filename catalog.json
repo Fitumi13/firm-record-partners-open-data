@@ -779,6 +779,25 @@
         }
       ],
       "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-epa-service-line-projection-methodologies-2024-2025",
+      "title": "How EPA changed state-level lead-service-line estimates, 2024 to 2025",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/manifest.json",
+          "documentation": "datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/README.md",
+          "data": "datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/epa-service-line-projection-methodologies-2024-2025.csv",
+          "representations": "representations/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/manifest.json",
+          "sha256": "ba0df44149cb9c5f43bfd5363c789ab55f1a0ef914ee3a8691643ddf2f4d512a",
+          "records": 58,
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/lead-copper-rule-2027-compliance-timeline/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }

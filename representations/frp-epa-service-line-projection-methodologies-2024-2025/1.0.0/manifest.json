@@ -1,0 +1,183 @@
+{
+  "dataset_id": "frp-epa-service-line-projection-methodologies-2024-2025",
+  "version": "1.0.0",
+  "source_snapshot_version": "2026-12-30.1",
+  "title": "How EPA changed state-level lead-service-line estimates, 2024 to 2025",
+  "canonical": "https://firmrecordpartners.com/intelligence/funded-water/lead-copper-rule-2027-compliance-timeline/",
+  "canonical_relationship": "Related FRP regulatory research, not the location of this separate dataset",
+  "publisher": "Firm Record Partners",
+  "source": {
+    "publisher": "U.S. Environmental Protection Agency",
+    "url": "https://www.epa.gov/dwsrf/epas-7th-drinking-water-infrastructure-needs-survey-and-assessment",
+    "rights_url": "https://edg.epa.gov/epa_data_license.html",
+    "rights": "EPA-produced aggregate factual data retain their public-domain status under the EPA Standard Open Data License, as applicable. Attribute the U.S. Environmental Protection Agency and respective publications; FRP-authored structure, field descriptions, method and original documentation CC BY 4.0 only to the extent FRP holds rights. No raw workbooks, government logos, third-party content, system-level or personal data. No EPA endorsement.",
+    "workbooks": [
+      {
+        "filename": "7th-dwinsa-state-level-service-lines.xlsx",
+        "url": "https://www.epa.gov/system/files/documents/2024-05/7th-dwinsa-state-level-service-lines.xlsx",
+        "sha256": "eade6085340f09b9b256023627161a08f8facaea0bc4adf303deb2c21c3b0af2",
+        "bytes": 48447,
+        "sheet": "LSL by Material"
+      },
+      {
+        "filename": "2025-updated-service-line-projections.xlsx",
+        "url": "https://www.epa.gov/system/files/documents/2025-09/2025-updated-service-line-projections.xlsx",
+        "sha256": "30a24e4c78f92487f6d997e415c1b58c5e53175dfd6fa537c8dddbd45d604e2c",
+        "bytes": 24768,
+        "sheet": "2025 7th DWINSA Projections"
+      }
+    ],
+    "methodology_sources": {
+      "2024_fact_sheet": "https://www.epa.gov/system/files/documents/2024-05/fact-sheet_one-time-update_2024.04.30_508_compliant_1.pdf",
+      "2025_fact_sheet": "https://www.epa.gov/system/files/documents/2025-11/fact-sheet-2025-7th-dwinsa-update.pdf",
+      "2025_allotment_memo": "https://www.epa.gov/system/files/documents/2025-01/fy25-and-fy26-lslr-allotments_01172025_0.pdf",
+      "OIG_report": "https://www.epa.gov/office-inspector-general/report-inadequate-execution-7th-dwinsa-lead-service-line-questionnaire-led",
+      "EPA_open_data_license": "https://edg.epa.gov/epa_data_license.html",
+      "2025_final_memo": "https://www.epa.gov/system/files/documents/2025-11/fy25-dwsrf-lslr-allotments-memorandum_november-2025.pdf",
+      "2023_update_addendum": "https://www.epa.gov/system/files/documents/2025-01/update-to-the-7th-drinking-water-infrastructure-needs-survey-and-assessment-lead-service-line-information-adde_0.pdf"
+    },
+    "verification_date": "2026-12-30"
+  },
+  "methodology": {
+    "population": "2024 one-time survey update (2023 responses), 2025 updated projections based on initial inventory reporting; 56 matched geographic categories and two 2024 blank/2025 absent geographic categories",
+    "aggregation": "Strings preserve numeric lexical values as serialized in source XLSX XML, including scientific notation if present. Empty string is unavailable, never zero. For calculations use Decimal. Names match by published labels with explicit Northern Mariana Islands/Marianas crosswalk, retain unmatched AI/ANV rows. Separate national source reference.",
+    "limitations": [
+      "2024 lead content and standalone galvanized categories differ from 2025 lead and GRR; method changed; differences are not replacements, trends or remaining demand.",
+      "2025 projected unknown zero is an allocation outcome; actual unknown-material lines can remain.",
+      "EPA assumes missing and blank inventories non-lead, fills missing non-lead from SDWIS connection counts and predicts unknown materials via state-specific ratios.",
+      "2024 OIG report identifies inadequate survey implementation and inaccurate original Texas/Florida estimates (Texas original error corrected for FY2024 allotments; Florida disputed); data is historical context, not validated utility inventory.",
+      "No current PWSID inventory, funding, awards, contractor, costs or purchase intent are represented.",
+      "American Indian and Alaska Native Village row cells blank in 2024 and categories absent from 2025 table; no zero imputation or inferred reassignment."
+    ]
+  },
+  "field_dictionary": {
+    "geography_code": "2024 EPA published geography code (text, stable for this comparison only)",
+    "geography": "Published 2024 EPA geography label",
+    "source_geography_2025": "Exact 2025 source label; Northern Marianas mapped to 2024 MP Northern Mariana Islands; blank means absent",
+    "source_row_2024": "1-indexed row of first 2024 worksheet",
+    "source_row_2025": "1-indexed row of first 2025 worksheet; blank means absent",
+    "coverage_status": "Matched geography; or 2024 numeric cells blank and 2025 geography absent",
+    "national_medium_system_estimation_2024": "yes means 2024 source marked * for estimation using national data in medium systems; no_marker means no *; not_applicable for blank tribal rows",
+    "reported_2024_lead_content": "Direct 2024 EPA workbook label: Reported: lead content; not necessarily comparable with 2025 categories.",
+    "reported_2024_standalone_galvanized": "Direct 2024 EPA workbook label: Reported: standalone galvanized; not necessarily comparable with 2025 categories.",
+    "reported_2024_no_lead_content": "Direct 2024 EPA workbook label: Reported: no lead content; not necessarily comparable with 2025 categories.",
+    "reported_2024_unknown_material": "Direct 2024 EPA workbook label: Reported: unknown material; not necessarily comparable with 2025 categories.",
+    "reported_2024_not_reported": "Direct 2024 EPA workbook label: Reported: not reported; not necessarily comparable with 2025 categories.",
+    "reported_2024_total": "Direct 2024 EPA workbook label: Reported: total; not necessarily comparable with 2025 categories.",
+    "projected_2024_lead_content": "Direct 2024 EPA workbook label: Projected: lead content; not necessarily comparable with 2025 categories.",
+    "projected_2024_standalone_galvanized": "Direct 2024 EPA workbook label: Projected: standalone galvanized; not necessarily comparable with 2025 categories.",
+    "projected_2024_not_lead_or_galvanized": "Direct 2024 EPA workbook label: Projected: not lead or galvanized; not necessarily comparable with 2025 categories.",
+    "projected_2024_total": "Direct 2024 EPA workbook label: Projected: total; not necessarily comparable with 2025 categories.",
+    "projected_2025_grr": "Direct 2025 EPA workbook label: Projected: grr; modeled projection, not actual line replacements.",
+    "projected_2025_lead": "Direct 2025 EPA workbook label: Projected: lead; modeled projection, not actual line replacements.",
+    "projected_2025_lead_and_grr": "Direct 2025 EPA workbook label: Projected: lead and grr; modeled projection, not actual line replacements.",
+    "projected_2025_unknown_material": "Direct 2025 EPA workbook label: Projected: unknown material; modeled projection, not actual line replacements.",
+    "projected_2025_non_lead": "Direct 2025 EPA workbook label: Projected: non lead; modeled projection, not actual line replacements.",
+    "projected_2025_total": "Direct 2025 EPA workbook label: Projected: total; modeled projection, not actual line replacements.",
+    "comparability": "Explicit warning: different categories and methods, no replacement delta; or missing data"
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain EPA factual aggregates as applicable, attribution and nonendorsement",
+    "policy": "../../../datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). How EPA changed state-level lead-service-line estimates, 2024 to 2025 (v1.0.0). Two EPA published aggregate projection methodology vintages; verified December 30, 2026.",
+  "discovery": {
+    "lifecycle": "static_historical",
+    "temporal_coverage": "2024 one-time survey update and 2025 revised projection model",
+    "update_frequency": "Frozen source vintages, no promised refresh"
+  },
+  "validation": {
+    "rows": 58,
+    "fields": 24,
+    "logical_cells_per_representation": 1392,
+    "independent_cells_compared": 5568,
+    "national_source_reference_fields": 18,
+    "matched_geographies": 56,
+    "unmatched_geographies": 2,
+    "details": "../../../datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/validation.json"
+  },
+  "national_reference": {
+    "file": "../../../datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/national-reference.json",
+    "sha256": "5695fa35d0305123c78a0edb742eb8973305cbb67c4a66bf50ba3c07037e0794",
+    "note": "Separate authoritative national source rows; not in 58 geography rows."
+  },
+  "schema": {
+    "file": "../../../datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/schema.json",
+    "sha256": "34bfcbf87cdfd821c8e5a332339bdedd74f172589779d753f63589278e08131e"
+  },
+  "canonical_csv": {
+    "file": "../../../datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/epa-service-line-projection-methodologies-2024-2025.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-epa-service-line-projection-methodologies-2024-2025/1.0.0/epa-service-line-projection-methodologies-2024-2025.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 14492,
+    "sha256": "ba0df44149cb9c5f43bfd5363c789ab55f1a0ef914ee3a8691643ddf2f4d512a",
+    "records": 58,
+    "fields": [
+      "geography_code",
+      "geography",
+      "source_geography_2025",
+      "source_row_2024",
+      "source_row_2025",
+      "coverage_status",
+      "national_medium_system_estimation_2024",
+      "reported_2024_lead_content",
+      "reported_2024_standalone_galvanized",
+      "reported_2024_no_lead_content",
+      "reported_2024_unknown_material",
+      "reported_2024_not_reported",
+      "reported_2024_total",
+      "projected_2024_lead_content",
+      "projected_2024_standalone_galvanized",
+      "projected_2024_not_lead_or_galvanized",
+      "projected_2024_total",
+      "projected_2025_grr",
+      "projected_2025_lead",
+      "projected_2025_lead_and_grr",
+      "projected_2025_unknown_material",
+      "projected_2025_non_lead",
+      "projected_2025_total",
+      "comparability"
+    ],
+    "record_key": [
+      "geography_code"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "representations": [
+    {
+      "file": "epa-service-line-projection-methodologies-2024-2025.json",
+      "bytes": 62338,
+      "sha256": "84ee27983b16c696c02c432444ebd83c16c33341c6654efe0c1acaabb896938e",
+      "media_type": "application/json",
+      "records": 58,
+      "canonical_csv_sha256": "ba0df44149cb9c5f43bfd5363c789ab55f1a0ef914ee3a8691643ddf2f4d512a"
+    },
+    {
+      "file": "epa-service-line-projection-methodologies-2024-2025.jsonl",
+      "bytes": 53635,
+      "sha256": "e5bd593b259a63f9040367ec26eafd0244fb96c98371d60016ada332c79c2b58",
+      "media_type": "application/x-ndjson",
+      "records": 58,
+      "canonical_csv_sha256": "ba0df44149cb9c5f43bfd5363c789ab55f1a0ef914ee3a8691643ddf2f4d512a"
+    },
+    {
+      "file": "epa-service-line-projection-methodologies-2024-2025.md",
+      "bytes": 17843,
+      "sha256": "30abebf567a5ec3008715a30fc0b1bdcd52929cf528e228e697e5f7cdd5cb76e",
+      "media_type": "text/markdown",
+      "records": 58,
+      "canonical_csv_sha256": "ba0df44149cb9c5f43bfd5363c789ab55f1a0ef914ee3a8691643ddf2f4d512a"
+    }
+  ],
+  "equivalence": "Each representation contains identical 58 × 24 logical cell values, including string-encoded numeric precision and missing markers."
+}

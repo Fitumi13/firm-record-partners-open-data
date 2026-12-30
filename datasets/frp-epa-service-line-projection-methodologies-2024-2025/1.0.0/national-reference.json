@@ -1,0 +1,20 @@
+{
+  "source_row_2024": "66",
+  "source_row_2025": "58",
+  "reported_2024_lead_content": "5126926",
+  "reported_2024_standalone_galvanized": "1712373",
+  "reported_2024_no_lead_content": "55046683",
+  "reported_2024_unknown_material": "23819901",
+  "reported_2024_not_reported": "14476490",
+  "reported_2024_total": "100182373",
+  "projected_2024_lead_content": "9031938.0275831167",
+  "projected_2024_standalone_galvanized": "2861268.9632519493",
+  "projected_2024_not_lead_or_galvanized": "88289166.009164944",
+  "projected_2024_total": "100182373",
+  "projected_2025_grr": "1296400",
+  "projected_2025_lead": "2659983",
+  "projected_2025_lead_and_grr": "3956383",
+  "projected_2025_unknown_material": "0",
+  "projected_2025_non_lead": "99001939",
+  "projected_2025_total": "102958322"
+}
