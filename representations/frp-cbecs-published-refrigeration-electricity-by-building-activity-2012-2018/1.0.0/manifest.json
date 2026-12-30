@@ -1,0 +1,127 @@
+{
+  "dataset_id": "frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018",
+  "version": "1.0.0",
+  "title": "EIA published refrigeration electricity estimates by building activity, 2012 and 2018",
+  "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/building-energy-benchmarks/",
+  "source": {
+    "publisher": "U.S. Energy Information Administration",
+    "url": "https://www.eia.gov/consumption/commercial/",
+    "rights_url": "https://www.eia.gov/about/copyrights_reuse.php",
+    "rights": "EIA government-published factual aggregate estimates, attributed to the U.S. Energy Information Administration and the respective CBECS release month. Public-domain government facts retain their status where applicable under EIA copyright and reuse policy; FRP-authored selection, field definitions, analysis and documentation CC BY 4.0 only to extent FRP holds rights. No raw workbooks, individual data, protected third-party content, logos or re-identification included. No EIA endorsement.",
+    "workbooks": [
+      {
+        "survey_year": "2012",
+        "official_workbook": "https://www.eia.gov/consumption/commercial/data/2012/c&e/xls/e5.xlsx",
+        "bytes": 39977,
+        "sha256": "8476d7137ccef054a86490b340dce08be07cc1fb11555e59b34cf724c19e7954",
+        "source_release_month": "2016-05",
+        "worksheet": "data",
+        "selected_rows": "5,16–33; columns A,B,I",
+        "rse_worksheet_present": false
+      },
+      {
+        "survey_year": "2018",
+        "official_workbook": "https://www.eia.gov/consumption/commercial/data/2018/ce/xls/e5.xlsx",
+        "bytes": 38233,
+        "sha256": "df35b9192026812dbd9d8da9691b4c71fba565e58e623623de013aab3b4664cd",
+        "source_release_month": "2022-12",
+        "worksheet": "data",
+        "selected_rows": "5,16–33; columns A,B,I",
+        "rse_worksheet_present": false
+      }
+    ],
+    "methodology_2012_url": "https://www.eia.gov/consumption/commercial/estimation-enduse-consumption.php",
+    "methodology_2018_and_changes_url": "https://www.eia.gov/consumption/commercial/reports/2018/estimated-end-use.php",
+    "verification_date": "2026-12-29",
+    "cadence": "Frozen published survey vintages; no promised refresh."
+  },
+  "methodology": {
+    "population": "Two complete principal building activity sections plus national total of each EIA CBECS Table E5, 2012 and 2018.",
+    "aggregation": "Read the single data worksheet in each exact official EIA Table E5 workbook. For rows 5 and 16–33, record published activity label (trim only), total site electricity and modeled refrigeration site electricity in billion kWh. Identify national total, primary activities and four nested subgroups (inpatient and outpatient within health care; retail other than mall and enclosed/strip malls within mercantile). Preserve the literal (*) marker for a value rounding to zero and leave its derived share blank; Q and N would likewise be preserved, neither appears in the selected two value fields. Numeric share uses the already rounded published numbers (100 × refrigeration / total), rounded half up to two decimals; not an EIA-published precision or direct estimate of uncertainty. No cross-vintage change is calculated. Each retrieved workbook contains only a data sheet; individual RSEs or sampling covariance are not available in these bytes. Survey estimates, not utility-metered refrigeration totals.",
+    "limitations": "2012 and 2018 surveys use different updated engineering factors and calibration; the 2012 refrigeration model relied predominantly on CEUS intensity estimates by building type, whereas 2018 uses refrigerator counts and engineered per-unit values, with intensity estimates predominant for certain types such as food sales. EIA describes different end-use calibration and updated questionnaire/factors. Therefore the numeric differences cannot establish actual consumption changes, efficiency savings, equipment demand or significance. Data are national survey estimates for principal building activity, not NAICS segments or facility identities. Warehouse and storage includes more than refrigerated warehouses. The all-buildings row includes all primary activities; four subgroup rows overlap their parents. Do not sum all rows or infer exact totals from rounded data. 2018 existing FRP microdata benchmark has narrower cohorts and different area/major-fuels denominators; not interchangeable with this published-table comparison. No current rates, operations, purchase or facility-level forecast."
+  },
+  "field_dictionary": {
+    "survey_year": "Survey reference year, not publication date.",
+    "principal_building_activity_as_published": "EIA principal activity or national total; source label trimmed.",
+    "record_hierarchy": "National total, primary activity or subgroup; nested groups not additive.",
+    "parent_activity": "Containing parent activity, blank for national total.",
+    "total_electricity_billion_kwh_as_published": "Published rounded total site electricity, billion kWh.",
+    "refrigeration_electricity_billion_kwh_as_published": "Published modeled refrigeration electricity, billion kWh; (*) is value that rounds to zero; Q withheld and N no sample.",
+    "refrigeration_share_of_published_electricity_pct": "Percent of rounded total for numeric refrigeration values, not separately published or precision/uncertainty estimate; blank for marker.",
+    "refrigeration_value_status": "Published numeric or marker semantics.",
+    "source_release_month": "Source workbook release month.",
+    "source_worksheet_row": "Physical worksheet row, one-based.",
+    "source_url": "Official EIA workbook used.",
+    "verified_date": "FRP source verification date."
+  },
+  "license": {
+    "frp_authored_material": "CC BY 4.0 International only to extent FRP holds rights",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "underlying_federal_facts": "Public-domain government factual aggregates as applicable, attribution and nonendorsement",
+    "policy": "DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). EIA published refrigeration electricity estimates by building activity, 2012 and 2018 (v1.0.0). EIA CBECS Table E5 (2012 and 2018; published May 2016 and December 2022), source verification December 29, 2026.",
+  "discovery": {
+    "lifecycle": "static_historical",
+    "temporal_coverage": "2012 and 2018 survey years; distinct methodology vintages",
+    "update_frequency": "Frozen historical benchmark"
+  },
+  "canonical_csv": {
+    "file": "cbecs-published-refrigeration-electricity-by-building-activity-2012-2018.csv",
+    "canonical_download": "https://raw.githubusercontent.com/Fitumi13/firm-record-partners-open-data/main/datasets/frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018/1.0.0/cbecs-published-refrigeration-electricity-by-building-activity-2012-2018.csv",
+    "media_type": "text/csv; charset=utf-8",
+    "bytes": 6626,
+    "sha256": "ad7339c585f3c6734c87192465b9c758f22eec7ba192c76e52b326b8b9e86f6b",
+    "records": 38,
+    "fields": [
+      "survey_year",
+      "principal_building_activity_as_published",
+      "record_hierarchy",
+      "parent_activity",
+      "total_electricity_billion_kwh_as_published",
+      "refrigeration_electricity_billion_kwh_as_published",
+      "refrigeration_share_of_published_electricity_pct",
+      "refrigeration_value_status",
+      "source_release_month",
+      "source_worksheet_row",
+      "source_url",
+      "verified_date"
+    ],
+    "record_key": [
+      "survey_year",
+      "principal_building_activity_as_published"
+    ],
+    "csv_dialect": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "quotechar": "\"",
+      "quoting": "minimal",
+      "doublequote": true,
+      "line_terminator": "LF",
+      "terminal_newline": true
+    }
+  },
+  "representations": [
+    {
+      "file": "cbecs-published-refrigeration-electricity-by-building-activity-2012-2018.json",
+      "bytes": 25154,
+      "sha256": "8ee428e9aa0dd8831f74b49abd9fb307422e4b28598e618ee3910b94e117c1b6",
+      "roundtrip_csv_sha256": "ad7339c585f3c6734c87192465b9c758f22eec7ba192c76e52b326b8b9e86f6b",
+      "media_type": "application/json"
+    },
+    {
+      "file": "cbecs-published-refrigeration-electricity-by-building-activity-2012-2018.jsonl",
+      "bytes": 20477,
+      "sha256": "e73b363e199690dbf410ae38ae482877decd3a2c755f41fba088cd1fb67aa4de",
+      "roundtrip_csv_sha256": "ad7339c585f3c6734c87192465b9c758f22eec7ba192c76e52b326b8b9e86f6b",
+      "media_type": "application/x-ndjson"
+    },
+    {
+      "file": "cbecs-published-refrigeration-electricity-by-building-activity-2012-2018.md",
+      "bytes": 11006,
+      "sha256": "e3e7182aa8982c360951751f3fcf61f3298408d2e027b198870ab10689c70921",
+      "roundtrip_csv_sha256": "ad7339c585f3c6734c87192465b9c758f22eec7ba192c76e52b326b8b9e86f6b",
+      "media_type": "text/markdown"
+    }
+  ]
+}

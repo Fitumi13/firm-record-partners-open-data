@@ -760,6 +760,25 @@
         }
       ],
       "lifecycle": "longitudinal_historical"
+    },
+    {
+      "dataset_id": "frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018",
+      "title": "EIA published refrigeration electricity estimates by building activity, 2012 and 2018",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018/1.0.0/manifest.json",
+          "documentation": "datasets/frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018/1.0.0/README.md",
+          "data": "datasets/frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018/1.0.0/cbecs-published-refrigeration-electricity-by-building-activity-2012-2018.csv",
+          "representations": "representations/frp-cbecs-published-refrigeration-electricity-by-building-activity-2012-2018/1.0.0/manifest.json",
+          "sha256": "ad7339c585f3c6734c87192465b9c758f22eec7ba192c76e52b326b8b9e86f6b",
+          "records": 38,
+          "canonical": "https://firmrecordpartners.com/intelligence/grocery-refrigeration/building-energy-benchmarks/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }
