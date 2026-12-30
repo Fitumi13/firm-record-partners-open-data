@@ -53,6 +53,44 @@ Version directories are immutable snapshots. Corrections receive a new version a
 
 **Typed Dataset Viewer versus exact versions.** Hugging Face’s public Dataset Viewer can return typed numbers and nulls rather than the original lexical strings. For exact reconstruction or citation, use the immutable version-pinned CSV or JSON together with its manifest and field definitions. For example, the [public Viewer rows API for the warehouse capacity series](https://datasets-server.huggingface.co/rows?dataset=firmrecordpartners%2Fus-cold-storage-capacity-2017-2025&config=default&split=train&offset=0&length=100) can be retrieved in pages; check total row count, offsets, partial or truncated indicators and compare to the pinned data before treating it as a complete version. A null is not zero; this warehouse series uses blank canonical values for USDA-withheld values. Other datasets may have different missingness rules. Do not silently convert unknown, withheld or nonreported values into numerical zeros. For the two MSHA October 2026 aggregates, all 3,178 Viewer logical fields were independently compared on December 29, 2026; use the byte-exact CSV or JSON/JSONL for literal codes, blank strings and dates. For exact CSV reconstruction in pandas use string types with default missing-value conversion disabled; for Arrow JSONL explicitly declare lexical string fields rather than relying on date inference.
 
+## Query converted Parquet files
+
+Hugging Face offers generated Parquet files for efficient column selection and filtering. Use the [Parquet API](https://huggingface.co/docs/dataset-viewer/parquet) with the repository name from a dataset's catalog mirror. For example, see the [warehouse counts Parquet files](https://datasets-server.huggingface.co/parquet?dataset=firmrecordpartners%2Frefrigerated-warehouse-state-benchmark-2026-12-24), [RFSI Parquet files](https://datasets-server.huggingface.co/parquet?dataset=firmrecordpartners%2Frfsi-refrigeration-screen-by-jurisdiction-2026-12-22) or [EIA refrigeration energy Parquet files](https://datasets-server.huggingface.co/parquet?dataset=firmrecordpartners%2Fcommercial-refrigeration-energy-cbecs-2018).
+
+These automatically generated files are a convenience representation, not immutable dataset-version citations. Reject pending, failed or partial conversions; retrieve every shard for the intended split. Before using a new or changed conversion, reconcile the schema, row count and values with the authoritative version-pinned CSV or JSON and its SHA-256. Numbers may lose lexical formatting, identifier codes may become numeric, and blanks may become nulls; preserve suppression and missing-value meanings. Never treat null or suppression as zero. Cite the authoritative FRP dataset ID/version and original source, not the floating conversion URL.
+
+**Example (free PyArrow):** retrieve the 2025 state benchmark, select three fields, and filter for California. The expected result is one row with 106 USDA-reported warehouses; these are historical survey records, not a current operating-facility census or purchasing measure.
+
+```python
+import io, json, urllib.parse, urllib.request
+import pyarrow as pa
+import pyarrow.compute as pc
+import pyarrow.parquet as pq
+
+dataset = "firmrecordpartners/refrigerated-warehouse-state-benchmark-2026-12-24"
+api = "https://datasets-server.huggingface.co/parquet?" + urllib.parse.urlencode({"dataset": dataset})
+with urllib.request.urlopen(api, timeout=30) as response:
+    meta = json.load(response)
+assert not (meta["pending"] or meta["failed"] or meta["partial"])
+paths = [f["url"] for f in meta["parquet_files"]
+         if f["config"] == "default" and f["split"] == "train"]
+assert paths and len(paths) == len(meta["parquet_files"])
+tables = []
+for url in paths:
+    with urllib.request.urlopen(url, timeout=30) as response:
+        tables.append(pq.read_table(
+            io.BytesIO(response.read()),
+            columns=["state", "nass_total_2025_10_01", "source_url"]))
+table = pa.concat_tables(tables)
+assert table.num_rows == 50
+california = table.filter(pc.equal(table["state"], "California"))
+assert california.num_rows == 1
+assert california["nass_total_2025_10_01"][0].as_py() == 106
+print(california.to_pylist())
+```
+
+This example checks the selected records and fields; use the complete pinned dataset and manifest for full-value verification and reproducible analysis. Conversion availability and automated download counters do not establish independent adoption.
+
 ## Alternative representations
 
 For the identical EIA v1.0.0 data, use [JSON, JSONL or a Markdown table](representations/frp-cbecs-2018-commercial-refrigeration-energy/1.0.0/README.md). These do not change the authoritative CSV.
