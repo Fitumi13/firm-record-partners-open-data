@@ -69,7 +69,14 @@
     "observed_match_count": 3,
     "observation": "Successful ordinary/public reader retrieval; response is a selected record sample, not an independent agent benchmark or proof of commercial adoption. Combined state=CT was verified only in the exact released local runtime.",
     "no_match": "An empty records array is no match in the selected sample, not a verified market-wide negative.",
-    "retrieval_failure": "A failed request, denied client request or unsupported filter is not evidence of no commercial activity."
+    "retrieval_failure": "A failed or denied request, or an unsupported filter, is not evidence of no commercial activity. Do not retry a denied client by impersonating a different client or changing security controls.",
+    "client_limit_observed": {
+      "date": "2026-12-31",
+      "result": "HTTP 403 with Cloudflare error 1010 for one ordinary default Python client diagnostic; other public reader and direct retrieval conditions succeeded",
+      "official_explanation": "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/",
+      "scope": "Client-signature rejection; exact hosting security configuration and general availability across clients are unverified.",
+      "alternative": "Use separately available pinned public evaluation files for their documented scope; these are not a substitute for every live record query."
+    }
   },
   "dataset_discovery": {
     "catalog": "catalog.json",
