@@ -817,6 +817,25 @@
         }
       ],
       "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-njwb-priority-list-qualification-evaluation",
+      "title": "New Jersey Water Bank: four priority-list evaluation records",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/manifest.json",
+          "documentation": "datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/README.md",
+          "data": "datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/sample.csv",
+          "representations": "datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/manifest.json",
+          "sha256": "d3c3d9f1adcd5732a25479a49cfd49a8f741cc2784285222a2546d69b82a8448",
+          "records": 4,
+          "canonical": "https://firmrecordpartners.com/intelligence/funded-water/new-jersey-water-bank-contract-award-comparison/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }

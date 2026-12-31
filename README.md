@@ -49,6 +49,8 @@
 
 | [CoolSys VA: six award and modification evaluation records](datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/README.md) | 1.0.0 | 6 verified award and modification evaluation records; historical, obligations not payment or new orders |
 
+| [New Jersey Water Bank: four priority-list evaluation records](datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/README.md) | 1.0.0 | 4 identified projects seeking financing; source-reported estimates, not approved funding, awards, orders or expenditure |
+
 ## Use with an AI assistant or code
 
 Start with `catalog.json`, select the stable dataset ID and version, then read its manifest and README for the original source, definitions and limits. Retrieve the CSV from the corresponding version directory; verify the SHA-256 before analysis. Cite the version, original source and canonical FRP research. For reproducible retrieval, use a commit-pinned raw URL or GitHub Contents API ref. Do not infer current purchasing activity from historical aggregate survey records.

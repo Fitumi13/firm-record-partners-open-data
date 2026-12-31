@@ -1,0 +1,102 @@
+{
+  "dataset_id": "frp-njwb-priority-list-qualification-evaluation",
+  "version": "1.0.0",
+  "title": "New Jersey Water Bank: four priority-list evaluation records",
+  "canonical": "https://firmrecordpartners.com/intelligence/funded-water/new-jersey-water-bank-contract-award-comparison/",
+  "related_existing_public_research": "https://firmrecordpartners.com/intelligence/funded-water/new-jersey-water-bank-contract-award-comparison/",
+  "source": {
+    "verified_on": "2026-12-31",
+    "source_scope": "Independently inspected source-specific factual extracts only; cite each row; see rights in every row",
+    "source_urls": [
+      "https://dspace.njstatelib.org/items/11e0093a-bf0b-4650-b620-f2add3571017",
+      "https://dspace.njstatelib.org/server/api/core/bitstreams/2987c063-5700-497d-a350-cbb2afa9bd67/content#page=33",
+      "https://dspace.njstatelib.org/server/api/core/bitstreams/2987c063-5700-497d-a350-cbb2afa9bd67/content#page=35",
+      "https://nj.gov/cgi-bin/dep/watersupply/pwsdetail.pl?id=2108001",
+      "https://www.njib.gov/news/hackettstown-mua-lead-service-line-replacement",
+      "https://www.njib.gov/news/hackettstown-mua-loan-closing"
+    ],
+    "historical_financing_context_urls": [
+      "https://www.njib.gov/news/hackettstown-mua-loan-closing",
+      "https://www.njib.gov/news/hackettstown-mua-lead-service-line-replacement"
+    ]
+  },
+  "methodology": {
+    "population": "Exactly 4 selected factual evaluation records",
+    "limitations": "Source-scoped observations, reported amount not payment; distinct award/transaction/project keys, correction and uncertainty remain explicit; stable IDs based on exact authoritative identifiers. All monetary fields in integer USD. Null with field state not verified negative. Dates first observed vs source event separate.",
+    "task": "Using four named priority-list rows and linked evidence, identify which records are distinct projects and distinguish financing-seeking observations from approved funding, awarded contracts and expenditures. Determine what additional project-specific evidence is needed before commercial pursuit. Separately examine the two cited Hackettstown historical financing reports without treating them as a new order or summing amounts.",
+    "instructions": "Consume the JSON fields by stable project IDs. Verify source edition and citations; state limiting assumptions and classify each proposed commercial action. Do not infer unknown states. Compare an equivalent official-source-only task, record actual task answer/time/evidence separately; independently supplied answers are not FRP benchmark results. No ground truth exposed in prompt; no answer key is supplied."
+  },
+  "field_dictionary": {
+    "record_id": "FRP stable sample record ID; does not encode a purchasing opportunity.",
+    "source_project_id": "Exact priority-list project identifier from the named edition.",
+    "pwsid": "Separately verified public water system ID, if available; not a project or facility street address.",
+    "pwsid_field_state": "Whether and how the PWSID was corroborated; not investigated is not a negative.",
+    "scope_frp_paraphrase": "Independently authored summary of listed project scope, not a specification or order.",
+    "estimated_project_cost_usd": "Source-reported estimate, integer USD; not approved funding, award, purchase, expenditure or unit price.",
+    "listed_rank": "Priority rank within the inspected edition; not approval.",
+    "lifecycle_stage": "Verified source-specific stage only: financing-seeking list inclusion.",
+    "funding_approval": "Null when not separately investigated; no approval or denial implied.",
+    "funding_field_state": "Explicit knowledge status for approval.",
+    "award": "Null when no separate award investigation in this sample; not proof of absence.",
+    "award_field_state": "Explicit knowledge status for contract award.",
+    "actual_expenditure": "Null because expenditure not separately investigated; not zero.",
+    "actual_expenditure_field_state": "Explicit knowledge status for expenditure.",
+    "source_url": "Direct official priority-list PDF and page locator; identity and historical financing context sources separate.",
+    "alternate_page": "Second presentation page in same edition; not a second distinct record.",
+    "source_edition": "Current source list title and transmittal date, not project event date.",
+    "first_observed_date": "Date FRP observed the inspected list, not a first appearance or date of project event.",
+    "last_verified_date": "Date exact source fact was verified; not assertion of continuing validity.",
+    "event_date": "Null because underlying commercial event date is not established by the priority-list edition.",
+    "verification_status": "Verification limited to specified source content and role.",
+    "temporal_status": "Historical source snapshot or dated event; not established current commercial status.",
+    "revision_status": "Version/correction status of this sample record.",
+    "rights": "Portable record level rights class, exact source terms and attribution; not blanket source redistribution clearance.",
+    "pewter_screen": "Direct independently acquired source scope, excludes restricted Pewter material.",
+    "coverage": "Explicit commercial conclusions not established.",
+    "sponsor_normalized_label": "FRP normalized source-listed sponsoring organization; not verified purchasing authority.",
+    "source_archive_item": "Exact archival item record for provenance; archive rights not conclusive.",
+    "archival_source_attribution": "Portable source attribution requested by the New Jersey State Library.",
+    "pwsid_evidence": "Separate official identity source and date; scope is identity only."
+  },
+  "license": {
+    "frp_authored_material": "Existing FRP DATA-USE.md conditions only to extent FRP holds rights",
+    "source_derived_material": "Existing FRP DATA-USE policy applies to FRP-authored content only to the extent FRP holds rights. The narrow source-derived factual evaluation sample is conditionally reusable under the exact source conditions and portable attribution in each row; no broader source redistribution, raw source copying, third-party rights, proprietary data, blanket sublicense or commercial relationship commitment.",
+    "policy": "https://github.com/Fitumi13/firm-record-partners-open-data/blob/main/DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). New Jersey Water Bank: four priority-list evaluation records, version 1.0.0. Cite the primary source fields and source-specific rights.",
+  "discovery": {
+    "status": "Source-specific four-record versioned factual evaluation sample; existing FRP research link offers historical comparison context only. No public benchmark results or adoption claim."
+  },
+  "distribution": {
+    "records": 4,
+    "fields": 30,
+    "csv": "sample.csv",
+    "jsonl": "sample.jsonl",
+    "documentation": "README.md",
+    "sha256": {
+      "sample.csv": "d3c3d9f1adcd5732a25479a49cfd49a8f741cc2784285222a2546d69b82a8448",
+      "sample.jsonl": "29602edc2cc649d3bc7913d72b00e89f0b60ebb303805c42bfad95b485ad61f1",
+      "README.md": "00cc9ff1172ff33610c9171c387c85429daef958240b44fd27a3fd75efad5f55"
+    }
+  },
+  "canonical_relationship": "Existing related historical FRP research, not publication of the exact October 22, 2026 priority list or location of this evaluation sample; the versioned sample is separately in the existing FRP open-data repository.",
+  "sample_location": "https://github.com/Fitumi13/firm-record-partners-open-data/tree/main/datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0",
+  "canonical_csv": {
+    "file": "sample.csv",
+    "bytes": 8548,
+    "sha256": "d3c3d9f1adcd5732a25479a49cfd49a8f741cc2784285222a2546d69b82a8448",
+    "records": 4,
+    "fields": 30
+  },
+  "representations": [
+    {
+      "file": "sample.jsonl",
+      "bytes": 10403,
+      "sha256": "29602edc2cc649d3bc7913d72b00e89f0b60ebb303805c42bfad95b485ad61f1",
+      "media_type": "application/x-ndjson",
+      "records": 4,
+      "canonical_csv_sha256": "d3c3d9f1adcd5732a25479a49cfd49a8f741cc2784285222a2546d69b82a8448"
+    }
+  ],
+  "equivalence": "Verified exact typed CSV reconstruction of JSONL across all four rows and thirty fields, including explicit nulls and nested JSON."
+}
