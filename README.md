@@ -49,7 +49,7 @@
 
 | [CoolSys VA: six award and modification evaluation records](datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/README.md) | 1.0.0 | 6 verified award and modification evaluation records; historical, obligations not payment or new orders |
 
-| [New Jersey Water Bank: four priority-list evaluation records](datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/README.md) | 1.0.0 | 4 identified projects seeking financing; source-reported estimates, not approved funding, awards, orders or expenditure |
+| [New Jersey Water Bank: four priority-list evaluation records](datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/README.md) ([statewide reproduction method](datasets/frp-njwb-priority-list-qualification-evaluation/REPRODUCIBILITY.md)) | 1.0.0 | 4 identified projects seeking financing; source-reported estimates, not approved funding, awards, orders or expenditure |
 
 ## Use with an AI assistant or code
 
