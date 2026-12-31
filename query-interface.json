@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "publication": "FRP public research retrieval documentation",
+  "publisher": "Firm Record Partners",
+  "documented_on": "2026-12-31",
+  "status": "Existing public read-only research interface; not a paid or enterprise API",
+  "canonical": "https://firmrecordpartners.com/intelligence/documented-commercial-relationships/",
+  "endpoint": "https://firmrecordpartners.com/intelligence/data/documented-commercial-relationships.json",
+  "retrieval": "GET returns JSON; HEAD returns headers without a body in the released server runtime",
+  "query_parameters": {
+    "q": {
+      "type": "string",
+      "max_length": 100,
+      "semantics": "case-insensitive, normalized text; all whitespace-separated words must match one of the searchable record fields"
+    },
+    "industry": {
+      "type": "string",
+      "max_length": 32,
+      "semantics": "exact existing industry value"
+    },
+    "state": {
+      "type": "string",
+      "max_length": 2,
+      "semantics": "two-letter state code, uppercased by server"
+    },
+    "stage": {
+      "type": "string",
+      "max_length": 32,
+      "semantics": "exact documented milestone value"
+    }
+  },
+  "filter_notes": [
+    "Filters combine. Use only these parameters; additional unsupported query parameters are not applied.",
+    "There is no direct exact-ID, date-range, named purchasing-authority or live-opportunity filter. Inspect record fields and linked evidence before deciding. No general full-market search or guaranteed feed."
+  ],
+  "response": {
+    "version": 1,
+    "envelope_fields": {
+      "version": "response schema version",
+      "coverage": "selected-sample coverage note",
+      "canonical": "canonical research URL",
+      "filters": "parsed filters",
+      "records": "array of source-linked role records"
+    },
+    "record_fields": {
+      "id": "composite stable project and company record identifier",
+      "projectId": "FRP project identifier",
+      "companyId": "FRP company identifier",
+      "company": "source-linked company name",
+      "customer": "documented customer label",
+      "facility": "documented site label",
+      "role": "documented event-specific commercial role",
+      "industry": "relationship sample category",
+      "state": "two-letter state",
+      "evidenceStage": "documented milestone",
+      "manufacturers": "listed manufacturer labels where supported",
+      "projectEquipment": "documented equipment or service scope",
+      "milestones": "source-linked stage/event description",
+      "valueBasis": "reported amount and basis where applicable",
+      "limits": "evidence boundary and uncertainty",
+      "verified": "FRP verification date",
+      "detailUrl": "linked FRP evidence detail",
+      "sources": "source label and URL array"
+    }
+  },
+  "evaluation": {
+    "working_example": "https://firmrecordpartners.com/intelligence/data/documented-commercial-relationships.json?q=freezer",
+    "observed_on": "2026-12-31",
+    "observed_match_count": 3,
+    "observation": "Successful ordinary/public reader retrieval; response is a selected record sample, not an independent agent benchmark or proof of commercial adoption. Combined state=CT was verified only in the exact released local runtime.",
+    "no_match": "An empty records array is no match in the selected sample, not a verified market-wide negative.",
+    "retrieval_failure": "A failed request, denied client request or unsupported filter is not evidence of no commercial activity."
+  },
+  "dataset_discovery": {
+    "catalog": "catalog.json",
+    "data_use": "DATA-USE.md",
+    "scoped_evaluation_packages": [
+      {
+        "dataset_id": "frp-coolsys-va-commercial-history-evaluation",
+        "version": "1.0.0",
+        "manifest": "datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/manifest.json",
+        "documentation": "datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/README.md"
+      },
+      {
+        "dataset_id": "frp-njwb-priority-list-qualification-evaluation",
+        "version": "1.0.0",
+        "manifest": "datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/manifest.json",
+        "documentation": "datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/README.md"
+      }
+    ]
+  },
+  "scope_and_rights": [
+    "Public access is not blanket commercial reuse or redistribution permission.",
+    "Evaluate the exact source, coverage, dates and rights for each record or dataset. Preserve attribution, missing information and evidence boundaries. Selected evaluation packages have their own record-specific conditional reuse terms.",
+    "No paid access, production authentication/entitlements, metering, partner integration, update SLA or autonomous purchasing is implied."
+  ]
+}
