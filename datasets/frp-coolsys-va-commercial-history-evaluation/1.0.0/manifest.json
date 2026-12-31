@@ -1,0 +1,89 @@
+{
+  "dataset_id": "frp-coolsys-va-commercial-history-evaluation",
+  "version": "1.0.0",
+  "title": "CoolSys VA: six award and modification evaluation records",
+  "canonical": "https://firmrecordpartners.com/intelligence/documented-commercial-relationships/",
+  "related_existing_public_research": "https://firmrecordpartners.com/intelligence/documented-commercial-relationships/",
+  "source": {
+    "verified_on": "2026-12-31",
+    "source_scope": "Independently inspected source-specific factual extracts only; cite each row; see rights in every row",
+    "source_urls": [
+      "https://api.usaspending.gov/api/v2/awards/CONT_AWD_36C24623P1842_3600_-NONE-_-NONE-/",
+      "https://api.usaspending.gov/api/v2/awards/CONT_AWD_36C24624P0055_3600_-NONE-_-NONE-/",
+      "https://api.usaspending.gov/api/v2/awards/CONT_AWD_36C24626P0771_3600_-NONE-_-NONE-/",
+      "https://api.usaspending.gov/api/v2/transactions/"
+    ]
+  },
+  "methodology": {
+    "population": "Exactly 6 selected factual evaluation records",
+    "limitations": "Source-scoped observations; authority_id is the federal authoritative award key NOT a verified purchasing authority. Separate award totals versus signed changes; cumulative award-level obligation is not additive with modifications. The sample shows three of twelve reviewed linked transactions; full reconciliation requires the exact source POST. Money in integer cents; null field states not verified negatives. Source event date versus last verification date; first-observed date not supplied. Stable award + modification IDs; record-level uncertainty and rights travel with each row.",
+    "task": "Determine whether reported VA maintenance option actions and separately awarded blast-chiller/chiller work represent new purchases, separate awards, or changes to a single prior award. Reconcile the maintenance obligation amounts and identify the narrow contractor relationship; qualify a next sales action or abstention using primary evidence.",
+    "instructions": "Use exact PIID and modification IDs, not a company name as the join key; verify the transaction source and signed deltas; compare official-source-only versus sample-assisted research at equivalent evidence availability. Record supported facts, false open opportunities, errors and source consultations. Keep any independent evaluator answer key separate; this sample is not evidence of external adoption or a claim of performance."
+  },
+  "field_dictionary": {
+    "record_id": "FRP stable sample record ID; does not encode a purchasing opportunity.",
+    "authority_id": "Exact authoritative federal AWARD key, not verified buying authority.",
+    "award_id": "Exact federal procurement instrument identifier PIID.",
+    "modification_id": "Action identifier within the parent award; null for award-level row.",
+    "stage": "Scoped award or modification event; not current opportunity status.",
+    "actor_name": "Limited necessary award-specific selected contractor business name; D&B attribution applies.",
+    "actor_role": "Documented event-specific recipient scope, not standing supplier.",
+    "awarding_office": "Awarding organization named in official source; not a facility or verified buying officer.",
+    "event_date": "Official signed award or modification action date; not FRP first-observed or proof of current status.",
+    "obligation_cents": "Integer USD cents; signed transaction delta on modifications or cumulative obligation on award row according to amount_basis. Not additive across the two measures.",
+    "amount_basis": "Distinguishes reported whole award cumulative obligation from signed modification change.",
+    "potential_value_cents": "Integer USD cents reported potential when captured; not obligation, paid spend or guaranteed future purchase.",
+    "potential_value_field_state": "Explicit capture state for potential amount; null must not mean zero.",
+    "outlay_cents": "Reported outlay in integer USD cents if applicable; null is reported null or not applicable, not zero.",
+    "outlay_field_state": "reported_null_reviewed_source for award rows, not_applicable for modification rows in this sample.",
+    "source_url": "Exact source URL and page locator for row; CoolSys award locator may reference parent.",
+    "transaction_source": "Where applicable exact read-only transaction API query parameters and modification locator; the parent award URL does not itself show linked transactions.",
+    "last_verified_date": "Date exact source fact was verified; not assertion of continuing validity.",
+    "verification_status": "Verification limited to specified source content and role.",
+    "temporal_status": "Historical source snapshot or dated event; not established current commercial status.",
+    "revision_status": "Version/correction status of this sample record.",
+    "rights": "Portable record level rights class, exact source terms and attribution; not blanket source redistribution clearance.",
+    "pewter_screen": "Direct independently acquired source scope, excludes restricted Pewter material.",
+    "coverage": "Explicit commercial conclusions not established."
+  },
+  "license": {
+    "frp_authored_material": "Existing FRP DATA-USE.md conditions only to extent FRP holds rights",
+    "source_derived_material": "Existing FRP DATA-USE policy applies to FRP-authored content only to the extent FRP holds rights. The narrow source-derived factual evaluation sample is conditionally reusable under the exact source conditions and portable attribution in each row; no broader source redistribution, raw source copying, third-party rights, proprietary data, blanket sublicense or commercial relationship commitment.",
+    "policy": "https://github.com/Fitumi13/firm-record-partners-open-data/blob/main/DATA-USE.md"
+  },
+  "citation": "Firm Record Partners (2026). CoolSys VA: six award and modification evaluation records, version 1.0.0. Cite the primary source fields and source-specific rights.",
+  "discovery": {
+    "status": "Source-specific six-record evaluation sample. Canonical existing research contains the exact source-linked CoolSys history; no public benchmark results or adoption claim."
+  },
+  "distribution": {
+    "records": 6,
+    "fields": 24,
+    "csv": "sample.csv",
+    "jsonl": "sample.jsonl",
+    "documentation": "README.md",
+    "sha256": {
+      "sample.csv": "7a70194c37f47bc427005ce9a707d95a703df7276dc6430791c94af98d3b84da",
+      "sample.jsonl": "519cfa3fa88b91a61253e5a4c65f2924740192a411e7be6fe106e97efa162fc0",
+      "README.md": "26c01da06937e29083b87ddccac721105eef1cc1782cf6380e6f683c50c2a2a7"
+    }
+  },
+  "canonical_relationship": "Canonical research article contains the source-linked CoolSys history; evaluation sample itself is versioned in this repository.",
+  "canonical_csv": {
+    "file": "sample.csv",
+    "bytes": 10225,
+    "sha256": "7a70194c37f47bc427005ce9a707d95a703df7276dc6430791c94af98d3b84da",
+    "records": 6,
+    "fields": 24
+  },
+  "representations": [
+    {
+      "file": "sample.jsonl",
+      "bytes": 12280,
+      "sha256": "519cfa3fa88b91a61253e5a4c65f2924740192a411e7be6fe106e97efa162fc0",
+      "media_type": "application/x-ndjson",
+      "records": 6,
+      "canonical_csv_sha256": "7a70194c37f47bc427005ce9a707d95a703df7276dc6430791c94af98d3b84da"
+    }
+  ],
+  "equivalence": "Verified by typed CSV reconstructing JSONL exact across all six rows and twenty-four fields; embedded JSON fields preserved, empty CSV null converted to null with record field states."
+}

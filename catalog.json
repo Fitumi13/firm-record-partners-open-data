@@ -798,6 +798,25 @@
         }
       ],
       "lifecycle": "static_historical"
+    },
+    {
+      "dataset_id": "frp-coolsys-va-commercial-history-evaluation",
+      "title": "CoolSys VA: six award and modification evaluation records",
+      "latest_version": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "manifest": "datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/manifest.json",
+          "documentation": "datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/README.md",
+          "data": "datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/sample.csv",
+          "representations": "datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/manifest.json",
+          "sha256": "7a70194c37f47bc427005ce9a707d95a703df7276dc6430791c94af98d3b84da",
+          "records": 6,
+          "canonical": "https://firmrecordpartners.com/intelligence/documented-commercial-relationships/",
+          "mirrors": {}
+        }
+      ],
+      "lifecycle": "static_historical"
     }
   ]
 }
