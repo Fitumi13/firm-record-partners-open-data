@@ -1,0 +1,3 @@
+# Dataset-specific rights and attribution
+
+This file points to existing documentation; it grants no new rights. Read the repository [DATA-USE policy](../../../DATA-USE.md), this version’s [README](README.md), [manifest](manifest.json), and the per-record rights and source attribution in the sample. The repository policy applies only to FRP-authored material to the extent FRP holds rights; record-specific source conditions and restrictions remain controlling. Public evaluation access is not blanket commercial redistribution, resale or sublicensing permission. Preserve source attribution and evidence limitations.
