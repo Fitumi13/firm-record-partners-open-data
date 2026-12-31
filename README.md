@@ -68,7 +68,7 @@ FRP's existing [public relationship explorer](https://firmrecordpartners.com/int
 - The JSON envelope identifies the version, coverage, canonical page, applied filters and records. A zero-match response means no match in this selected sample, not no commercial relationship or purchasing event in the market. A retrieval error is not a verified negative.
 - Public retrieval does not establish commercial redistribution rights. Use the [catalog](catalog.json) and the individual, versioned manifests to confirm scope and permitted uses. The [CoolSys](datasets/frp-coolsys-va-commercial-history-evaluation/1.0.0/README.md) and [New Jersey](datasets/frp-njwb-priority-list-qualification-evaluation/1.0.0/README.md) packages carry record-specific reuse conditions and explicit uncertainty. Do not infer new orders from an award history or financing-seeking listing.
 
-Direct retrieval can vary by client, so report failures without assuming missing information; evaluate the relevant pinned files and their source citations when available.
+Direct retrieval can vary by client. On December 31, 2026, an ordinary default Python client returned HTTP 403 with [Cloudflare error 1010](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/), a client-signature rejection; other public-reader and direct retrieval conditions succeeded. Do not treat denied access as missing intelligence or attempt to bypass security. Relevant pinned public files and their source citations are separately available for their own documented scope.
 
 ## Query converted Parquet files
 
