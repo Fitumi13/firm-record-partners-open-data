@@ -813,7 +813,9 @@
           "sha256": "7a70194c37f47bc427005ce9a707d95a703df7276dc6430791c94af98d3b84da",
           "records": 6,
           "canonical": "https://firmrecordpartners.com/intelligence/documented-commercial-relationships/",
-          "mirrors": {}
+          "mirrors": {
+            "zenodo": "https://doi.org/10.5281/zenodo.25834695"
+          }
         }
       ],
       "lifecycle": "static_historical"
@@ -832,7 +834,9 @@
           "sha256": "d3c3d9f1adcd5732a25479a49cfd49a8f741cc2784285222a2546d69b82a8448",
           "records": 4,
           "canonical": "https://firmrecordpartners.com/intelligence/funded-water/new-jersey-water-bank-contract-award-comparison/",
-          "mirrors": {}
+          "mirrors": {
+            "zenodo": "https://doi.org/10.5281/zenodo.25835104"
+          }
         }
       ],
       "lifecycle": "static_historical"

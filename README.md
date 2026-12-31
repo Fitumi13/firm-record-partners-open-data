@@ -193,6 +193,8 @@ All thirty-seven datasets are immutable v1.0.0 editions. Twenty-eight have verif
 - [MedPAC Medicare-certified ASC counts and changes Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/frp-medpac-medicare-certified-asc-counts-2019-2024/tree/b6484f214da8a973af1fd3422375dfd400e1b458)
 - [CMS iQIES ASC certification archive counts Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/frp-cms-iqies-asc-certification-archive-counts-q4-2025-q3-2026/tree/e691b0cb9f264877929d41baf54fd1f338d2fb99)
 - [EPA IIJA drinking-water purpose/vintage Zenodo version DOI](https://doi.org/10.5281/zenodo.25747110)
+- [CoolSys VA award and modification evaluation sample Zenodo version DOI (conditional reuse)](https://doi.org/10.5281/zenodo.25834695)
+- [New Jersey Water Bank priority-list evaluation sample Zenodo version DOI (conditional reuse)](https://doi.org/10.5281/zenodo.25835104)
 - [EPA national reported biosolids generation and management Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/frp-epa-biosolids-national-reported-management-2019-2024/tree/ab88f997fe73cdf60d78cbbf0326c16f93955cb5)
 - [MSHA state-status Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/frp-msha-state-status-2026-10-02/tree/bff366ea6b3ba3676b9b3c89b35167b38e1c07bd)
 - [MSHA commodity-status Hugging Face versioned files](https://huggingface.co/datasets/firmrecordpartners/frp-msha-commodity-status-2026-10-02/tree/a321274bfa1eea00400a440669659117d51bdf58)
